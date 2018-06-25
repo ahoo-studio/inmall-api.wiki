@@ -1,6 +1,6 @@
 API overview
 ============
-0. Authentication
+[x] [Authentication](https://github.com/ahoo-studio/inmall-api/wiki/Authen-API)
 1. Players
 2. costumes
 3. TeamPlayer
@@ -15,10 +15,6 @@ API overview
 
 ## Methods
 ***
-### 0. Authentication
-
-
-
 ### 1. Players
 ##### 1.1 Getdata player info
     POST /api/v1/player/info
