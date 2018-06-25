@@ -6,13 +6,14 @@
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | `JWTToken` |Login Microsoft Azure ADB2C|No|
-> **Note** 
-**Register setup default**
-Player -> playerName = "undefined"
-Player -> teamPlayerId = -1
-Player -> coin = 500
-Player -> diamond = 0
-Player -> costumeSelectId = -1
+> **Note** **Register setup default**
+```
+    Player -> playerName = "undefined"
+    Player -> teamPlayerId = -1
+    Player -> coin = 500
+    Player -> diamond = 0
+    Player -> costumeSelectId = -1
+```
 ###### Returns:
 ```javascript
 {
@@ -36,12 +37,14 @@ Player -> costumeSelectId = -1
 | `authenToken` |Facebook user access token|No|
 > **Note**
 **Register setup default**
-`Player -> authenTypeId = 1`
+```
+Player -> authenTypeId = 1
 Player -> playerName = "undefined"
 Player -> teamPlayerId = -1
 Player -> coin = 500
 Player -> diamond = 0
 Player -> costumeSelectId = -1
+```
 ###### Returns:
 ```json
 {
