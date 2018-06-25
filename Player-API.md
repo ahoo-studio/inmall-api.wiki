@@ -55,8 +55,8 @@
 ###### Query parameters:
 | Field | Description | Optional | Auth
 | ------ | ----------------------|---|---|
-| coin |Coin is the currency, that use in game can get in play|Yes (Post)| Yes
-| diamond |Diamond is rare currnecy, that is used for in-app purchase|Yes (Post)| Yes
+| coin |Coin is the currency, that use in game can get in play|Yes | Yes
+| diamond |Diamond is rare currnecy, that is used for in-app purchase|Yes | Yes
 ###### Returns:
 ```json
 {
@@ -79,7 +79,7 @@
 ###### Query parameters:
 | Field | Description | Optional | Auth
 | ------ | ------------------------------|----|---------|
-| costumeSelectId |ID of the selected costume|No (Post)| Yes
+| costumeSelectId |ID of the selected costume|No | Yes
 
 ###### Returns:
 ```json
