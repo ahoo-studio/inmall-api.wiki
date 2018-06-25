@@ -1,6 +1,7 @@
-### 2. costumes
+### 2. Costumes API
+
 ##### 2.1 Getdata costumes store list
-    POST /api/v1/costumesStore/list
+*    POST /api/v1/costumesStore/list
 ###### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|

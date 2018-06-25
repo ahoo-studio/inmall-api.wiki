@@ -1,7 +1,7 @@
-## Player API
+## 1. Player API
 
 ##### 1.1 Getdata player info
-*    POST /api/v1/player/info 
+*    POST /api/v1/player/info
 ###### Query parameters:
 | Field | Description | Optional | Auth
 | ------ | ----------------------|---|---|
@@ -48,7 +48,7 @@
 ```
 
 ##### 1.2 Getdata and update player coin/diamond
-*    GET /api/v1/player/coinAndDiamond 
+*    GET /api/v1/player/coinAndDiamond
      **(No longer maintenance please use /player/info instead.)**
 
 *    POST /api/v1/player/coinAndDiamond
@@ -73,9 +73,9 @@
 *    GET /api/v1/player/costume
     **(No longer maintenance please use /player/info instead.)**
 *    POST /api/v1/player/costume
-*    POST /api/v1/player/costume/new 
+*    POST /api/v1/player/costume/new
         **(buy new costume)**
-    
+
 ###### Query parameters:
 | Field | Description | Optional | Auth
 | ------ | ------------------------------|----|---------|
@@ -104,11 +104,11 @@
 ```
 
 ##### 1.4 Update player.teamplayer (update)
-*    GET /api/v1/player/teamplayer 
+*    GET /api/v1/player/teamplayer
         **(No longer maintenance please use /player/info instead.)**
 
 *    POST /api/v1/player/teamplayer
-    
+
 ###### Query parameters:
 | Field | Description | Optional | Auth
 | ------ | -----------|---|---|
@@ -137,7 +137,7 @@
 
 ##### 1.5 Getdata players list (backend)
 *    GET /api/v1/players?page=0&limit=10
-   
+
 ###### Query parameters:
 | Field | Description | Optional | Default | Authen
 | --- | -------------|---|---|---|
@@ -174,11 +174,11 @@
     },
     "isSuccess": true
 }
-``` 
+```
 
-##### 1.6 Delete player (backend) 
+##### 1.6 Delete player (backend)
     DELETE /api/v1/player/{id} **Not yet implemented**
-> **Note** 
+> **Note**
 Delete data table "MonsterPlayer" where playerId
 Delete data table "ItemPlayer" where playerId
 Delete data table "JoinChannel" where playerId
@@ -188,10 +188,10 @@ Delete data table "MonsterStickers" where sendFromId or sendToId
 ```javascript
 {
     isSuccess : bool,
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
-``` 
+```
 
 ##### 1.7 Update player (backend)
     POST /api/v1/player/{id : string}
@@ -221,4 +221,4 @@ Delete data table "MonsterStickers" where sendFromId or sendToId
     },
     "isSuccess": true
 }
-``` 
+```
