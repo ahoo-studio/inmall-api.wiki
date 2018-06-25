@@ -17,7 +17,7 @@ API overview
 ***
 ### 1. Players
 ##### 1.1 Getdata player info
-    POST /api/v1/player/info
+> POST /api/v1/player/info
 ###### Query parameters:
 | Field | Description | Optional | Auth
 | ------ | ----------------------|---|---|
@@ -64,9 +64,10 @@ API overview
 ```
 
 ##### 1.2 Getdata and update player coin/diamond
-    GET /api/v1/player/coinAndDiamond 
+> GET /api/v1/player/coinAndDiamond 
         **(Deprecated please use /player/info instead.)**
-    POST /api/v1/player/coinAndDiamond
+
+> POST /api/v1/player/coinAndDiamond
 ###### Query parameters:
 | Field | Description | Optional | Auth
 | ------ | ----------------------|---|---|
@@ -118,9 +119,10 @@ API overview
 ```
 
 ##### 1.4 Update player.teamplayer (update)
-    GET /api/v1/player/teamplayer 
+> GET /api/v1/player/teamplayer 
         **(Deprecated please use /player/info instead.)**
-    POST /api/v1/player/teamplayer
+
+> POST /api/v1/player/teamplayer
     
 ###### Query parameters:
 | Field | Description | Optional | Auth
@@ -149,8 +151,7 @@ API overview
 ```
 
 ##### 1.5 Getdata players list (backend)
-    GET /api/v1/players?page=0&limit=10
-        ** Get all players.
+> GET /api/v1/players?page=0&limit=10
    
 ###### Query parameters:
 | Field | Description | Optional | Default | Authen
