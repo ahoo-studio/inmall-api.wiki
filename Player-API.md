@@ -1,7 +1,7 @@
 ## Player API
 
 ##### 1.1 Getdata player info
-> POST /api/v1/player/info
+*    POST /api/v1/player/info 
 ###### Query parameters:
 | Field | Description | Optional | Auth
 | ------ | ----------------------|---|---|
@@ -48,10 +48,10 @@
 ```
 
 ##### 1.2 Getdata and update player coin/diamond
-> GET /api/v1/player/coinAndDiamond 
+*    GET /api/v1/player/coinAndDiamond 
         **(Deprecated please use /player/info instead.)**
 
-> POST /api/v1/player/coinAndDiamond
+*    POST /api/v1/player/coinAndDiamond
 ###### Query parameters:
 | Field | Description | Optional | Auth
 | ------ | ----------------------|---|---|
@@ -70,9 +70,9 @@
 ```
 
 ##### 1.3 Update player costumes (select/update/new)
-    GET /api/v1/player/costume
-    POST /api/v1/player/costume
-    POST /api/v1/player/costume/new 
+*    GET /api/v1/player/costume
+*    POST /api/v1/player/costume
+*    POST /api/v1/player/costume/new 
         **(buy new costume)**
     
 ###### Query parameters:
