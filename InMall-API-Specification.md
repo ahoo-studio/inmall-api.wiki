@@ -1,17 +1,17 @@
 API overview
 ============
-[x] [Authentication](https://github.com/ahoo-studio/inmall-api/wiki/Authen-API)
-1. Players
-2. costumes
-3. TeamPlayer
-4. Sticker
-5. Monsters
-6. Zone type
-7. Items
-8. Mall
-9. Channels
-10. Users
-11. [PrivacyPolicy](###%2010.%20PrivacyPolicy)
+* [x] [Authentication](https://github.com/ahoo-studio/inmall-api/wiki/Authen-API)
+* [ ] [Players](https://github.com/ahoo-studio/inmall-api/wiki/Player-API)
+* [ ] costumes
+* [ ] TeamPlayer
+* [ ] Sticker
+* [ ] Monsters
+* [ ] Zone type
+* [ ] Items
+* [ ] Mall
+* [ ] Channels
+* [ ] Users
+* [ ] [PrivacyPolicy](###%2010.%20PrivacyPolicy)
 
 ## Methods
 ***
