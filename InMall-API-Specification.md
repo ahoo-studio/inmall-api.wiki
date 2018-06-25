@@ -1,6 +1,5 @@
 API overview
 ============
-
 0. Authentication
 1. Players
 2. costumes
@@ -11,59 +10,14 @@ API overview
 7. Items
 8. Mall
 9. Channels
-10. [PrivacyPolicy](###%2010.%20PrivacyPolicy)
+10. Users
+11. [PrivacyPolicy](###%2010.%20PrivacyPolicy)
 
 ## Methods
 ***
 ### 0. Authentication
 
-##### 0.1 Register or login (Microsoft Azure AD B2C)
-    POST /api/v1/auth/registerOrLogin/microsoftAD
-###### Query parameters:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-| `JWTToken` |Login Microsoft Azure ADB2C|No|
-> **Note** 
-**Register setup default**
-Player -> playerName = "undefined"
-Player -> teamPlayerId = -1
-Player -> coin = 500
-Player -> diamond = 0
-Player -> costumeSelectId = -1
-###### Returns:
-```javascript
-{
-    isSuccess : bool,
-    data :
-    {
-        isLogin : bool,
-        playerId : string,
-    }
-    errorCode : int,
-    errorMessage : string
-}
-```
-##### 0.2 Register or login (Facebook)
-    POST /api/v1/auth/registerOrLogin/facebook
-###### Query parameters:
-| Field | Description | Optional |
-| ------ | ----------------------------------|---------|
-| `authenToken` |Facebook user access token|No|
-> **Note** 
-**Register setup default**
-`Player -> authenTypeId = 1`
-Player -> playerName = "undefined"
-Player -> teamPlayerId = -1
-Player -> coin = 500
-Player -> diamond = 0
-Player -> costumeSelectId = -1
-###### Returns:
-```json
-{
-    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
-    "isSuccess": true
-}
-```
+
 
 ### 1. Players
 ##### 1.1 Getdata player info
@@ -258,15 +212,11 @@ Delete data table "MonsterStickers" where sendFromId or sendToId
 ``` 
 
 ##### 1.7 Update player (backend)
-    POST /api/v1/player/{id}
+    POST /api/v1/player/{id : string}
 ###### Query parameters:
-| Field | Description | Optional |
-| --- | ------ |---|
-| playerName |Name of the player| No |
-| firstName |First name of the player, that gets from register | No |
-| lastName |Last name of the player, that gets from register| No |
-| email |Email of the player, that gets from register| No |
-| tel |Tel of the player, that gets from register| No |
+| Field | Description | Optional | Auth
+| --- | ------ |---|---|
+| playerName |Name of the player| No | admin
 | teamPlayerId |Team's ID from selected| No |
 | coin |Current coins of player| No |
 | diamond |Current diamonds of player| No |
@@ -1401,4 +1351,15 @@ POST byFrom : where sendToId=mPlayerId and limit
     errorMessage : string
 }
 ```
-### 10. PrivacyPolicy
+### 10 Users
+| Field | Description | Optional | Auth
+| --- | ------ |---|---|
+| firstName |First name of the player, that gets from register | No | 
+| lastName |Last name of the player, that gets from register| No |
+| email |Email of the player, that gets from register| No |
+| tel |Tel of the player, that gets from register| No |
+
+### 11. PrivacyPolicy
+
+
+
