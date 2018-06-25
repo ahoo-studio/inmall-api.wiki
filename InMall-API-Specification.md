@@ -1,7 +1,7 @@
 API overview
 ============
 * [x] [Authentication](https://github.com/ahoo-studio/inmall-api/wiki/Authen-API)
-* [ ] [Players](https://github.com/ahoo-studio/inmall-api/wiki/Player-API)
+* [x] [Players](https://github.com/ahoo-studio/inmall-api/wiki/Player-API) (**Delete player not yet ready.**)
 * [ ] costumes
 * [ ] TeamPlayer
 * [ ] Sticker
