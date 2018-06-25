@@ -103,10 +103,10 @@
 ```
 
 ##### 1.4 Update player.teamplayer (update)
-> GET /api/v1/player/teamplayer 
+*    GET /api/v1/player/teamplayer 
         **(Deprecated please use /player/info instead.)**
 
-> POST /api/v1/player/teamplayer
+*    POST /api/v1/player/teamplayer
     
 ###### Query parameters:
 | Field | Description | Optional | Auth
@@ -135,13 +135,13 @@
 ```
 
 ##### 1.5 Getdata players list (backend)
-> GET /api/v1/players?page=0&limit=10
+*    GET /api/v1/players?page=0&limit=10
    
 ###### Query parameters:
 | Field | Description | Optional | Default | Authen
 | --- | -------------|---|---|---|
-| page |Current index of page|Yes | 0 | YES
-| limit |Maximum number of page|Yes | 10 | YES
+| page |Current index of page|Yes | 0 | admin
+| limit |Maximum number of page|Yes | 10 | admin
 ###### Returns:
 ```json
 {
@@ -194,7 +194,7 @@ Delete data table "MonsterStickers" where sendFromId or sendToId
 
 ##### 1.7 Update player (backend)
     POST /api/v1/player/{id : string}
-###### Query parameters:
+###### JSON body :
 | Field | Description | Optional | Auth
 | --- | ------ |---|---|
 | playerName |Name of the player| No | admin
@@ -204,10 +204,20 @@ Delete data table "MonsterStickers" where sendFromId or sendToId
 | costumeSelectId |Selected costume ID| No |
 | costumeList |All Costume's ID, that player have| No |
 ###### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    errorCode : int, 
-    errorMessage : string
+    "data": {
+        "id": "5b2ca882bdfdd84f1fa5fe44",
+        "userId": "5b2ca881bdfdd84f1fa5fe40",
+        "playerName": "test boobo",
+        "teamPlayerId": 1,
+        "coin": 1,
+        "diamond": 500,
+        "costumeSelectId": 1,
+        "costumeList": [],
+        "createAt": "0001-01-01T00:00:00Z",
+        "lastModified": "2018-06-25T11:40:46.218Z"
+    },
+    "isSuccess": true
 }
 ``` 
