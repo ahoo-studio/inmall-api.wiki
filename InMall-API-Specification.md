@@ -15,96 +15,6 @@ API overview
 
 ## Methods
 ***
-### 2. costumes
-##### 2.1 Getdata costumes store list
-    POST /api/v1/costumesStore/list
-###### Query parameters:
-| Field | Description | Optional | Default |
-| --- | -------------|---|---|
-| pageIndex |Current index of page|Yes | 0 |
-| pageLimit |Maximum of page|Yes | 10 |
-###### Returns:
-```javascript
-{
-    isSuccess : bool,
-    data :
-    {
-        pageIndex : int,
-        pageLength : int,
-        pageLimit : int, 
-        pageTotal : int,
-        costumes :
-        [
-            {
-                costumeId : int,
-                costumeName : string,
-                costumeDetail : string,
-                coin : int, 
-                diamond : int,
-                isActive : bool
-            }, ...
-        ]
-    }
-    errorCode : int, 
-    errorMessage : string
-}
-``` 
-##### 2.2 Add costumes store (backend)
-    POST /api/v1/costumesStore/add
-###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| costumeName |Name of the costume|No |
-| costumeDetail |Detail about this costume|Yes |
-| coin |Costume price in coins|No |
-| diamond |Costume price in diamonds|No |
-| isActive |Can interact with|No |
-###### Returns:
-```javascript
-{
-    isSuccess : bool,
-    data :
-    {
-        costumeId : int,
-    }
-    errorCode : int, 
-    errorMessage : string
-}
-```
-##### 2.3 Delete costumes store (backend)
-    DELETE /api/v1/costumesStore/{id}
-###### Query parameters:
-###### Returns:
-```javascript
-{
-    isSuccess : bool,
-    errorCode : int, 
-    errorMessage : string
-}
-```
-##### 2.4 Update costumes store (backend)
-    POST /api/v1/costumesStore/update
-###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| costumeId |ID of a costume|No |
-| costumeName |Name of a costume|Yes |
-| costumeDetail |Detail of this costume|Yes |
-| coin |Price of a costume by coins|Yes |
-| diamond |Price of a costume by diamonds|Yes |
-| isActive |Can buy or not|Yes |
-###### Returns:
-```javascript
-{
-    isSuccess : bool,
-    data :
-    {
-        costumeId : int,
-    }
-    errorCode : int, 
-    errorMessage : string
-}
-```
 ### 3. TeamPlayer
 ##### 3.1 Getdata teamplayer list
     POST /api/v1/teamplayer/list
@@ -121,7 +31,7 @@ API overview
     {
         pageIndex : int,
         pageLength : int,
-        pageLimit : int, 
+        pageLimit : int,
         pageTotal : int,
         players :
         [
@@ -132,7 +42,7 @@ API overview
             }, ...
         ]
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
@@ -152,7 +62,7 @@ API overview
     {
         teamPlayerId : int,
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
@@ -174,14 +84,14 @@ API overview
     {
         teamPlayerId : int,
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
 ### 4. Sticker
 ##### 4.1 Getdata sticker list by channel
     POST /api/v1/sticker/byChannel
-> **Note** 
+> **Note**
 POST byChannel : where inChannel=channelId and limit
 
 ###### Query parameters:
@@ -198,7 +108,7 @@ POST byChannel : where inChannel=channelId and limit
     {
         pageIndex : int,
         pageLength : int,
-        pageLimit : int, 
+        pageLimit : int,
         pageTotal : int,
         stickers :
         [
@@ -206,25 +116,25 @@ POST byChannel : where inChannel=channelId and limit
                 mStickerId : int,
                 stickerStoreId : int,
                 sendFromId : int,
-                sendToId : int, 
+                sendToId : int,
                 inChannel : int,
                 stickerStoreName : string,
                 stickerStoreDetail : int,
                 stickerStoreLevel : int,
                 stickerStoreImage : string,
-                coin : int, 
+                coin : int,
                 diamond : int,
             }, ...
         ]
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
 ##### 4.2 Getdata sticker list by monster
     POST /api/v1/sticker/byTo
     POST /api/v1/sticker/byFrom
-> **Note** 
+> **Note**
 POST byTo : where sendFromId=mPlayerId and limit
 POST byFrom : where sendToId=mPlayerId and limit
 
@@ -242,7 +152,7 @@ POST byFrom : where sendToId=mPlayerId and limit
     {
         pageIndex : int,
         pageLength : int,
-        pageLimit : int, 
+        pageLimit : int,
         pageTotal : int,
         stickers :
         [
@@ -250,19 +160,19 @@ POST byFrom : where sendToId=mPlayerId and limit
                 mStickerId : int,
                 stickerStoreId : int,
                 sendFromId : int,
-                sendToId : int, 
+                sendToId : int,
                 inChannel : int,
                 stickerStoreName : string,
                 stickerStoreDetail : int,
                 stickerStoreLevel : int,
                 stickerStoreImage : string,
-                coin : int, 
+                coin : int,
                 diamond : int,
             }, ...
         ]
     }
 
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
@@ -280,7 +190,7 @@ POST byFrom : where sendToId=mPlayerId and limit
 ```javascript
 {
     isSuccess : bool,
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
@@ -299,7 +209,7 @@ POST byFrom : where sendToId=mPlayerId and limit
     {
         pageIndex : int,
         pageLength : int,
-        pageLimit : int, 
+        pageLimit : int,
         pageTotal : int,
         stickers :
         [
@@ -307,7 +217,7 @@ POST byFrom : where sendToId=mPlayerId and limit
                 stickerStoreId : int,
                 stickerStoreName : string,
                 stickerStoreDetail : string,
-                stickerStoreLevel : int, 
+                stickerStoreLevel : int,
                 stickerStoreImage : string,
                 coin : int,
                 diamond : int
@@ -315,10 +225,10 @@ POST byFrom : where sendToId=mPlayerId and limit
             }, ...
         ]
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
-``` 
+```
 ##### 4.5 Add sticker store (backend)
     POST /api/v1/stickerStore/add
 ###### Query parameters:
@@ -337,7 +247,7 @@ POST byFrom : where sendToId=mPlayerId and limit
 ```javascript
 {
     isSuccess : bool,
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
@@ -360,7 +270,7 @@ POST byFrom : where sendToId=mPlayerId and limit
 ```javascript
 {
     isSuccess : bool,
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
@@ -379,7 +289,7 @@ POST byFrom : where sendToId=mPlayerId and limit
     isSuccess : bool,
     data :
     {
-        limit : int, 
+        limit : int,
         monsters :
         [
             {
@@ -389,20 +299,20 @@ POST byFrom : where sendToId=mPlayerId and limit
                 mDefaultName : string,
                 mDefaultTypeId : int,
                 mDefaultJobCategory : [int],
-                mDefaultJobLevel : int, 
+                mDefaultJobLevel : int,
                 mDefaultGroupId : int,
                 mDefaultGroupLevel : int,
                 mDefaultTextDetail : text,
                 mDefaultAssetModel : string,
-                mDefaultAssetImageSlot : string, 
+                mDefaultAssetImageSlot : string,
                 mDefaultAssetVersion : int
             }, ...
         ]
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
-``` 
+```
 ##### 5.2 Pick New monsters to bag
     POST /api/v1/newMonster/pick
 ###### Query parameters:
@@ -416,14 +326,14 @@ POST byFrom : where sendToId=mPlayerId and limit
     isSuccess : bool,
     data :
     {
-        isPick : bool, 
+        isPick : bool,
         monster :  
         {
             mPlayerId : int,
             mPlayerName : string,
-            mPlayerNewDateTime : datetime, 
-            mPlayerLastDateTime :  datetime, 
-            mPlayerHabit : int, 
+            mPlayerNewDateTime : datetime,
+            mPlayerLastDateTime :  datetime,
+            mPlayerHabit : int,
             mPlayerStatusHunger : int,
             mPlayerStatusHappiness : int,
             mPlayerStatusTreat : int,
@@ -431,19 +341,19 @@ POST byFrom : where sendToId=mPlayerId and limit
             mDefaultName : string,
             mDefaultTypeId : int,
             mDefaultJobCategory : [int],
-            mDefaultJobLevel : int, 
+            mDefaultJobLevel : int,
             mDefaultGroupId : int,
             mDefaultGroupLevel : int,
             mDefaultTextDetail : text,
             mDefaultAssetModel : string,
-            mDefaultAssetImageSlot : string, 
+            mDefaultAssetImageSlot : string,
             mDefaultAssetVersion : int
         }
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
-``` 
+```
 ##### 5.3 Getdata Monster info
     POST /api/v1/monster/info
 ###### Query parameters:
@@ -460,9 +370,9 @@ POST byFrom : where sendToId=mPlayerId and limit
         {
             mPlayerId : int,
             mPlayerName : string,
-            mPlayerNewDateTime : datetime, 
-            mPlayerLastDateTime :  datetime, 
-            mPlayerHabit : int, 
+            mPlayerNewDateTime : datetime,
+            mPlayerLastDateTime :  datetime,
+            mPlayerHabit : int,
             mPlayerStatusHunger : int,
             mPlayerStatusHappiness : int,
             mPlayerStatusTreat : int,
@@ -470,20 +380,20 @@ POST byFrom : where sendToId=mPlayerId and limit
             mDefaultName : string,
             mDefaultTypeId : int,
             mDefaultJobCategory : [int],
-            mDefaultJobLevel : int, 
+            mDefaultJobLevel : int,
             mDefaultGroupId : int,
             mDefaultGroupLevel : int,
             mDefaultTextDetail : text,
             mDefaultAssetModel : string,
-            mDefaultAssetImageSlot : string, 
+            mDefaultAssetImageSlot : string,
             mDefaultAssetVersion : int
         }
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
-``` 
-##### 5.4 Update data foodAddCode/foodAddSet Monster 
+```
+##### 5.4 Update data foodAddCode/foodAddSet Monster
     POST /api/v1/monster/updateFoodAdd
 ###### Query parameters:
 | Field | Description | Optional |
@@ -496,11 +406,11 @@ POST byFrom : where sendToId=mPlayerId and limit
 ```javascript
 {
     isSuccess : bool,
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
-##### 5.5 Update count view Monster 
+##### 5.5 Update count view Monster
 ##### 5.6 Getdata Monsters in bag
     POST /api/v1/monster/list
 ###### Query parameters:
@@ -517,16 +427,16 @@ POST byFrom : where sendToId=mPlayerId and limit
     {
         pageIndex : int,
         pageLength : int,
-        pageLimit : int, 
+        pageLimit : int,
         pageTotal : int,
         monsters :
         [
             {
                 mPlayerId : int,
                 mPlayerName : string,
-                mPlayerNewDateTime : datetime, 
-                mPlayerLastDateTime :  datetime, 
-                mPlayerHabit : int, 
+                mPlayerNewDateTime : datetime,
+                mPlayerLastDateTime :  datetime,
+                mPlayerHabit : int,
                 mPlayerStatusHunger : int,
                 mPlayerStatusHappiness : int,
                 mPlayerStatusTreat : int,
@@ -534,20 +444,20 @@ POST byFrom : where sendToId=mPlayerId and limit
                 mDefaultName : string,
                 mDefaultTypeId : int,
                 mDefaultJobCategory : [int],
-                mDefaultJobLevel : int, 
+                mDefaultJobLevel : int,
                 mDefaultGroupId : int,
                 mDefaultGroupLevel : int,
                 mDefaultTextDetail : text,
                 mDefaultAssetModel : string,
-                mDefaultAssetImageSlot : string, 
+                mDefaultAssetImageSlot : string,
                 mDefaultAssetVersion : int
             }, ...
         ]
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
-``` 
+```
 ##### 5.7 Getdata default monster info
     POST /api/v1/monsterDefault/info
 ###### Query parameters:
@@ -566,20 +476,20 @@ POST byFrom : where sendToId=mPlayerId and limit
             mDefaultName : string,
             mDefaultTypeId : int,
             mDefaultJobCategory : [int],
-            mDefaultJobLevel : int, 
+            mDefaultJobLevel : int,
             mDefaultGroupId : int,
             mDefaultGroupLevel : int,
             mDefaultTextDetail : text,
             mDefaultAssetModel : string,
-            mDefaultAssetImageSlot : string, 
+            mDefaultAssetImageSlot : string,
             mDefaultAssetVersion : int
         }
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
-``` 
-##### 5.8 Getdata default monsters list 
+```
+##### 5.8 Getdata default monsters list
     POST /api/v1/monsterDefault/list
 ###### Query parameters:
 | Field | Description | Optional | Default |
@@ -594,7 +504,7 @@ POST byFrom : where sendToId=mPlayerId and limit
     {
         pageIndex : int,
         pageLength : int,
-        pageLimit : int, 
+        pageLimit : int,
         pageTotal : int,
         monsters :
         [
@@ -603,20 +513,20 @@ POST byFrom : where sendToId=mPlayerId and limit
                 mDefaultName : string,
                 mDefaultTypeId : int,
                 mDefaultJobCategory : [int],
-                mDefaultJobLevel : int, 
+                mDefaultJobLevel : int,
                 mDefaultGroupId : int,
                 mDefaultGroupLevel : int,
                 mDefaultTextDetail : text,
                 mDefaultAssetModel : string,
-                mDefaultAssetImageSlot : string, 
+                mDefaultAssetImageSlot : string,
                 mDefaultAssetVersion : int
             }, ...
         ]
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
-``` 
+```
 ##### 5.9 Add default monsters  (backend)
     POST /api/v1/monsterDefault/add
 ###### Query parameters:
@@ -636,7 +546,7 @@ POST byFrom : where sendToId=mPlayerId and limit
 ```javascript
 {
     isSuccess : bool,
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
@@ -660,14 +570,14 @@ POST byFrom : where sendToId=mPlayerId and limit
 ```javascript
 {
     isSuccess : bool,
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
 ### 6. Zone type
 ##### 6.1 Getdata Zone type list
     POST /api/v1/zonetype/list
-> **Note** 
+> **Note**
 0 : WORLD
 1 : MALL
 2 : SHOP
@@ -685,7 +595,7 @@ POST byFrom : where sendToId=mPlayerId and limit
     {
         pageIndex : int,
         pageLength : int,
-        pageLimit : int, 
+        pageLimit : int,
         pageTotal : int,
         stickers :
         [
@@ -696,7 +606,7 @@ POST byFrom : where sendToId=mPlayerId and limit
             }, ...
         ]
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
@@ -725,7 +635,7 @@ POST byFrom : where sendToId=mPlayerId and limit
 ```javascript
 {
     isSuccess : bool,
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
@@ -750,7 +660,7 @@ POST byFrom : where sendToId=mPlayerId and limit
 ```javascript
 {
     isSuccess : bool,
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
@@ -765,7 +675,7 @@ POST byFrom : where sendToId=mPlayerId and limit
 ```javascript
 {
     isSuccess : bool,
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
@@ -781,12 +691,12 @@ POST byFrom : where sendToId=mPlayerId and limit
 ```javascript
 {
     isSuccess : bool,
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
 ### 8. Mall
-##### 8.1 Getdata malls 
+##### 8.1 Getdata malls
     POST /api/v1/mall/list
 ###### Query parameters:
 | Field | Description | Optional | Default |
@@ -801,7 +711,7 @@ POST byFrom : where sendToId=mPlayerId and limit
     {
         pageIndex : int,
         pageLength : int,
-        pageLimit : int, 
+        pageLimit : int,
         pageTotal : int,
         malls :
         [
@@ -818,10 +728,10 @@ POST byFrom : where sendToId=mPlayerId and limit
             }, ...
         ]
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
-``` 
+```
 ##### 8.2 Getdata mall info
     POST /api/v1/mall/info
 ###### Query parameters:
@@ -857,10 +767,10 @@ POST byFrom : where sendToId=mPlayerId and limit
             ],
         }
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
-``` 
+```
 ##### 8.2 Getdata floor info
     POST /api/v1/mall/floor/info
 ###### Query parameters:
@@ -901,14 +811,14 @@ POST byFrom : where sendToId=mPlayerId and limit
             mapIndoorFloorData : string,
         }
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
-``` 
+```
 ##### 8.3 Getdata shops
 
     POST /api/v1/shop/list/byFloor
-    
+
 ###### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
@@ -917,7 +827,7 @@ POST byFrom : where sendToId=mPlayerId and limit
 | pageLimit |Maximum page of shops on this floor|Yes | 10 |
 
     POST /api/v1/shop/list/byMall
-    
+
 ###### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
@@ -933,7 +843,7 @@ POST byFrom : where sendToId=mPlayerId and limit
     {
         pageIndex : int,
         pageLength : int,
-        pageLimit : int, 
+        pageLimit : int,
         pageTotal : int,
         mallId : int,
         mallFloorId : int,
@@ -958,10 +868,10 @@ POST byFrom : where sendToId=mPlayerId and limit
             }, ...
         ]
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
-``` 
+```
 ##### 8.4 Add mall  (backend)
 ##### 8.5 Update mall (backend)
 ##### 8.6 Add floor  (backend)
@@ -1011,7 +921,7 @@ POST byFrom : where sendToId=mPlayerId and limit
     {
         pageIndex : int,
         pageLength : int,
-        pageLimit : int, 
+        pageLimit : int,
         pageTotal : int,
         mallId : int,
         mallFloorId : int,
@@ -1019,17 +929,17 @@ POST byFrom : where sendToId=mPlayerId and limit
         [
             {
                 channelId : int,
-                channelName : string, 
-                channelPassword : string, 
+                channelName : string,
+                channelPassword : string,
                 isAuto : bool,
                 shopId : int,
             }, ...
         ]
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
-``` 
+```
 ##### 9.2 Getdata channel
     POST /api/v1/channel/join
 ###### Query parameters:
@@ -1047,7 +957,7 @@ POST byFrom : where sendToId=mPlayerId and limit
     {
         pageIndex : int,
         pageLength : int,
-        pageLimit : int, 
+        pageLimit : int,
         pageTotal : int,
         mallId : int,
         mallFloorId : int,
@@ -1065,10 +975,10 @@ POST byFrom : where sendToId=mPlayerId and limit
             }, ...
         ]
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
-``` 
+```
 ##### 9.3 Create channel
     POST /api/v1/channel/create
 ###### Query parameters:
@@ -1089,7 +999,7 @@ POST byFrom : where sendToId=mPlayerId and limit
     {
         channelId : int,
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
@@ -1107,16 +1017,16 @@ POST byFrom : where sendToId=mPlayerId and limit
     isSuccess : bool,
     data :
     {
-        isJoin : bool, 
+        isJoin : bool,
         channelId : int,
         playerId : int,
         mPlayerId : int,
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
-##### 9.5 Monster leave channel 
+##### 9.5 Monster leave channel
     POST /api/v1/channel/monsterLeave
 ###### Query parameters:
 | Field | Description | Optional |
@@ -1129,22 +1039,19 @@ POST byFrom : where sendToId=mPlayerId and limit
     isSuccess : bool,
     data :
     {
-        isMonsterLeave : bool, 
-        isRemoveChannel : bool, 
+        isMonsterLeave : bool,
+        isRemoveChannel : bool,
     }
-    errorCode : int, 
+    errorCode : int,
     errorMessage : string
 }
 ```
 ### 10 Users
 | Field | Description | Optional | Auth
 | --- | ------ |---|---|
-| firstName |First name of the player, that gets from register | No | 
+| firstName |First name of the player, that gets from register | No |
 | lastName |Last name of the player, that gets from register| No |
 | email |Email of the player, that gets from register| No |
 | tel |Tel of the player, that gets from register| No |
 
 ### 11. PrivacyPolicy
-
-
-
