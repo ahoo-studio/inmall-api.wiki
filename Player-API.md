@@ -49,7 +49,7 @@
 
 ##### 1.2 Getdata and update player coin/diamond
 *    GET /api/v1/player/coinAndDiamond 
-        **(Deprecated please use /player/info instead.)**
+     **(Deprecated please use /player/info instead.)**
 
 *    POST /api/v1/player/coinAndDiamond
 ###### Query parameters:
@@ -71,6 +71,7 @@
 
 ##### 1.3 Update player costumes (select/update/new)
 *    GET /api/v1/player/costume
+    **(Deprecated please use /player/info instead.)**
 *    POST /api/v1/player/costume
 *    POST /api/v1/player/costume/new 
         **(buy new costume)**
