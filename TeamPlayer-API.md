@@ -1,37 +1,52 @@
 ### 3. TeamPlayer
 
-##### 3.1 Get data teamplayer list
-    GET /api/v1/teamplayer?page=0,limit=10
+##### 3.1 Get data teamPlayer list
+    GET /api/v1/teamPlayer?page=0,limit=10
 ###### Query parameters:
 | Fields | Description | Optional | Default | Auth
 | --- | -------------|---|---|---|
 | page |current page|Yes | 0 | Yes
 | limit |maximum page|Yes | 10 | Yes
 ###### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        pageIndex : int,
-        pageLength : int,
-        pageLimit : int,
-        pageTotal : int,
-        players :
-        [
+    "data": {
+        "pageIndex": 0,
+        "pageLimit": 10,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        },
+        "teamPlayers": [
             {
-                teamPlayerId : string,
-                teamPlayerName : string,
-                teamPlayerDetail : string,
-            }, ...
+                "id": "5b3217ccbdfdd84f1fba1d1b",
+                "teamPlayerName": "red",
+                "teamPlayerDetail": "",
+                "createAt": "2018-06-26T10:43:50.267Z",
+                "lastModified": "2018-06-26T10:43:50.267Z"
+            },
+            {
+                "id": "5b3217d8bdfdd84f1fba1d35",
+                "teamPlayerName": "RedTeam",
+                "teamPlayerDetail": "AA",
+                "createAt": "2018-06-26T10:44:02.695Z",
+                "lastModified": "2018-06-26T11:42:54.4Z"
+            },
+            {
+                "id": "5b321e72bdfdd84f1fba5db1",
+                "teamPlayerName": "BlueTeam",
+                "teamPlayerDetail": "",
+                "createAt": "2018-06-26T11:12:12.585Z",
+                "lastModified": "2018-06-26T11:12:12.585Z"
+            }
         ]
-    }
-    errorCode : int,
-    errorMessage : string
+    },
+    "isSuccess": true
 }
 ```
 
-##### 3.3 Add teamplayer (backend)
+##### 3.3 Add teamPlayer (backend)
     POST /api/v1/teamPlayer/add
 ###### Query parameters:
 | Field | Description | Optional | Auth
@@ -61,7 +76,7 @@
 }
 ```
 
-##### 3.4 Update teamplayer (backend)
+##### 3.4 Update teamPlayer (backend)
     POST /api/v1/teamPlayer/{id: string}
 ###### Query parameters:
 | Field | Description | Optional | Auth
