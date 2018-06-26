@@ -1,7 +1,7 @@
 ### 2. Costumes API
 
-##### 2.1 Getdata costumes store list
-*    POST /api/v1/costumesStore/list
+##### 2.1 Get data costumes store list
+*    POST /api/v1/costumeStore/list
 ###### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
@@ -34,15 +34,15 @@
 }
 ```
 ##### 2.2 Add costumes store (backend)
-    POST /api/v1/costumesStore/add
+*    POST /api/v1/costumeStore/add
 ###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| costumeName |Name of the costume|No |
-| costumeDetail |Detail about this costume|Yes |
-| coin |Costume price in coins|No |
-| diamond |Costume price in diamonds|No |
-| isActive |Can interact with|No |
+| Field | Description | Optional | Auth
+| --- | -------------|---|---|
+| costumeName |Name of the costume|No | admin
+| costumeDetail |Detail about this costume|Yes | admin
+| coin |Costume price in coins|No | admin
+| diamond |Costume price in diamonds|No | admin
+| isActive |Can interact with|No | admin
 ###### Returns:
 ```javascript
 {
@@ -58,7 +58,7 @@
 
 
 ##### 2.3 Delete costumes store (backend)
-    DELETE /api/v1/costumesStore/{id}
+    DELETE /api/v1/costumeStore/{id}
 ###### Query parameters:
 ###### Returns:
 ```javascript
@@ -69,7 +69,7 @@
 }
 ```
 ##### 2.4 Update costumes store (backend)
-    POST /api/v1/costumesStore/update
+    POST /api/v1/costumeStore/update
 ###### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|

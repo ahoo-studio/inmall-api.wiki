@@ -1,7 +1,7 @@
 ## 1. Player API
 
 ##### 1.1 Getdata player info
-*    POST /api/v1/player/info
+*    GET /api/v1/player/info?fields=player,user
 ###### Query parameters:
 | Field | Description | Optional | Auth
 | ------ | ----------------------|---|---|
