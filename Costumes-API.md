@@ -1,40 +1,41 @@
 ### 2. Costumes API
 
-##### 2.1 Get data costumes store list
-*    POST /api/v1/costumeStore/list
+#### 2.1 Get data costumes store list
+*    POST /api/v1/costumeStore?page=0&limit=10
 ###### Query parameters:
-| Field | Description | Optional | Default |
-| --- | -------------|---|---|
-| pageIndex |Current index of page|Yes | 0 |
-| pageLimit |Maximum of page|Yes | 10 |
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---|---|---|
+| page |Current index of page|Yes | 0 | Yes
+| limit |Maximum of page|Yes | 10 | Yes
 ###### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        pageIndex : int,
-        pageLength : int,
-        pageLimit : int,
-        pageTotal : int,
-        costumes :
-        [
+    "data": {
+        "costumes": [
             {
-                costumeId : int,
-                costumeName : string,
-                costumeDetail : string,
-                coin : int,
-                diamond : int,
-                isActive : bool
-            }, ...
-        ]
-    }
-    errorCode : int,
-    errorMessage : string
-}
+                "id": "5b31d6f0bdfdd84f1fb77e2d",
+                "costumeName": "test update",
+                "costumeDetail": "A+",
+                "coin": 1000,
+                "diamond": 1,
+                "isActive": true,
+                "createAt": "2018-06-26T06:07:06.023Z",
+                "lastModified": "2018-06-26T07:37:52.906Z"
+            }
+        ],
+        "pageIndex": 0,
+        "pageLimit": 1,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        }
+    },
+    "isSuccess": true
+} 
 ```
 
-##### 2.2 Add costumes store (backend)
+#### 2.2 Add costumes store (backend)
 *    POST /api/v1/costumeStore/add
 ###### Query parameters:
 | Field | Description | Optional | Auth
@@ -63,7 +64,7 @@
 }
 ```
 
-##### 2.3 Delete costumes store (backend)
+#### 2.3 Delete costumes store (backend)
     DELETE /api/v1/costumeStore/{id : string}
 ###### Query parameters:
 | Field | Description | Optional | Auth
@@ -76,7 +77,7 @@
 }
 ```
 
-##### 2.4 Update costumes store (backend)
+#### 2.4 Update costumes store (backend)
     POST /api/v1/costumeStore/{id: string}
 ###### Query parameters:
 | Field | Description | Optional | Auth
