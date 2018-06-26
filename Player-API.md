@@ -3,8 +3,9 @@
 ##### 1.1 Getdata player info
 *    GET /api/v1/player/info?fields=player,user
 ###### Query parameters:
-| Field | Description | Optional | Auth
+| Field | Description | Optional | Auth 
 | ------ | ----------------------|---|---|
+|fields| Set of fields selections (user, player)| NO| Yes 
 ###### Returns:
 ```json
 {
