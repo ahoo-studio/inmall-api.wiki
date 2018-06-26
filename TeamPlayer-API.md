@@ -62,22 +62,22 @@
 ```
 
 ##### 3.4 Update teamplayer (backend)
-    POST /api/v1/teamplayer/update
+    POST /api/v1/teamPlayer/{id: string}
 ###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| teamPlayerId |Team's ID|No |
-| teamPlayerName |Name of a team|Yes |
-| teamPlayerDetail |Detail of this team|Yes |
+| Field | Description | Optional | Auth
+| --- | -------------|---|---|
+| teamPlayerName |Name of a team|Yes | admin
+| teamPlayerDetail |Detail of this team|Yes | admin
 ###### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        teamPlayerId : int,
-    }
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "5b3217d8bdfdd84f1fba1d35",
+        "teamPlayerName": "RedTeam2",
+        "teamPlayerDetail": "A+",
+        "createAt": "2018-06-26T10:44:02.695Z",
+        "lastModified": "2018-06-26T11:09:00.489Z"
+    },
+    "isSuccess": true
 }
 ```
