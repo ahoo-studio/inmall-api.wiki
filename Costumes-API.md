@@ -33,6 +33,7 @@
     errorMessage : string
 }
 ```
+
 ##### 2.2 Add costumes store (backend)
 *    POST /api/v1/costumeStore/add
 ###### Query parameters:
@@ -44,30 +45,37 @@
 | diamond |Costume price in diamonds|No | admin
 | isActive |Can interact with|No | admin
 ###### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        costumeId : int,
-    }
-    errorCode : int,
-    errorMessage : string
+    "data": [
+        {
+            "id": "5b31c2efbdfdd84f1fb62fc2",
+            "costumeName": "test boobo",
+            "costumeDetail": "",
+            "coin": 1,
+            "diamond": 500,
+            "isActive": true,
+            "createAt": "2018-06-26T04:41:45.477Z",
+            "lastModified": "2018-06-26T04:41:45.477Z"
+        }
+    ],
+    "isSuccess": true
 }
 ```
-
 
 ##### 2.3 Delete costumes store (backend)
-    DELETE /api/v1/costumeStore/{id}
+    DELETE /api/v1/costumeStore/{id : string}
 ###### Query parameters:
+| Field | Description | Optional | Auth
+| --- | --------------|---|---|
 ###### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    errorCode : int,
-    errorMessage : string
+    "data": null,
+    "isSuccess": true
 }
 ```
+
 ##### 2.4 Update costumes store (backend)
     POST /api/v1/costumeStore/update
 ###### Query parameters:
