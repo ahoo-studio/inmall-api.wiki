@@ -77,25 +77,28 @@
 ```
 
 ##### 2.4 Update costumes store (backend)
-    POST /api/v1/costumeStore/update
+    POST /api/v1/costumeStore/{id: string}
 ###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| costumeId |ID of a costume|No |
-| costumeName |Name of a costume|Yes |
-| costumeDetail |Detail of this costume|Yes |
-| coin |Price of a costume by coins|Yes |
-| diamond |Price of a costume by diamonds|Yes |
-| isActive |Can buy or not|Yes |
+| Field | Description | Optional | Auth
+| --- | -------------|---|---| 
+| costumeName |Name of a costume|Yes | admin
+| costumeDetail |Detail of this costume|Yes | admin
+| coin |Price of a costume by coins|Yes | admin
+| diamond |Price of a costume by diamonds|Yes | admin
+| isActive |Can buy or not|Yes | admin
 ###### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        costumeId : int,
-    }
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "5b31d6f0bdfdd84f1fb77e2d",
+        "costumeName": "test update",
+        "costumeDetail": "A+",
+        "coin": 1000,
+        "diamond": 1,
+        "isActive": true,
+        "createAt": "2018-06-26T06:07:06.023Z",
+        "lastModified": "2018-06-26T07:37:52.906Z"
+    },
+    "isSuccess": true
 }
 ```
