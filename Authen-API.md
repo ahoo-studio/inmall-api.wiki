@@ -1,6 +1,6 @@
-## 0. Authentication API.
+# 0. Authentication API.
 
-### 0.1 Register or login (Microsoft Azure AD B2C)
+## 0.1 Register or login (Microsoft Azure AD B2C)
     POST /api/v1/auth/registerOrLogin/microsoftAD
 **Query parameters:**
 | Field | Description | Optional |
@@ -9,11 +9,11 @@
 > **Note** 
 **Register setup default**
 ```
-    Player -> playerName = "undefined"
-    Player -> teamPlayerId = -1
-    Player -> coin = 500
-    Player -> diamond = 0
-    Player -> costumeSelectId = -1
+Player -> playerName = "undefined"
+Player -> teamPlayerId = -1
+Player -> coin = 500
+Player -> diamond = 0
+Player -> costumeSelectId = -1
 ```
 **Returns:**
 ```javascript
@@ -29,7 +29,7 @@
 }
 ```
 
-### 0.2 Register or login (Facebook)
+## 0.2 Register or login (Facebook)
     POST /api/v1/auth/registerOrLogin/facebook
 **Query parameters:**
 | Field | Description | Optional |
@@ -49,6 +49,20 @@ Player -> costumeSelectId = -1
 ```json
 {
     "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
+    "isSuccess": true
+}
+```
+
+## 0.3 RefreshToken
+    GET /api/v1/auth/refreshToken
+**Query parameters:**
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token| No|
+**Return**
+``` json
+{
+    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMzA2ZGJkYmRmZGQ4NGYxZmFlOGI0MCIsImV4cCI6MTUzMDE1ODY0NiwiaWF0IjoxNTMwMDcyMjQ2LCJpc3MiOiJuYXR0YXBvbi5yQGxpdmUuY29tIn0.XghHHAg5qKRLqYuQ7g7Y7qolT4YeAlbwJrQcGDp1AHQ",
     "isSuccess": true
 }
 ```
