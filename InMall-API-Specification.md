@@ -8,7 +8,7 @@
 * [x] [3. TeamPlayer](https://github.com/ahoo-studio/inmall-api/wiki/TeamPlayer-API)
 * [ ] [4. Sticker](https://github.com/ahoo-studio/inmall-api/wiki/Sticker-API)
 * [ ] [5. Monster](https://github.com/ahoo-studio/inmall-api/wiki/Monster-API)
-* [ ] [6. ZoneType](https://github.com/ahoo-studio/inmall-api/wiki/Zone-API)
+* [x] [6. ZoneType](https://github.com/ahoo-studio/inmall-api/wiki/Zone-API)
 * [ ] [7. Item](https://github.com/ahoo-studio/inmall-api/wiki/Items-API)
 * [ ] [8. Mall](https://github.com/ahoo-studio/inmall-api/wiki/Mall-API)
 * [ ] [9. Channel](https://github.com/ahoo-studio/inmall-api/wiki/Channels-API)
