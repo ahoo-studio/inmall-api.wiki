@@ -3,9 +3,10 @@
 ## 6.1 Get data Zone type list
     POST /api/v1/zonetype/list
 > **Note**  
-    0 : WORLD  
-    1 : MALL  
-    2 : SHOP
+0 World,
+1 InMall,
+2 InMall Floor,
+3 InMall Shop
 
 **Query parameters:**
 | Field | Description | Optional | Default |
@@ -37,5 +38,3 @@
 ```
 
 ## 6.2 Add zone type (backend)
-
-## 6.3 Update zone type (backend)
