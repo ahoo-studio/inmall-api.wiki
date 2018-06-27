@@ -1,6 +1,6 @@
 # 5. Monsters
 
-## 5.1 Getdata New monsters
+## 5.1 Get data New monsters
     POST /api/v1/newMonster/byZone
 ###### Query parameters:
 | Field | Description | Optional | Default |
@@ -82,7 +82,7 @@
 ```
 
 
-## 5.3 Getdata Monster info
+## 5.3 Get data Monster info
     POST /api/v1/monster/info
 ###### Query parameters:
 | Field | Description | Optional |
@@ -142,7 +142,7 @@
 
 ## 5.5 Update count view Monster
 
-## 5.6 Getdata Monsters in bag
+## 5.6 Get data Monsters in bag
     POST /api/v1/monster/list
 ###### Query parameters:
 | Field | Description | Optional | Default |
@@ -190,7 +190,7 @@
 }
 ```
 
-## 5.7 Getdata default monster info
+## 5.7 Get data default monster info
     POST /api/v1/monsterDefault/info
 ###### Query parameters:
 | Field | Description | Optional |
@@ -222,7 +222,7 @@
 }
 ```
 
-## 5.8 Getdata default monsters list
+## 5.8 Get data default monsters list
     POST /api/v1/monsterDefault/list
 ###### Query parameters:
 | Field | Description | Optional | Default |
@@ -261,9 +261,9 @@
 }
 ```
 
-## 5.9 Add default monsters  (backend)
+## [x] 5.9 Add default monsters  (backend)
     POST /api/v1/monsterDefault/add
-###### Query parameters:
+**Query parameters:**
 | Field | Description | Optional |
 | --- | -------------|---|
 | mDefaultName |Name of default monster|No |
@@ -275,12 +275,29 @@
 | mDefaultTextDetail |Detail in text of this default monster|Yes |
 | mDefaultAssetImageSlot |Path of the Image slot|No |
 | mDefaultAssetVersion |Version of this monster asset|No |
-###### Returns:
-```javascript
+**Returns:**
+```json
 {
-    isSuccess : bool,
-    errorCode : int,
-    errorMessage : string
+    "data": [
+        {
+            "id": "5b332284bdfdd84f1fbd6793",
+            "mDefaultName": "mon-1",
+            "mDefaultTypeId": 1,
+            "mDefaultJobCategories": [
+                0
+            ],
+            "mDefaultJobLevel": 1,
+            "mDefaultGroupId": 1,
+            "mDefaultGroupLevel": 1,
+            "mDefaultTextDetail": "",
+            "mDefaultAssetModel": "1",
+            "mDefaultAssetImageSlot": "1",
+            "mDefaultAssetVersion": 1,
+            "createAt": "2018-06-27T05:41:51.71Z",
+            "lastModified": "2018-06-27T05:41:51.71Z"
+        }
+    ],
+    "isSuccess": true
 }
 ```
 

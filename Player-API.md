@@ -1,7 +1,7 @@
-## 1. Player API
+# 1. Player API
 
-### 1.1 Getdata player info
-*    GET /api/v1/player/info?fields=player,user
+## 1.1 Getdata player info
+    GET /api/v1/player/info?fields=player,user
 **Query parameters:**
 | Field | Description | Optional | Auth
 | ------ | ----------------------|---|---|
@@ -48,17 +48,16 @@
 }
 ```
 
-##### 1.2 Getdata and update player coin/diamond
-*    GET /api/v1/player/coinAndDiamond
-     **(No longer maintenance please use /player/info instead.)**
-
-*    POST /api/v1/player/coinAndDiamond
-###### Query parameters:
+## 1.2 Getdata and update player coin/diamond
+    GET /api/v1/player/coinAndDiamond 
+        **(No longer maintenance please use /player/info instead.)**
+    POST /api/v1/player/coinAndDiamond
+**Query parameters:**
 | Field | Description | Optional | Auth
 | ------ | ----------------------|---|---|
 | coin |Coin is the currency, that use in game can get in play|Yes | Yes
 | diamond |Diamond is rare currnecy, that is used for in-app purchase|Yes | Yes
-###### Returns:
+**Returns:**
 ```json
 {
     "data": {
