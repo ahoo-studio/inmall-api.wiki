@@ -1,6 +1,6 @@
-### 2. Costumes API
+# 2. Costumes API
 
-#### 2.1 Get data costumes store list
+### 2.1 Get data costumes store list
 *    POST /api/v1/costumeStore?page=0&limit=10
 ###### Query parameters:
 | Field | Description | Optional | Default | Auth
@@ -35,7 +35,7 @@
 } 
 ```
 
-#### 2.2 Add costumes store (backend)
+### 2.2 Add costumes store (backend)
 *    POST /api/v1/costumeStore/add
 ###### Query parameters:
 | Field | Description | Optional | Auth

@@ -1,13 +1,13 @@
-### 3. TeamPlayer
+# 3. TeamPlayer
 
-##### 3.1 Get data teamPlayer list
+## 3.1 Get data teamPlayer list
     GET /api/v1/teamPlayer?page=0,limit=10
-###### Query parameters:
+**Query parameters:**
 | Fields | Description | Optional | Default | Auth
 | --- | -------------|---|---|---|
 | page |current page|Yes | 0 | Yes
 | limit |maximum page|Yes | 10 | Yes
-###### Returns:
+**Returns:**
 ```json
 {
     "data": {
@@ -46,7 +46,7 @@
 }
 ```
 
-##### 3.3 Add teamPlayer (backend)
+## 3.3 Add teamPlayer (backend)
     POST /api/v1/teamPlayer/add
 ###### Query parameters:
 | Field | Description | Optional | Auth
@@ -76,14 +76,14 @@
 }
 ```
 
-##### 3.4 Update teamPlayer (backend)
+## 3.4 Update teamPlayer (backend)
     POST /api/v1/teamPlayer/{id: string}
-###### Query parameters:
+**Query parameters:**
 | Field | Description | Optional | Auth
 | --- | -------------|---|---|
 | teamPlayerName |Name of a team|Yes | admin
 | teamPlayerDetail |Detail of this team|Yes | admin
-###### Returns:
+**Returns:**
 ```json
 {
     "data": {

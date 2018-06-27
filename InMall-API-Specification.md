@@ -1,18 +1,18 @@
-# API Overviews
+# Inmall Game API Overviews
 
 ***
 
-* [x] [Authentication](https://github.com/ahoo-studio/inmall-api/wiki/Authen-API)
-* [x] [Player](https://github.com/ahoo-studio/inmall-api/wiki/Player-API) (**Delete player not yet implement.**)
-* [x] [Costume](https://github.com/ahoo-studio/inmall-api/wiki/Costumes-API)
-* [x] [TeamPlayer](https://github.com/ahoo-studio/inmall-api/wiki/TeamPlayer-API)
-* [ ] [Sticker](https://github.com/ahoo-studio/inmall-api/wiki/Sticker-API)
-* [ ] [Monster](https://github.com/ahoo-studio/inmall-api/wiki/Monster-API)
-* [ ] [Zone](https://github.com/ahoo-studio/inmall-api/wiki/Zone-API)
-* [ ] [Items](https://github.com/ahoo-studio/inmall-api/wiki/Items-API)
-* [ ] [Mall](https://github.com/ahoo-studio/inmall-api/wiki/Mall-API)
-* [ ] [Channels](https://github.com/ahoo-studio/inmall-api/wiki/Channels-API)
-* [ ] [User](https://github.com/ahoo-studio/inmall-api/wiki/Users-API)
+* [x] [0. Authentication](https://github.com/ahoo-studio/inmall-api/wiki/Authen-API)
+* [x] [1. Player](https://github.com/ahoo-studio/inmall-api/wiki/Player-API) (**Delete player not yet implement.**)
+* [x] [2. Costume](https://github.com/ahoo-studio/inmall-api/wiki/Costumes-API)
+* [x] [3. TeamPlayer](https://github.com/ahoo-studio/inmall-api/wiki/TeamPlayer-API)
+* [ ] [4. Sticker](https://github.com/ahoo-studio/inmall-api/wiki/Sticker-API)
+* [ ] [5. Monster](https://github.com/ahoo-studio/inmall-api/wiki/Monster-API)
+* [ ] [6. Zone](https://github.com/ahoo-studio/inmall-api/wiki/Zone-API)
+* [ ] [7. Item](https://github.com/ahoo-studio/inmall-api/wiki/Items-API)
+* [ ] [8. Mall](https://github.com/ahoo-studio/inmall-api/wiki/Mall-API)
+* [ ] [9. Channel](https://github.com/ahoo-studio/inmall-api/wiki/Channels-API)
+* [ ] [10. User](https://github.com/ahoo-studio/inmall-api/wiki/Users-API)
 * [ ] [PrivacyPolicy](###%2010.%20PrivacyPolicy)
 
 ***

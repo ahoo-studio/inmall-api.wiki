@@ -1,6 +1,6 @@
-### 4. Sticker
+# 4. Sticker
 
-##### 4.1 Get data sticker list by channel
+## 4.1 Get data sticker list by channel
     POST /api/v1/sticker/byChannel
 > **Note**
 POST byChannel : where inChannel=channelId and limit
@@ -42,7 +42,7 @@ POST byChannel : where inChannel=channelId and limit
 }
 ```
 
-##### 4.2 Get data sticker list by monster
+## 4.2 Get data sticker list by monster
     POST /api/v1/sticker/byTo
     POST /api/v1/sticker/byFrom
 > **Note**
@@ -87,7 +87,7 @@ POST byFrom : where sendToId=mPlayerId and limit
 }
 ```
 
-##### 4.3 Add sticker to friend
+## 4.3 Add sticker to friend
     POST /api/v1/sticker/toFried
 ###### Query parameters:
 | Field | Description | Optional |
@@ -106,7 +106,7 @@ POST byFrom : where sendToId=mPlayerId and limit
 }
 ```
 
-##### 4.4 Getdata sticker store list
+## 4.4 Getdata sticker store list
     POST /api/v1/stickerStore/list
 ###### Query parameters:
 | Field | Description | Optional | Default |
@@ -141,7 +141,8 @@ POST byFrom : where sendToId=mPlayerId and limit
     errorMessage : string
 }
 ```
-##### 4.5 Add sticker store (backend)
+
+## 4.5 Add sticker store (backend)
     POST /api/v1/stickerStore/add
 ###### Query parameters:
 | Field | Description | Optional |
@@ -163,7 +164,8 @@ POST byFrom : where sendToId=mPlayerId and limit
     errorMessage : string
 }
 ```
-##### 4.6 Update sticker store(backend)
+
+## 4.6 Update sticker store(backend)
     POST /api/v1/stickerStore/update
 ###### Query parameters:
 | Field | Description | Optional |
