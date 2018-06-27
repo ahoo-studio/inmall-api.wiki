@@ -1,6 +1,6 @@
 # 5. Monsters
 
-## 5.1 Get data New monsters
+## [ ] 5.1 Get data New monsters
     POST /api/v1/newMonster/byZone
 ###### Query parameters:
 | Field | Description | Optional | Default |
@@ -39,7 +39,7 @@
 }
 ```
 
-## 5.2 Pick New monsters to bag
+## [ ] 5.2 Pick New monsters to bag
     POST /api/v1/newMonster/pick
 ###### Query parameters:
 | Field | Description | Optional |
@@ -82,7 +82,7 @@
 ```
 
 
-## 5.3 Get data Monster info
+## [ ] 5.3 Get data Monster info
     POST /api/v1/monster/info
 ###### Query parameters:
 | Field | Description | Optional |
@@ -123,7 +123,7 @@
 ```
 
 
-## 5.4 Update data foodAddCode/foodAddSet Monster
+## [ ] 5.4 Update data foodAddCode/foodAddSet Monster
     POST /api/v1/monster/updateFoodAdd
 ###### Query parameters:
 | Field | Description | Optional |
@@ -140,9 +140,9 @@
 }
 ```
 
-## 5.5 Update count view Monster
+## [ ] 5.5 Update count view Monster
 
-## 5.6 Get data Monsters in bag
+## [ ] 5.6 Get data Monsters in bag
     POST /api/v1/monster/list
 ###### Query parameters:
 | Field | Description | Optional | Default |

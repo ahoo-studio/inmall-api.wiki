@@ -1,7 +1,7 @@
 # 6. Zone type
 
-## 6.1 Get data Zone type list
-    POST /api/v1/zonetype/list
+## [ ] 6.1 Get data Zone type list
+    POST /api/v1/zonetype?page=0,limit=10
 > **Note**  
 0 World,
 1 InMall,
@@ -11,10 +11,10 @@
 **Query parameters:**
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
-| pageIndex |Current page of zone type list|Yes | 0 |
-| pageLimit |Maximum page of zone type list|Yes | 10 |
+| page |Current page of zone type list|Yes | 0 |
+| limit |Maximum page of zone type list|Yes | 10 |
 **Returns:**
-```javascript
+```json
 {
     isSuccess : bool,
     data :
@@ -37,4 +37,29 @@
 }
 ```
 
-## 6.2 Add zone type (backend)
+## [x] 6.2 Add zone type (backend)
+    POST /api/v1/zonetype
+
+**Json Body:**
+| Field | Description | Optional | Auth |
+| --- | -------------|---|---|
+| zoneTypeName | --- | No | admin |
+| zoneTypeId | --- | No | admin |
+| isAtive | --- | No | admin |
+
+**Returns:**
+```json
+{
+    "data": [
+        {
+            "id": "5b336b74bdfdd84f1fc00586",
+            "zoneTypeName": "World",
+            "isAtive": false,
+            "zoneTypeId": 0,
+            "createAt": "2018-06-27T10:53:04.301Z",
+            "lastModified": "2018-06-27T10:53:04.301Z"
+        }
+    ],
+    "isSuccess": true
+}
+```
