@@ -35,3 +35,7 @@
     errorMessage : string
 }
 ```
+
+## 6.2 Add zone type (backend)
+
+## 6.3 Update zone type (backend)
