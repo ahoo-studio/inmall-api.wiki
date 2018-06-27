@@ -190,35 +190,33 @@
 }
 ```
 
-## 5.7 Get data default monster info
-    POST /api/v1/monsterDefault/info
-###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| mDefaultId |Default monster's ID of a player|No |
-###### Returns:
-```javascript
+## [x] 5.7 Get data default monster info
+    GET /api/v1/monsterDefault/info/{id: string}
+### Query parameters:
+| Field | Description | Optional | Auth
+| --- | -------------| --- | --- |
+| id |Default monster's ID of a player|No | Yes
+### Returns:
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        monster :  
-        {
-            mDefaultId : int,
-            mDefaultName : string,
-            mDefaultTypeId : int,
-            mDefaultJobCategory : [int],
-            mDefaultJobLevel : int,
-            mDefaultGroupId : int,
-            mDefaultGroupLevel : int,
-            mDefaultTextDetail : text,
-            mDefaultAssetModel : string,
-            mDefaultAssetImageSlot : string,
-            mDefaultAssetVersion : int
-        }
-    }
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "5b332284bdfdd84f1fbd6793",
+        "mDefaultName": "mon-1",
+        "mDefaultTypeId": 1,
+        "mDefaultJobCategories": [
+            0
+        ],
+        "mDefaultJobLevel": 1,
+        "mDefaultGroupId": 1,
+        "mDefaultGroupLevel": 1,
+        "mDefaultTextDetail": "bobo",
+        "mDefaultAssetModel": "1",
+        "mDefaultAssetImageSlot": "1",
+        "mDefaultAssetVersion": 1,
+        "createAt": "2018-06-27T05:41:51.71Z",
+        "lastModified": "2018-06-27T08:23:49.71Z"
+    },
+    "isSuccess": true
 }
 ```
 
