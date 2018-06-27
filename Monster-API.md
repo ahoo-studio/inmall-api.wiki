@@ -222,48 +222,51 @@
 }
 ```
 
-## 5.8 Get data default monsters list
-    POST /api/v1/monsterDefault/list
-###### Query parameters:
+## [x] 5.8 Get data default monsters list
+    GET /api/v1/monsterDefault?page=0,limit=10
+### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
-| pageIndex |Current page of monsters list|Yes | 0 |
-| pageLimit |Maximum page of monsters list|Yes | 10 |
-###### Returns:
-```javascript
+| page |Current page of monsters list|Yes | 0 |
+| limit |Maximum page of monsters list|Yes | 10 |
+### Returns:
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        pageIndex : int,
-        pageLength : int,
-        pageLimit : int,
-        pageTotal : int,
-        monsters :
-        [
+    "data": {
+        "monsters": [
             {
-                mDefaultId : int,
-                mDefaultName : string,
-                mDefaultTypeId : int,
-                mDefaultJobCategory : [int],
-                mDefaultJobLevel : int,
-                mDefaultGroupId : int,
-                mDefaultGroupLevel : int,
-                mDefaultTextDetail : text,
-                mDefaultAssetModel : string,
-                mDefaultAssetImageSlot : string,
-                mDefaultAssetVersion : int
-            }, ...
-        ]
-    }
-    errorCode : int,
-    errorMessage : string
+                "id": "5b332284bdfdd84f1fbd6793",
+                "mDefaultName": "mon-1",
+                "mDefaultTypeId": 1,
+                "mDefaultJobCategories": [
+                    0
+                ],
+                "mDefaultJobLevel": 1,
+                "mDefaultGroupId": 1,
+                "mDefaultGroupLevel": 1,
+                "mDefaultTextDetail": "bobo",
+                "mDefaultAssetModel": "1",
+                "mDefaultAssetImageSlot": "1",
+                "mDefaultAssetVersion": 1,
+                "createAt": "2018-06-27T05:41:51.71Z",
+                "lastModified": "2018-06-27T08:23:49.71Z"
+            }
+        ],
+        "pageIndex": 0,
+        "pageLimit": 10,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        }
+    },
+    "isSuccess": true
 }
 ```
 
 ## [x] 5.9 Add default monsters  (backend)
     POST /api/v1/monsterDefault/add
-#### Query parameters:
+### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
 | mDefaultName |Name of default monster|No |
@@ -275,7 +278,7 @@
 | mDefaultTextDetail |Detail in text of this default monster|Yes |
 | mDefaultAssetImageSlot |Path of the Image slot|No |
 | mDefaultAssetVersion |Version of this monster asset|No |
-#### Returns:
+### Returns:
 ```json
 {
     "data": [
@@ -301,12 +304,11 @@
 }
 ```
 
-## 5.10 Update default monsters (backend)
-    POST /api/v1/monsterDefault/update
-###### Query parameters:
+## [x] 5.10 Update default monsters (backend)
+    POST /api/v1/monsterDefault/{id: string}
+### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
-| mDefaultId |ID of this default monster|No |
 | mDefaultName |Name of default monster|No |
 | mDefaultTypeId |ID of default monster|No |
 | mDefaultJobCategory |Job Category of this default monster|No |
@@ -316,11 +318,26 @@
 | mDefaultTextDetail |Detail in text of this default monster|Yes |
 | mDefaultAssetImageSlot |Path of the Image slot|No |
 | mDefaultAssetVersion |Version of this monster asset|No |
-###### Returns:
-```javascript
+### Returns:
+```json
 {
-    isSuccess : bool,
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "5b332284bdfdd84f1fbd6793",
+        "mDefaultName": "mon-1",
+        "mDefaultTypeId": 1,
+        "mDefaultJobCategories": [
+            0
+        ],
+        "mDefaultJobLevel": 1,
+        "mDefaultGroupId": 1,
+        "mDefaultGroupLevel": 1,
+        "mDefaultTextDetail": "bobo",
+        "mDefaultAssetModel": "1",
+        "mDefaultAssetImageSlot": "1",
+        "mDefaultAssetVersion": 1,
+        "createAt": "2018-06-27T05:41:51.71Z",
+        "lastModified": "2018-06-27T08:23:49.71Z"
+    },
+    "isSuccess": true
 }
 ```
