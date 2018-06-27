@@ -1,5 +1,7 @@
-API overview
-============
+# API Overviews
+
+***
+
 * [x] [Authentication](https://github.com/ahoo-studio/inmall-api/wiki/Authen-API)
 * [x] [Players](https://github.com/ahoo-studio/inmall-api/wiki/Player-API) (**Delete player not yet implement.**)
 * [x] [Costumes](https://github.com/ahoo-studio/inmall-api/wiki/Costumes-API)
@@ -13,6 +15,6 @@ API overview
 * [ ] Users
 * [ ] [PrivacyPolicy](###%2010.%20PrivacyPolicy)
 
-## Methods
 ***
-### 11. PrivacyPolicy
+
+## 11. PrivacyPolicy

@@ -1,12 +1,12 @@
 ## 1. Player API
 
-##### 1.1 Getdata player info
+### 1.1 Getdata player info
 *    GET /api/v1/player/info?fields=player,user
-###### Query parameters:
-| Field | Description | Optional | Auth 
+**Query parameters:**
+| Field | Description | Optional | Auth
 | ------ | ----------------------|---|---|
-|fields| Set of fields selections (user, player)| NO| Yes 
-###### Returns:
+|fields| Set of fields selections (user, player)| NO| Yes
+**Returns:**
 ```json
 {
     "data": {
@@ -177,15 +177,17 @@
 }
 ```
 
-##### 1.6 Delete player (backend)
+### 1.6 Delete player (backend)
     DELETE /api/v1/player/{id} **Not yet implemented**
-> **Note**
-Delete data table "MonsterPlayer" where playerId
-Delete data table "ItemPlayer" where playerId
-Delete data table "JoinChannel" where playerId
-Delete data table "MonsterStickers" where sendFromId or sendToId
-###### Query parameters:
-###### Returns:
+**Note**
+
+    Delete data table "MonsterPlayer" where playerId
+    Delete data table "ItemPlayer" where playerId
+    Delete data table "JoinChannel" where playerId
+    Delete data table "MonsterStickers" where sendFromId or sendToId
+
+**Query parameters:**
+**Returns:**
 ```javascript
 {
     isSuccess : bool,
@@ -194,7 +196,7 @@ Delete data table "MonsterStickers" where sendFromId or sendToId
 }
 ```
 
-##### 1.7 Update player (backend)
+### 1.7 Update player (backend)
     POST /api/v1/player/{id : string}
 ###### JSON body :
 | Field | Description | Optional | Auth

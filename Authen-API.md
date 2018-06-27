@@ -1,4 +1,4 @@
-## 0. Authentication API.
+# 0. Authentication API.
 
 ### 0.1 Register or login (Microsoft Azure AD B2C)
     POST /api/v1/auth/registerOrLogin/microsoftAD
