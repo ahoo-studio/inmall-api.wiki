@@ -1,14 +1,14 @@
 # 5. Monsters
 
-## [ ] 5.1 Get data New monsters
+## [...in-progress] 5.1 Get data New monsters
     POST /api/v1/newMonster/byZone
-###### Query parameters:
+### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
-| zoneTypeId |ID of the zone's type|No |  |
-| id |ID of the monster|No |  |
+| zoneTypeId |ID of the zone's type |No |  |
+| id | Mall Id or Shop Id |No |  |
 | limit |Maimum of number of monster|Yes | 5 |
-###### Returns:
+### Returns:
 ```javascript
 {
     isSuccess : bool,
@@ -221,7 +221,7 @@
 ```
 
 ## [x] 5.8 Get data default monsters list
-    GET /api/v1/monsterDefault?page=0,limit=10
+    GET /api/v1/monsterDefault?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
