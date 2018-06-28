@@ -1,7 +1,7 @@
 # 5. Monsters
 
-## [...in-progress] 5.1 Get data New monsters
-    POST /api/v1/newMonster/byZone
+## [...in-progress] 5.1 Get wild monsters by zoneType
+    GET /api/v1/wildMonster/byZone
 ### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
