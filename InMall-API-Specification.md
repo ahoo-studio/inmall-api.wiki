@@ -18,3 +18,5 @@
 ***
 
 ## 11. PrivacyPolicy
+
+![ER Diagram](https://github.com/ahoo-studio/inmall-api/wiki/assets/ER Diagram-1.jpeg)
