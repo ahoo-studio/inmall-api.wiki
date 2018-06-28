@@ -5,9 +5,9 @@
 ### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
-| zoneTypeId |ID of the zone's type |No |  |
-| id | Mall Id or Shop Id |No |  |
-| limit |Maimum of number of monster|Yes | 5 |
+| zoneTypeId |ID of the zone's type | No |  |
+| id | Mall Id or Shop Id | No |  |
+| limit |Maimum of number of monster| Yes | 5 |
 ### Returns:
 ```javascript
 {
