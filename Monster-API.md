@@ -1,6 +1,6 @@
 # 5. Monsters
 
-## [...in-progress] 5.1 Get wild monsters by zoneType
+## [x] 5.1 Get wild monsters by zoneType
     GET /api/v1/wildMonster/byZone
 ### Query parameters:
 | Field | Description | Optional | Default |
@@ -9,33 +9,29 @@
 | id | Mall Id or Shop Id | No |  |
 | limit |Maimum of number of monster| Yes | 5 |
 ### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        limit : int,
-        monsters :
-        [
+    "data": {
+        "limit": 3,
+        "monsters": [
             {
-                mAddonId : int,
-                isGoldenMinutes : bool,
-                mDefaultId : int,
-                mDefaultName : string,
-                mDefaultTypeId : int,
-                mDefaultJobCategory : [int],
-                mDefaultJobLevel : int,
-                mDefaultGroupId : int,
-                mDefaultGroupLevel : int,
-                mDefaultTextDetail : text,
-                mDefaultAssetModel : string,
-                mDefaultAssetImageSlot : string,
-                mDefaultAssetVersion : int
-            }, ...
+                "id": "5b34c069bdfdd84f1fc77c7f",
+                "mDefaultId": "5b332284bdfdd84f1fbd6793",
+                "toShop": "5b34bbe41a58da6a606c9c89",
+                "toMallFloor": "5b34bc381a58da6a606c9c8e",
+                "count": 0,
+                "zoneTypeId": 1,
+                "expiredDateTime": "0001-01-01T00:00:00Z",
+                "startDateTime": "0001-01-01T00:00:00Z",
+                "isReachDateTime": true,
+                "isActive": false,
+                "isGoldenMinutes": false,
+                "createAt": "2018-06-28T11:07:49.92Z",
+                "lastModified": "2018-06-28T11:07:49.92Z"
+            }
         ]
-    }
-    errorCode : int,
-    errorMessage : string
+    },
+    "isSuccess": true
 }
 ```
 
