@@ -46,39 +46,41 @@
 ```json
 {
     "data": {
-        "defaultMonster": {
-            "id": "5b332284bdfdd84f1fbd6793",
-            "mDefaultName": "mon-1",
-            "mDefaultTypeId": 1,
-            "mDefaultJobCategories": [
-                0
-            ],
-            "mDefaultJobLevel": 1,
-            "mDefaultGroupId": 1,
-            "mDefaultGroupLevel": 1,
-            "mDefaultTextDetail": "bobo",
-            "mDefaultAssetModel": "1",
-            "mDefaultAssetImageSlot": "1",
-            "mDefaultAssetVersion": 1,
-            "createAt": "2018-06-27T05:41:51.71Z",
-            "lastModified": "2018-06-27T08:23:49.71Z"
-        },
-        "monsterPlayer": {
-            "id": "5b35c7e4bdfdd84f1fca951c",
-            "playerId": "5b2ca882bdfdd84f1fa5fe44",
-            "mPlayerName": "",
-            "mPlayerNewDateTime": "0001-01-01T00:00:00Z",
-            "mPlayerLastDateTime": "0001-01-01T00:00:00Z",
-            "mPlayerHabit": 0,
-            "mPlayerStatusHunger": 0,
-            "mPlayerStatusHappiness": 0,
-            "mPlayerStatusTreat": 0,
+        "monster": {
+            "_id": "5b35ee0508371345dc8e4dff",
+            "channelId": 0,
+            "createAt": "2018-06-29T08:29:57.696Z",
+            "lastModified": "2018-06-29T08:29:57.696Z",
+            "mDefaultId": "5b332284bdfdd84f1fbd6793",
             "mPlayerFoodAddCode": "",
             "mPlayerFoodAddSec": 0,
-            "mDefaultId": "5b332284bdfdd84f1fbd6793",
-            "channelId": 0,
-            "createAt": "2018-06-29T05:52:01.945Z",
-            "lastModified": "2018-06-29T05:52:01.945Z"
+            "mPlayerHabit": 0,
+            "mPlayerLastDateTime": "0001-01-01T00:00:00Z",
+            "mPlayerName": "",
+            "mPlayerNewDateTime": "0001-01-01T00:00:00Z",
+            "mPlayerStatusHappiness": 0,
+            "mPlayerStatusHunger": 0,
+            "mPlayerStatusTreat": 0,
+            "monstersDefault": [
+                {
+                    "_id": "5b332284bdfdd84f1fbd6793",
+                    "createAt": "2018-06-27T05:41:51.71Z",
+                    "lastModified": "2018-06-27T08:23:49.71Z",
+                    "mDefaultAssetImageSlot": "1",
+                    "mDefaultAssetModel": "1",
+                    "mDefaultAssetVersion": 1,
+                    "mDefaultGroupId": 1,
+                    "mDefaultGroupLevel": 1,
+                    "mDefaultJobCategories": [
+                        0
+                    ],
+                    "mDefaultJobLevel": 1,
+                    "mDefaultName": "mon-1",
+                    "mDefaultTextDetail": "bobo",
+                    "mDefaultTypeId": 1
+                }
+            ],
+            "playerId": "5b2ca882bdfdd84f1fa5fe44"
         }
     },
     "isSuccess": true
