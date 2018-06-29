@@ -1,6 +1,6 @@
 # 5. Monsters
 
-## [x] 5.1 Get wild monsters by zoneType
+## [x] 5.1 Get wild monster by zoneType
     GET /api/v1/wildMonster/byZone
 ### Query parameters:
 | Field | Description | Optional | Default |
@@ -35,45 +35,53 @@
 }
 ```
 
-## [ ] 5.2 Pick New monsters to bag
-    POST /api/v1/newMonster/pick
-###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| mAddonId |Monster's ID|No |
-| playerId |Player's ID|No |
-###### Returns:
-```javascript
+## [x] 5.2 Pick New monster to bag
+    POST /api/v1/wildMonster/pick
+### Forms body:
+| Field | Description | Optional | Auth
+| --- | -------------|---| --- |
+| wildMonsterId |Wild Monster's ID|No | Yes
+| playerId |Player's ID|No | Yes
+### Returns:
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        isPick : bool,
-        monster :  
-        {
-            mPlayerId : int,
-            mPlayerName : string,
-            mPlayerNewDateTime : datetime,
-            mPlayerLastDateTime :  datetime,
-            mPlayerHabit : int,
-            mPlayerStatusHunger : int,
-            mPlayerStatusHappiness : int,
-            mPlayerStatusTreat : int,
-            mDefaultId : int,
-            mDefaultName : string,
-            mDefaultTypeId : int,
-            mDefaultJobCategory : [int],
-            mDefaultJobLevel : int,
-            mDefaultGroupId : int,
-            mDefaultGroupLevel : int,
-            mDefaultTextDetail : text,
-            mDefaultAssetModel : string,
-            mDefaultAssetImageSlot : string,
-            mDefaultAssetVersion : int
+    "data": {
+        "defaultMonster": {
+            "id": "5b332284bdfdd84f1fbd6793",
+            "mDefaultName": "mon-1",
+            "mDefaultTypeId": 1,
+            "mDefaultJobCategories": [
+                0
+            ],
+            "mDefaultJobLevel": 1,
+            "mDefaultGroupId": 1,
+            "mDefaultGroupLevel": 1,
+            "mDefaultTextDetail": "bobo",
+            "mDefaultAssetModel": "1",
+            "mDefaultAssetImageSlot": "1",
+            "mDefaultAssetVersion": 1,
+            "createAt": "2018-06-27T05:41:51.71Z",
+            "lastModified": "2018-06-27T08:23:49.71Z"
+        },
+        "monsterPlayer": {
+            "id": "5b35c7e4bdfdd84f1fca951c",
+            "playerId": "5b2ca882bdfdd84f1fa5fe44",
+            "mPlayerName": "",
+            "mPlayerNewDateTime": "0001-01-01T00:00:00Z",
+            "mPlayerLastDateTime": "0001-01-01T00:00:00Z",
+            "mPlayerHabit": 0,
+            "mPlayerStatusHunger": 0,
+            "mPlayerStatusHappiness": 0,
+            "mPlayerStatusTreat": 0,
+            "mPlayerFoodAddCode": "",
+            "mPlayerFoodAddSec": 0,
+            "mDefaultId": "5b332284bdfdd84f1fbd6793",
+            "channelId": 0,
+            "createAt": "2018-06-29T05:52:01.945Z",
+            "lastModified": "2018-06-29T05:52:01.945Z"
         }
-    }
-    errorCode : int,
-    errorMessage : string
+    },
+    "isSuccess": true
 }
 ```
 
