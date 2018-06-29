@@ -63,45 +63,7 @@
     errorMessage : string
 }
 ```
-##### 9.2 Getdata channel
-    POST /api/v1/channel/join
-###### Query parameters:
-| Field | Description | Optional | Default |
-| --- | -------------|---|---|
-| shopId |ID of the shop|No |  |
-| pageIndex |Current channel in shop|Yes | 0 |
-| pageLimit |Maximu, channel in shop|Yes | 10 |
 
-###### Returns:
-```javascript
-{
-    isSuccess : bool,
-    data :
-    {
-        pageIndex : int,
-        pageLength : int,
-        pageLimit : int,
-        pageTotal : int,
-        mallId : int,
-        mallFloorId : int,
-        shopId : int,
-        channelId : int,
-        channelName : string,
-        channelName : string,
-        channels :
-        [
-            {
-                JoinchannelId : int,
-                playerId : int,
-                mPlayerId : int,
-                joinDateTime : int,
-            }, ...
-        ]
-    }
-    errorCode : int,
-    errorMessage : string
-}
-```
 ##### 9.3 Create channel
     POST /api/v1/channel/create
 ###### Query parameters:
@@ -126,6 +88,7 @@
     errorMessage : string
 }
 ```
+
 ##### 9.4 Join channel
     POST /api/v1/channel/join
 ###### Query parameters:
@@ -149,6 +112,7 @@
     errorMessage : string
 }
 ```
+
 ##### 9.5 Monster leave channel
     POST /api/v1/channel/monsterLeave
 ###### Query parameters:
