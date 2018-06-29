@@ -10,7 +10,7 @@
 
 ## 7.5 Add default item  (backend)
     POST /api/v1/itemDefault/add
-###### Query parameters:
+### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
 | itemName |Name of a item|No |
@@ -24,7 +24,7 @@
 | itemAssetImageSlot |Path of Image slot asset|No |
 | itemAssetVersion |Version of this item asset|No |
 | itemCategoryId |Id of this item category|No |
-###### Returns:
+### Returns:
 ```javascript
 {
     isSuccess : bool,
@@ -35,7 +35,7 @@
 
 ## 7.6 Update default item (backend)
     POST /api/v1/itemDefault/update
-###### Query parameters:
+### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
 | itemId |ID of this item|No |
@@ -50,7 +50,7 @@
 | itemAssetImageSlot |Path of Image slot asset|No |
 | itemAssetVersion |Version of this item asset|No |
 | itemCategoryId |Id of this item category|No |
-###### Returns:
+### Returns:
 ```javascript
 {
     isSuccess : bool,
@@ -61,12 +61,12 @@
 
 ## 7.7 Add default category item  (backend)
     POST /api/v1/categoryItemDefault/add
-###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| itemCategoryName |Name of this item category|No |
-| itemCategoryOrder |Order of this item category|Yes |
-###### Returns:
+### Query parameters:
+| Field | Description | Optional | Auth
+| --- | -------------|---| --- |
+| itemCategoryName |Name of this item category|No | admin
+| itemCategoryOrder |Order of this item category|Yes | admin
+### Returns:
 ```javascript
 {
     isSuccess : bool,
@@ -76,14 +76,13 @@
 ```
 
 ## 7.8 Update default category item  (backend)
-    POST /api/v1/categoryItemDefault/update
-###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| itemCategoryId |ID of this item category|No |
-| itemCategoryName |Name of this item category|No |
-| itemCategoryOrder |Order of this item category|Yes |
-###### Returns:
+    POST /api/v1/categoryItemDefault/update/{id: string}
+### Query parameters:
+| Field | Description | Optional | Auth
+| --- | -------------|---| --- |
+| itemCategoryName |Name of this item category|No | admin
+| itemCategoryOrder |Order of this item category|Yes | admin
+### Returns:
 ```javascript
 {
     isSuccess : bool,
