@@ -9,7 +9,7 @@
 ## 7.4 Add item in bag
 
 ## 7.5 Add default item  (backend)
-    POST /api/v1/itemDefault/add
+    POST /api/v1/item/add
 ### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
@@ -34,7 +34,7 @@
 ```
 
 ## 7.6 Update default item (backend)
-    POST /api/v1/itemDefault/update
+    POST /api/v1/item/update
 ### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
