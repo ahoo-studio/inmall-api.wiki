@@ -1,8 +1,8 @@
 # 9. Channels
 
-##### 9.1 Getdata channels list
-    POST /api/v1/channel/list/byShop
-###### Query parameters:
+## [ ] 9.1 Get data channels list
+    GET /api/v1/channel/list/byShop/{id: string}?page=0&limit=10
+### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
 | shopId |ID of this shop|No |  |
@@ -10,7 +10,7 @@
 | pageLimit |Maximum page of channels|Yes | 10 |
 
     POST /api/v1/channel/list/byFloor
-###### Query parameters:
+### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
 | mallFloorId |ID of this floor in mall|No |  |
@@ -18,7 +18,7 @@
 | pageLimit |Maximum floor in mall|Yes | 10 |
 
     POST /api/v1/channel/list/byMall
-###### Query parameters:
+### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
 | mallId ||No |  |
@@ -28,7 +28,7 @@
 | pageLimit ||Yes | 10 |
 
     POST /api/v1/channel/list/byPlayer
-###### Query parameters:
+### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
 | playerId |ID of this mall|No |  |
@@ -36,7 +36,7 @@
 | isLessChannelMax |True when the current channel is under maximum setting|Yes | true |
 | pageIndex |Current channel |Yes | 0 |
 | pageLimit |Maximum channel|Yes | 10 |
-###### Returns:
+### Returns:
 ```javascript
 {
     isSuccess : bool,
@@ -64,19 +64,19 @@
 }
 ```
 
-##### 9.3 Create channel
+## [... in-progress] 9.2 Create channel
     POST /api/v1/channel/create
-###### Query parameters:
-| Field | Description | Optional | Default |
-| --- | -------------|---| --- |
-| channelName |Name of the channel|No | |
-| channelPassword |Password of the channel|No | |
-| isAuto |Auto generate or not|Yes | |
-| shopId |ID of the shop|Yes | |
-| joinNow |Can join or not|No | false |
-| playerId |ID of the player|No | -1 |
-| mPlayerId |ID of the monster|No | -1 |
-###### Returns:
+### JSON body:
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---| --- | --- |
+| channelName |Name of the channel|No | | Yes
+| channelPassword |Password of the channel|No | | Yes
+| isAuto |Auto generate or not|Yes | | Yes
+| shopId |ID of the shop|Yes | | Yes
+| joinNow |Can join or not|No | false | Yes
+| playerId |ID of the player|No | -1 | Yes
+| mPlayerId |ID of the monster|No | -1 | Yes
+### Returns:
 ```javascript
 {
     isSuccess : bool,
@@ -89,15 +89,15 @@
 }
 ```
 
-##### 9.4 Join channel
+## [ ] 9.3 Join channel
     POST /api/v1/channel/join
-###### Query parameters:
+### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
 | channelId |ID of the channel|No |
 | playerId |ID of the player|No |
 | mPlayerId |monster's ID of the player|No |
-###### Returns:
+### Returns:
 ```javascript
 {
     isSuccess : bool,
@@ -113,14 +113,14 @@
 }
 ```
 
-##### 9.5 Monster leave channel
+## [ ] 9.4 Monster leave channel
     POST /api/v1/channel/monsterLeave
-###### Query parameters:
+### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
 | channelId |ID of the Channel|No |
 | mPlayerId |Monster's ID of the player|No |
-###### Returns:
+### Returns:
 ```javascript
 {
     isSuccess : bool,
