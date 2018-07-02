@@ -11,7 +11,7 @@
 * [x] [6. ZoneType](https://github.com/ahoo-studio/inmall-api/wiki/Zone-API)
 * [ ] [7. Item](https://github.com/ahoo-studio/inmall-api/wiki/Items-API)
 * [ ] [8. Mall](https://github.com/ahoo-studio/inmall-api/wiki/Mall-API)
-* [ ] [9. Channel](https://github.com/ahoo-studio/inmall-api/wiki/Channels-API)
+* [...in-progress] [9. Channel](https://github.com/ahoo-studio/inmall-api/wiki/Channels-API)
 * [ ] [10. User](https://github.com/ahoo-studio/inmall-api/wiki/Users-API)
 * [ ] [PrivacyPolicy](###%2010.%20PrivacyPolicy)
 

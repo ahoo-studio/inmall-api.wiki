@@ -1,14 +1,16 @@
 # 9. Channels
 
 ## [ ] 9.1 Get data channels list
-    GET /api/v1/channel/list/byShop/{id: string}?page=0&limit=10
+### [ ] 9.1.1 By shopId
+    GET /api/v1/channel/byShop/{id: string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
-| shopId |ID of this shop|No |  |
+| id |ID of this shop|No |  |
 | pageIndex |Current page of channels|Yes | 0 |
 | pageLimit |Maximum page of channels|Yes | 10 |
 
+### [ ] 9.1.2 By FloorId
     POST /api/v1/channel/list/byFloor
 ### Query parameters:
 | Field | Description | Optional | Default |
@@ -17,7 +19,8 @@
 | pageIndex |Currnt floor in mall|Yes | 0 |
 | pageLimit |Maximum floor in mall|Yes | 10 |
 
-    POST /api/v1/channel/list/byMall
+### [ ] 9.1.3 By MallId
+    POST /api/v1/channel/byMall
 ### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
@@ -27,7 +30,8 @@
 | pageIndex ||Yes | 0 |
 | pageLimit ||Yes | 10 |
 
-    POST /api/v1/channel/list/byPlayer
+### [ ] 9.1.4 By PlayerId
+    POST /api/v1/channel/byPlayer
 ### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
