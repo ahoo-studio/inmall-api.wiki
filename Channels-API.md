@@ -99,27 +99,29 @@
 }
 ```
 
-## [ ] 9.3 Join channel
+## [x] 9.3 Join channel
     POST /api/v1/channel/join
-### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| channelId |ID of the channel|No |
-| playerId |ID of the player|No |
-| mPlayerId |monster's ID of the player|No |
+### Form data:
+| Field | Description | Optional | Auth
+| --- | -------------|---| --- |
+| channelId |ID of the channel|No | Yes
+| mPlayerId |monster's ID of the player|No | Yes
 ### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        isJoin : bool,
-        channelId : int,
-        playerId : int,
-        mPlayerId : int,
-    }
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "isJoin": true,
+        "joinChannel": {
+            "id": "5b39ecdf08371382e64450c0",
+            "channelId": "5b39c2a10837135993b36657",
+            "playerId": "5b306dbdbdfdd84f1fae8b40",
+            "mPlayerId": "5b35ee0508371345dc8e4dff",
+            "joinDateTime": "2018-07-02T09:14:07.703Z",
+            "createAt": "2018-07-02T09:14:07.703Z",
+            "lastModified": "0001-01-01T00:00:00Z"
+        }
+    },
+    "isSuccess": true
 }
 ```
 
