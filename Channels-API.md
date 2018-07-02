@@ -125,23 +125,20 @@
 }
 ```
 
-## [ ] 9.4 Monster leave channel
-    POST /api/v1/channel/monsterLeave
-### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| channelId |ID of the Channel|No |
-| mPlayerId |Monster's ID of the player|No |
+## [x] 9.4 Monster leave channel
+    POST /api/v1/channel/monsterLeave  
+### Form data:
+| Field | Description | Optional | Auth
+| --- | -------------|---| --- |
+| channelId |ID of the Channel|No | Yes
+| mPlayerId |Monster's ID of the player|No | Yes
 ### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        isMonsterLeave : bool,
-        isRemoveChannel : bool,
-    }
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "isMonsterLeave": true,
+        "isRemoveChannel": true
+    },
+    "isSuccess": true
 }
 ```
