@@ -64,28 +64,38 @@
 }
 ```
 
-## [... in-progress] 9.2 Create channel
+## [x] 9.2 Create channel
     POST /api/v1/channel/create
 ### JSON body:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---| --- | --- |
-| channelName |Name of the channel|No | | Yes
-| channelPassword |Password of the channel|No | | Yes
-| isAuto |Auto generate or not|Yes | | Yes
-| shopId |ID of the shop|Yes | | Yes
 | joinNow |Can join or not|No | false | Yes
-| playerId |ID of the player|No | -1 | Yes
 | mPlayerId |ID of the monster|No | -1 | Yes
+| channel | Channel info | No | - | Yes
+
+**Channel Info**
+| Field | Description | Optional 
+| --- | -------------|---| --- | 
+| channelName | Name of the channel| No | 
+| channelPassword | Password of the channel| No |
+| isAuto | Auto generate or not| Yes |
+| shopId | ID of the shop| Yes |
+| maxCapacity| Max count of channel | Yes
+
 ### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        channelId : int,
-    }
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "5b39c2a10837135993b36657",
+        "channelName": "test-channel",
+        "channelPassword": "aaaa",
+        "isAuto": false,
+        "shopId": 0,
+        "maxCapacity": 25,
+        "createAt": "2018-07-02T06:13:53.233Z",
+        "lastModified": "0001-01-01T00:00:00Z"
+    },
+    "isSuccess": true
 }
 ```
 
