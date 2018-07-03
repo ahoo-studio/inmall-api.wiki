@@ -13,7 +13,14 @@
 ```json
 {
     "data": {
-        "channels": [
+        "pageIndex": 0,
+        "pageLimit": 10,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        },
+        "shops": [
             {
                 "id": "5b3afe400837131c5579cf70",
                 "channelName": "create-channel-with-shop",
@@ -24,14 +31,7 @@
                 "createAt": "2018-07-03T04:40:32.452Z",
                 "lastModified": "0001-01-01T00:00:00Z"
             }
-        ],
-        "pageIndex": 0,
-        "pageLimit": 10,
-        "pages": 1,
-        "paging": {
-            "next": "",
-            "previous": ""
-        }
+        ]
     },
     "isSuccess": true
 }
@@ -49,14 +49,7 @@
 ```json
 {
     "data": {
-        "pageIndex": 0,
-        "pageLimit": 1,
-        "pages": 1,
-        "paging": {
-            "next": "",
-            "previous": ""
-        },
-        "shops": [
+        "floors": [
             {
                 "_id": "5b34bbe41a58da6a606c9c89",
                 "channels": [
@@ -73,13 +66,20 @@
                 "mallFloorId": "5b34bc381a58da6a606c9c8e",
                 "shopName": "seven-eleven"
             }
-        ]
+        ],
+        "pageIndex": 0,
+        "pageLimit": 1,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        }
     },
     "isSuccess": true
 }
 ```
 
-## [ ] 9.1.3 By MallId
+## [...] 9.1.3 By MallId
     POST /api/v1/channel/byMall
 ### Query parameters:
 | Field | Description | Optional | Default |
@@ -89,6 +89,44 @@
 | isLessChannelMax ||Yes | true |
 | pageIndex ||Yes | 0 |
 | pageLimit ||Yes | 10 |
+### Return:
+```json
+{
+    "data": {
+        "malls": [
+            {
+                "_id": "5b34bc381a58da6a606c9c8e",
+                "channels": [
+                    {
+                        "_id": "5b3afe400837131c5579cf70",
+                        "channelName": "create-channel-with-shop",
+                        "channelPassword": "bbbb",
+                        "createAt": "2018-07-03T04:40:32.452Z",
+                        "isAuto": false,
+                        "maxCapacity": 25,
+                        "shopId": "5b34bbe41a58da6a606c9c89"
+                    }
+                ],
+                "mallFloorName": "G",
+                "mallId": "5b3b2d32b733055dca37bf7b",
+                "shops": {
+                    "_id": "5b34bbe41a58da6a606c9c89",
+                    "mallFloorId": "5b34bc381a58da6a606c9c8e",
+                    "shopName": "seven-eleven"
+                }
+            }
+        ],
+        "pageIndex": 0,
+        "pageLimit": 10,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        }
+    },
+    "isSuccess": true
+}
+```
 
 ## [ ] 9.1.4 By PlayerId
     POST /api/v1/channel/byPlayer
