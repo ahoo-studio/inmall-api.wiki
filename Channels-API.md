@@ -1,7 +1,7 @@
 # 9. Channels
 
 ## [ ] 9.1 Get data channels list
-### [ ] 9.1.1 By shopId
+### [x] 9.1.1 By shopId
     GET /api/v1/channel/byShop/{id: string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default |
@@ -9,15 +9,75 @@
 | id |ID of this shop|No |  |
 | pageIndex |Current page of channels|Yes | 0 |
 | pageLimit |Maximum page of channels|Yes | 10 |
+### Return:
+```json
+{
+    "data": {
+        "channels": [
+            {
+                "id": "5b3afe400837131c5579cf70",
+                "channelName": "create-channel-with-shop",
+                "channelPassword": "bbbb",
+                "isAuto": false,
+                "shopId": "5b34bbe41a58da6a606c9c89",
+                "maxCapacity": 25,
+                "createAt": "2018-07-03T04:40:32.452Z",
+                "lastModified": "0001-01-01T00:00:00Z"
+            }
+        ],
+        "pageIndex": 0,
+        "pageLimit": 10,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        }
+    },
+    "isSuccess": true
+}
+```
 
-### [ ] 9.1.2 By FloorId
-    POST /api/v1/channel/list/byFloor
+### [x] 9.1.2 By FloorId
+    POST /api/v1/channel/byFloor/{id: string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
-| mallFloorId |ID of this floor in mall|No |  |
+| id |ID of this floor in mall|No |  |
 | pageIndex |Currnt floor in mall|Yes | 0 |
 | pageLimit |Maximum floor in mall|Yes | 10 |
+### Return:
+```json
+{
+    "data": {
+        "pageIndex": 0,
+        "pageLimit": 1,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        },
+        "shops": [
+            {
+                "_id": "5b34bbe41a58da6a606c9c89",
+                "channels": [
+                    {
+                        "_id": "5b3afe400837131c5579cf70",
+                        "channelName": "create-channel-with-shop",
+                        "channelPassword": "bbbb",
+                        "createAt": "2018-07-03T04:40:32.452Z",
+                        "isAuto": false,
+                        "maxCapacity": 25,
+                        "shopId": "5b34bbe41a58da6a606c9c89"
+                    }
+                ],
+                "mallFloorId": "5b34bc381a58da6a606c9c8e",
+                "shopName": "seven-eleven"
+            }
+        ]
+    },
+    "isSuccess": true
+}
+```
 
 ### [ ] 9.1.3 By MallId
     POST /api/v1/channel/byMall
@@ -41,7 +101,7 @@
 | pageIndex |Current channel |Yes | 0 |
 | pageLimit |Maximum channel|Yes | 10 |
 ### Returns:
-```javascript
+```json
 {
     isSuccess : bool,
     data :
@@ -65,6 +125,30 @@
     }
     errorCode : int,
     errorMessage : string
+}
+{
+    "data": {
+        "channels": [
+            {
+                "id": "5b3afe400837131c5579cf70",
+                "channelName": "create-channel-with-shop",
+                "channelPassword": "bbbb",
+                "isAuto": false,
+                "shopId": "5b34bbe41a58da6a606c9c89",
+                "maxCapacity": 25,
+                "createAt": "2018-07-03T04:40:32.452Z",
+                "lastModified": "0001-01-01T00:00:00Z"
+            }
+        ],
+        "pageIndex": 0,
+        "pageLimit": 10,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        }
+    },
+    "isSuccess": true
 }
 ```
 
