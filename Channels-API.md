@@ -1,7 +1,7 @@
 # 9. Channels
 
-## [ ] 9.1 Get data channels list
-### [x] 9.1.1 By shopId
+## 9.1 Get channels list
+## [x] 9.1.1 By shopId
     GET /api/v1/channel/byShop/{id: string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default |
@@ -37,7 +37,7 @@
 }
 ```
 
-### [x] 9.1.2 By FloorId
+## [x] 9.1.2 By FloorId
     POST /api/v1/channel/byFloor/{id: string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default |
@@ -79,7 +79,7 @@
 }
 ```
 
-### [ ] 9.1.3 By MallId
+## [ ] 9.1.3 By MallId
     POST /api/v1/channel/byMall
 ### Query parameters:
 | Field | Description | Optional | Default |
@@ -90,7 +90,7 @@
 | pageIndex ||Yes | 0 |
 | pageLimit ||Yes | 10 |
 
-### [ ] 9.1.4 By PlayerId
+## [ ] 9.1.4 By PlayerId
     POST /api/v1/channel/byPlayer
 ### Query parameters:
 | Field | Description | Optional | Default |
