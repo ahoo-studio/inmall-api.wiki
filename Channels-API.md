@@ -7,6 +7,8 @@
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
 | id |ID of this shop|No |  |
+| isAuto | - | Yes | true |
+| availableChannel | - |Yes | true |
 | pageIndex |Current page of channels|Yes | 0 |
 | pageLimit |Maximum page of channels|Yes | 10 |
 ### Return:
@@ -25,9 +27,10 @@
                 "id": "5b3afe400837131c5579cf70",
                 "channelName": "create-channel-with-shop",
                 "channelPassword": "bbbb",
-                "isAuto": false,
+                "isAuto": true,
                 "shopId": "5b34bbe41a58da6a606c9c89",
                 "maxCapacity": 25,
+                "capacity": 1,
                 "createAt": "2018-07-03T04:40:32.452Z",
                 "lastModified": "0001-01-01T00:00:00Z"
             }
@@ -37,12 +40,14 @@
 }
 ```
 
-## [x] 9.1.2 By FloorId
+## [...] 9.1.2 By FloorId
     POST /api/v1/channel/byFloor/{id: string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
 | id |ID of this floor in mall|No |  |
+| isAuto | - | Yes | true |
+| availableChannel | - |Yes | true |
 | pageIndex |Currnt floor in mall|Yes | 0 |
 | pageLimit |Maximum floor in mall|Yes | 10 |
 ### Return:
@@ -80,15 +85,15 @@
 ```
 
 ## [...] 9.1.3 By MallId
-    POST /api/v1/channel/byMall
+    POST /api/v1/channel/byMall/{id: string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
-| mallId ||No |  |
-| isAuto ||Yes | true |
-| isLessChannelMax ||Yes | true |
-| pageIndex ||Yes | 0 |
-| pageLimit ||Yes | 10 |
+| mallId | - | No |  |
+| isAuto | - | Yes | true |
+| availableChannel | - |Yes | true |
+| pageIndex | - | Yes | 0 |
+| pageLimit | - | Yes | 10 |
 ### Return:
 ```json
 {
@@ -134,8 +139,8 @@
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
 | playerId |ID of this mall|No |  |
-| isAuto |Auto generate or not|Yes | true |
-| isLessChannelMax |True when the current channel is under maximum setting|Yes | true |
+| isAuto | - | Yes | true |
+| availableChannel | - |Yes | true |
 | pageIndex |Current channel |Yes | 0 |
 | pageLimit |Maximum channel|Yes | 10 |
 ### Returns:
@@ -200,13 +205,13 @@
 | channel | Channel info | No | - | Yes
 
 ### Channel Info:  
-| Field | Description | Optional 
-| ----- | ----------- |---------| 
-| channelName | Name of the channel| No | 
-| channelPassword | Password of the channel| No |
-| isAuto | Auto generate or not| Yes |
-| shopId | ID of the shop| Yes |
-| maxCapacity| Max count of channel | Yes
+| Field | Description | Default | Optional 
+| ----- | ----------- |---------| --- | 
+| channelName | Name of the channel| - | No | 
+| channelPassword | Password of the channel| - | No |
+| isAuto | Auto generate or not| true | Yes |
+| shopId | ID of the shop| - | Yes |
+| maxCapacity| Max count of channel | 25 | Yes
 
 ### Returns:
 ```json
