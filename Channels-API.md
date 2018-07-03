@@ -77,9 +77,9 @@
 | mPlayerId |ID of the monster|No | -1 | Yes
 | channel | Channel info | No | - | Yes
 
-### Channel Info
+### Channel Info:  
 | Field | Description | Optional 
-| --- | -------------|---| --- | 
+| ----- | ----------- |---------| 
 | channelName | Name of the channel| No | 
 | channelPassword | Password of the channel| No |
 | isAuto | Auto generate or not| Yes |
