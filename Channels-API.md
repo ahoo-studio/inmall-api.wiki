@@ -212,54 +212,36 @@
 }
 ```
 
-## [...] 9.1.4 By PlayerId
+## [x] 9.1.4 By PlayerId
     POST /api/v1/channel/byPlayer/{id: string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
 | id |ID of this player|No |  |
-| isAuto | - | Yes | true |
-| availableChannel | - |Yes | true |
 | page |Current channel |Yes | 0 |
 | limit |Maximum channel|Yes | 10 |
 ### Returns:
 ```json
 {
-    isSuccess : bool,
-    data :
-    {
-        pageIndex : int,
-        pageLength : int,
-        pageLimit : int,
-        pageTotal : int,
-        mallId : int,
-        mallFloorId : int,
-        shops :
-        [
-            {
-                channelId : int,
-                channelName : string,
-                channelPassword : string,
-                isAuto : bool,
-                shopId : int,
-            }, ...
-        ]
-    }
-    errorCode : int,
-    errorMessage : string
-}
-{
     "data": {
-        "channels": [
+        "joinChannels": [
             {
-                "id": "5b3afe400837131c5579cf70",
-                "channelName": "create-channel-with-shop",
-                "channelPassword": "bbbb",
-                "isAuto": false,
-                "shopId": "5b34bbe41a58da6a606c9c89",
-                "maxCapacity": 25,
-                "createAt": "2018-07-03T04:40:32.452Z",
-                "lastModified": "0001-01-01T00:00:00Z"
+                "_id": "5b3b4f790837132c9507202d",
+                "channel": {
+                    "_id": "5b3afe400837131c5579cf70",
+                    "capacity": 25,
+                    "channelName": "create-channel-with-shop",
+                    "channelPassword": "bbbb",
+                    "createAt": "2018-07-03T04:40:32.452Z",
+                    "isAuto": true,
+                    "maxCapacity": 25,
+                    "shopId": "5b34bbe41a58da6a606c9c89"
+                },
+                "channelId": "5b3afe400837131c5579cf70",
+                "createAt": "2018-07-03T10:27:05.745Z",
+                "joinDateTime": "2018-07-03T10:27:05.745Z",
+                "mPlayerId": "5b35ee0508371345dc8e4dff",
+                "playerId": "5b306dbdbdfdd84f1fae8b40"
             }
         ],
         "pageIndex": 0,
