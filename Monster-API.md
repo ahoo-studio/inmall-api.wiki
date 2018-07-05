@@ -3,11 +3,11 @@
 ## [x] 5.1 Get wild monster by zoneType
     GET /api/v1/wildMonster/byZone
 ### Query parameters:
-| Field | Description | Optional | Default |
-| --- | -------------|---|---|
-| zoneTypeId |ID of the zone's type | No |  |
-| id | Mall Id or Shop Id | No |  |
-| limit |Maimum of number of monster| Yes | 5 |
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---|---| --- |
+| zoneTypeId |ID of the zone's type | No |  | Yes
+| id | Mall Id or Shop Id | No |  | Yes
+| limit |Maimum of number of monster| Yes | 5 | Yes
 ### Returns:
 ```json
 {
@@ -42,6 +42,7 @@
 | --- | -------------|---| --- |
 | wildMonsterId |Wild Monster's ID|No | Yes
 | playerId |Player's ID|No | Yes
+
 ### Returns:
 ```json
 {
@@ -206,7 +207,7 @@
 
 ## [x] 5.7 Get data default monster info
     GET /api/v1/monsterDefault/info/{id: string}
-### Query parameters:
+### Url Parameters:
 | Field | Description | Optional | Auth
 | --- | -------------| --- | --- |
 | id |Default monster's ID of a player|No | Yes
@@ -278,7 +279,7 @@
 
 ## [x] 5.9 Add default monsters  (backend)
     POST /api/v1/monsterDefault/add
-### Query parameters:
+### JSON body:
 | Field | Description | Optional |
 | --- | -------------|---|
 | mDefaultName |Name of default monster|No |
@@ -293,32 +294,30 @@
 ### Returns:
 ```json
 {
-    "data": [
-        {
-            "id": "5b332284bdfdd84f1fbd6793",
-            "mDefaultName": "mon-1",
-            "mDefaultTypeId": 1,
-            "mDefaultJobCategories": [
-                0
-            ],
-            "mDefaultJobLevel": 1,
-            "mDefaultGroupId": 1,
-            "mDefaultGroupLevel": 1,
-            "mDefaultTextDetail": "",
-            "mDefaultAssetModel": "1",
-            "mDefaultAssetImageSlot": "1",
-            "mDefaultAssetVersion": 1,
-            "createAt": "2018-06-27T05:41:51.71Z",
-            "lastModified": "2018-06-27T05:41:51.71Z"
-        }
-    ],
+    "data": {
+        "id": "5b3dba2c083713ffc0c12788",
+        "mDefaultName": "mon-2",
+        "mDefaultTypeId": 1,
+        "mDefaultJobCategories": [
+            0
+        ],
+        "mDefaultJobLevel": 1,
+        "mDefaultGroupId": 1,
+        "mDefaultGroupLevel": 1,
+        "mDefaultTextDetail": "bobo",
+        "mDefaultAssetModel": "1",
+        "mDefaultAssetImageSlot": "1",
+        "mDefaultAssetVersion": 1,
+        "createAt": "2018-07-05T06:26:52.578Z",
+        "lastModified": "2018-07-05T06:26:52.578Z"
+    },
     "isSuccess": true
 }
 ```
 
 ## [x] 5.10 Update default monsters (backend)
     POST /api/v1/monsterDefault/{id: string}
-### Query parameters:
+### JSON body:
 | Field | Description | Optional |
 | --- | -------------|---|
 | mDefaultName |Name of default monster|No |
@@ -330,6 +329,7 @@
 | mDefaultTextDetail |Detail in text of this default monster|Yes |
 | mDefaultAssetImageSlot |Path of the Image slot|No |
 | mDefaultAssetVersion |Version of this monster asset|No |
+
 ### Returns:
 ```json
 {
