@@ -189,51 +189,47 @@
 }
 ```
 
-## [...] 5.6 Get data Monsters in bag
-    POST /api/v1/monster/inbag/{playerId : string}?page=0&limit=10
+## [x] 5.6 Get data Monsters in bag
+    GET /api/v1/monster/inbag/{playerId : string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
-| playerId |Player's ID|No | 0 | Yes
+| playerId |Player's ID|No | - | Yes
 | page |Current page of monster in bag|Yes | 0 | Yes
 | limit |Maximum page of the bag|Yes | 10 | Yes
 ### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        pageIndex : int,
-        pageLength : int,
-        pageLimit : int,
-        pageTotal : int,
-        monsters :
-        [
+    "data": {
+        "monsters": [
             {
-                mPlayerId : int,
-                mPlayerName : string,
-                mPlayerNewDateTime : datetime,
-                mPlayerLastDateTime :  datetime,
-                mPlayerHabit : int,
-                mPlayerStatusHunger : int,
-                mPlayerStatusHappiness : int,
-                mPlayerStatusTreat : int,
-                mDefaultId : int,
-                mDefaultName : string,
-                mDefaultTypeId : int,
-                mDefaultJobCategory : [int],
-                mDefaultJobLevel : int,
-                mDefaultGroupId : int,
-                mDefaultGroupLevel : int,
-                mDefaultTextDetail : text,
-                mDefaultAssetModel : string,
-                mDefaultAssetImageSlot : string,
-                mDefaultAssetVersion : int
-            }, ...
-        ]
-    }
-    errorCode : int,
-    errorMessage : string
+                "_id": "5b3db647083713eb63be397e",
+                "channelId": 0,
+                "createAt": "2018-07-05T06:10:15.464Z",
+                "joinChannels": [],
+                "lastModified": "2018-07-05T06:10:15.464Z",
+                "mDefaultId": "5b332284bdfdd84f1fbd6793",
+                "mPlayerFoodAddCode": "",
+                "mPlayerFoodAddSec": 0,
+                "mPlayerHabit": 0,
+                "mPlayerLastDateTime": "0001-01-01T00:00:00Z",
+                "mPlayerName": "",
+                "mPlayerNewDateTime": "0001-01-01T00:00:00Z",
+                "mPlayerStatusHappiness": 0,
+                "mPlayerStatusHunger": 0,
+                "mPlayerStatusTreat": 0,
+                "playerId": "5b2ca882bdfdd84f1fa5fe44"
+            }
+        ],
+        "pageIndex": 0,
+        "pageLimit": 5,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        }
+    },
+    "isSuccess": true
 }
 ```
 
