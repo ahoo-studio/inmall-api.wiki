@@ -40,7 +40,7 @@
 }
 ```
 
-## [...] 9.1.2 By FloorId
+## [x] 9.1.2 By FloorId
     POST /api/v1/channel/byFloor/{id: string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default |
@@ -54,31 +54,47 @@
 ```json
 {
     "data": {
-        "floors": [
-            {
-                "_id": "5b34bbe41a58da6a606c9c89",
-                "channels": [
-                    {
-                        "_id": "5b3afe400837131c5579cf70",
-                        "channelName": "create-channel-with-shop",
-                        "channelPassword": "bbbb",
-                        "createAt": "2018-07-03T04:40:32.452Z",
-                        "isAuto": false,
-                        "maxCapacity": 25,
-                        "shopId": "5b34bbe41a58da6a606c9c89"
-                    }
-                ],
-                "mallFloorId": "5b34bc381a58da6a606c9c8e",
-                "shopName": "seven-eleven"
-            }
-        ],
         "pageIndex": 0,
-        "pageLimit": 1,
+        "pageLimit": 10,
         "pages": 1,
         "paging": {
             "next": "",
             "previous": ""
-        }
+        },
+        "shops": [
+            {
+                "id": "5b34bbe41a58da6a606c9c89",
+                "channels": {
+                    "id": "5b3afe400837131c5579cf70",
+                    "channelName": "create-channel-with-shop",
+                    "channelPassword": "bbbb",
+                    "isAuto": true,
+                    "shopId": "5b34bbe41a58da6a606c9c89",
+                    "maxCapacity": 25,
+                    "capacity": 25,
+                    "createAt": "2018-07-03T04:40:32.452Z",
+                    "lastModified": "0001-01-01T00:00:00Z"
+                },
+                "mallFloorId": "5b34bc381a58da6a606c9c8e",
+                "shopName": "seven-eleven"
+            },
+            {
+                "id": "5b34bbe41a58da6a606c9c89",
+                "channels": {
+                    "id": "5b3b70baf2ef3847208b5977",
+                    "channelName": "create-channel-with-shop 2",
+                    "channelPassword": "bbbbbb",
+                    "isAuto": true,
+                    "shopId": "5b34bbe41a58da6a606c9c89",
+                    "maxCapacity": 25,
+                    "capacity": 1,
+                    "createAt": "2018-07-03T04:40:32.452Z",
+                    "lastModified": "0001-01-01T00:00:00Z"
+                },
+                "mallFloorId": "5b34bc381a58da6a606c9c8e",
+                "shopName": "seven-eleven"
+            }
+        ]
     },
     "isSuccess": true
 }
