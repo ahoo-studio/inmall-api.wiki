@@ -212,16 +212,16 @@
 }
 ```
 
-## [ ] 9.1.4 By PlayerId
-    POST /api/v1/channel/byPlayer
+## [...] 9.1.4 By PlayerId
+    POST /api/v1/channel/byPlayer/{id: string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
-| playerId |ID of this mall|No |  |
+| id |ID of this player|No |  |
 | isAuto | - | Yes | true |
 | availableChannel | - |Yes | true |
-| pageIndex |Current channel |Yes | 0 |
-| pageLimit |Maximum channel|Yes | 10 |
+| page |Current channel |Yes | 0 |
+| limit |Maximum channel|Yes | 10 |
 ### Returns:
 ```json
 {
