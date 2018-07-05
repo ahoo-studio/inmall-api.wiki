@@ -1,8 +1,8 @@
 # 0. Authentication API.
 
-## 0.1 Register or login (Microsoft Azure AD B2C)
+## [...] 0.1 Register or login (Microsoft Azure AD B2C)
     POST /api/v1/auth/registerOrLogin/microsoftAD
-**Query parameters:**
+### Query parameters:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | `JWTToken` |Login Microsoft Azure ADB2C|No|
@@ -15,7 +15,7 @@ Player -> coin = 500
 Player -> diamond = 0
 Player -> costumeSelectId = -1
 ```
-**Returns:**
+### Returns:
 ```javascript
 {
     isSuccess : bool,
@@ -29,9 +29,9 @@ Player -> costumeSelectId = -1
 }
 ```
 
-## 0.2 Register or login (Facebook)
+## [x] 0.2 Register or login (Facebook)
     POST /api/v1/auth/registerOrLogin/facebook
-**Query parameters:**
+### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | `authenToken` |Facebook user access token|No|
@@ -45,7 +45,7 @@ Player -> coin = 500
 Player -> diamond = 0
 Player -> costumeSelectId = -1
 ```
-**Returns:**
+### Returns:
 ```json
 {
     "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMmNhODgxYmRmZGQ4NGYxZmE1ZmU0MCIsImV4cCI6MTUyOTc0MDA1NSwiaWF0IjoxNTI5NjUzNjU1LCJpc3MiOiJhaG9vLXN0dWRpby5jby50aCJ9.NXuT7_IH8ScQI9riJpkO0fHZ_3OjUFyS80Ua_vHS0q4",
@@ -53,13 +53,13 @@ Player -> costumeSelectId = -1
 }
 ```
 
-## 0.3 RefreshToken
+## [x] 0.3 RefreshToken
     GET /api/v1/auth/refreshToken
-**Query parameters:**
+### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | `Authorization` | Access token| No|
-**Return**
+### Return:
 ``` json
 {
     "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMzA2ZGJkYmRmZGQ4NGYxZmFlOGI0MCIsImV4cCI6MTUzMDE1ODY0NiwiaWF0IjoxNTMwMDcyMjQ2LCJpc3MiOiJuYXR0YXBvbi5yQGxpdmUuY29tIn0.XghHHAg5qKRLqYuQ7g7Y7qolT4YeAlbwJrQcGDp1AHQ",
