@@ -138,20 +138,35 @@
 }
 ```
 
-## [ ] 5.4 Update data updateFood
-    POST /api/v1/monster/updateFood
-###### Query parameters:
+## [x] 5.4 Update data monster food
+    POST /api/v1/monster/food/{mPlayerId: string}
+### Form data:
 | Field | Description | Optional |
 | --- | -------------|---|
-| mPlayerId |Monster's ID of this player|No |
 | mPlayerStatusFood |Add food's Code to monster|Yes |
 | mPlayerFoodDatetime |Add time in seconds to this monster|Yes |
-###### Returns:
-```javascript
+### Returns:
+```json
 {
-    isSuccess : bool,
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "5b35ee0508371345dc8e4dff",
+        "playerId": "5b2ca882bdfdd84f1fa5fe44",
+        "mPlayerName": "",
+        "mPlayerNewDateTime": "0001-01-01T00:00:00Z",
+        "mPlayerLastDateTime": "0001-01-01T00:00:00Z",
+        "mPlayerHabit": 0,
+        "mPlayerStatusFood": 1,
+        "mPlayerStatusHappiness": 0,
+        "mPlayerStatusHealth": 0,
+        "mPlayerFoodDatetime": "2018-07-05T12:20:53.907Z",
+        "mPlayerHappinessDatetime": "0001-01-01T00:00:00Z",
+        "mPlayerHealthDatetime": "0001-01-01T00:00:00Z",
+        "mDefaultId": "5b332284bdfdd84f1fbd6793",
+        "channelId": "",
+        "createAt": "2018-06-29T08:29:57.696Z",
+        "lastModified": "2018-07-05T12:16:00.156Z"
+    },
+    "isSuccess": true
 }
 ```
 
