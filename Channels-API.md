@@ -64,7 +64,17 @@
         "shops": [
             {
                 "id": "5b34bbe41a58da6a606c9c89",
-                "channels": {
+                "shopName": "seven-eleven",
+                "shopDetail": "",
+                "shopFloor": 0,
+                "mapLat": 0,
+                "mapLong": 0,
+                "mallFloorId": "5b34bc381a58da6a606c9c8e",
+                "shopAssetId": "",
+                "shopLogo": "",
+                "createAt": "0001-01-01T00:00:00Z",
+                "lastModified": "0001-01-01T00:00:00Z",
+                "channel": {
                     "id": "5b3afe400837131c5579cf70",
                     "channelName": "create-channel-with-shop",
                     "channelPassword": "bbbb",
@@ -74,13 +84,21 @@
                     "capacity": 25,
                     "createAt": "2018-07-03T04:40:32.452Z",
                     "lastModified": "0001-01-01T00:00:00Z"
-                },
-                "mallFloorId": "5b34bc381a58da6a606c9c8e",
-                "shopName": "seven-eleven"
+                }
             },
             {
                 "id": "5b34bbe41a58da6a606c9c89",
-                "channels": {
+                "shopName": "seven-eleven",
+                "shopDetail": "",
+                "shopFloor": 0,
+                "mapLat": 0,
+                "mapLong": 0,
+                "mallFloorId": "5b34bc381a58da6a606c9c8e",
+                "shopAssetId": "",
+                "shopLogo": "",
+                "createAt": "0001-01-01T00:00:00Z",
+                "lastModified": "0001-01-01T00:00:00Z",
+                "channel": {
                     "id": "5b3b70baf2ef3847208b5977",
                     "channelName": "create-channel-with-shop 2",
                     "channelPassword": "bbbbbb",
@@ -90,9 +108,7 @@
                     "capacity": 1,
                     "createAt": "2018-07-03T04:40:32.452Z",
                     "lastModified": "0001-01-01T00:00:00Z"
-                },
-                "mallFloorId": "5b34bc381a58da6a606c9c8e",
-                "shopName": "seven-eleven"
+                }
             }
         ]
     },
@@ -100,7 +116,7 @@
 }
 ```
 
-## [...] 9.1.3 By MallId
+## [x] 9.1.3 By MallId
     POST /api/v1/channel/byMall/{id: string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default |
@@ -114,26 +130,73 @@
 ```json
 {
     "data": {
-        "malls": [
+        "mallFloors": [
             {
-                "_id": "5b34bc381a58da6a606c9c8e",
-                "channels": [
-                    {
-                        "_id": "5b3afe400837131c5579cf70",
-                        "channelName": "create-channel-with-shop",
-                        "channelPassword": "bbbb",
-                        "createAt": "2018-07-03T04:40:32.452Z",
-                        "isAuto": false,
-                        "maxCapacity": 25,
-                        "shopId": "5b34bbe41a58da6a606c9c89"
-                    }
-                ],
+                "id": "5b34bc381a58da6a606c9c8e",
                 "mallFloorName": "G",
+                "mallFloorDetail": "",
+                "mapIndoorFloorKey": "",
+                "mapIndoorFloorData": "",
                 "mallId": "5b3b2d32b733055dca37bf7b",
-                "shops": {
-                    "_id": "5b34bbe41a58da6a606c9c89",
+                "createAt": "0001-01-01T00:00:00Z",
+                "lastModified": "0001-01-01T00:00:00Z",
+                "channel": {
+                    "id": "5b3afe400837131c5579cf70",
+                    "channelName": "create-channel-with-shop",
+                    "channelPassword": "bbbb",
+                    "isAuto": true,
+                    "shopId": "5b34bbe41a58da6a606c9c89",
+                    "maxCapacity": 25,
+                    "capacity": 25,
+                    "createAt": "2018-07-03T04:40:32.452Z",
+                    "lastModified": "0001-01-01T00:00:00Z"
+                },
+                "shop": {
+                    "id": "5b34bbe41a58da6a606c9c89",
+                    "shopName": "seven-eleven",
+                    "shopDetail": "",
+                    "shopFloor": 0,
+                    "mapLat": 0,
+                    "mapLong": 0,
                     "mallFloorId": "5b34bc381a58da6a606c9c8e",
-                    "shopName": "seven-eleven"
+                    "shopAssetId": "",
+                    "shopLogo": "",
+                    "createAt": "0001-01-01T00:00:00Z",
+                    "lastModified": "0001-01-01T00:00:00Z"
+                }
+            },
+            {
+                "id": "5b34bc381a58da6a606c9c8e",
+                "mallFloorName": "G",
+                "mallFloorDetail": "",
+                "mapIndoorFloorKey": "",
+                "mapIndoorFloorData": "",
+                "mallId": "5b3b2d32b733055dca37bf7b",
+                "createAt": "0001-01-01T00:00:00Z",
+                "lastModified": "0001-01-01T00:00:00Z",
+                "channel": {
+                    "id": "5b3b70baf2ef3847208b5977",
+                    "channelName": "create-channel-with-shop 2",
+                    "channelPassword": "bbbbbb",
+                    "isAuto": true,
+                    "shopId": "5b34bbe41a58da6a606c9c89",
+                    "maxCapacity": 25,
+                    "capacity": 1,
+                    "createAt": "2018-07-03T04:40:32.452Z",
+                    "lastModified": "0001-01-01T00:00:00Z"
+                },
+                "shop": {
+                    "id": "5b34bbe41a58da6a606c9c89",
+                    "shopName": "seven-eleven",
+                    "shopDetail": "",
+                    "shopFloor": 0,
+                    "mapLat": 0,
+                    "mapLong": 0,
+                    "mallFloorId": "5b34bc381a58da6a606c9c8e",
+                    "shopAssetId": "",
+                    "shopLogo": "",
+                    "createAt": "0001-01-01T00:00:00Z",
+                    "lastModified": "0001-01-01T00:00:00Z"
                 }
             }
         ],
