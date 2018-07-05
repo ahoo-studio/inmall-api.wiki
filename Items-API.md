@@ -2,9 +2,6 @@
 
 ## 7.1 Get data items in bag
 
-## 7.2 Get data Coupon password
-
-## 7.3 Scan Coupon
 
 ## 7.4 Add item in bag
 

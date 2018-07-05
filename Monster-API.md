@@ -138,14 +138,14 @@
 }
 ```
 
-## [ ] 5.4 Update data foodAddCode/foodAddSet Monster
-    POST /api/v1/monster/updateFoodAdd
+## [ ] 5.4 Update data updateFood
+    POST /api/v1/monster/updateFood
 ###### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
 | mPlayerId |Monster's ID of this player|No |
-| mPlayerFoodAddCode |Add food's Code to monster|Yes |
-| mPlayerFoodAddSec |Add time in seconds to this monster|Yes |
+| mPlayerStatusFood |Add food's Code to monster|Yes |
+| mPlayerFoodDatetime |Add time in seconds to this monster|Yes |
 ###### Returns:
 ```javascript
 {
@@ -155,17 +155,49 @@
 }
 ```
 
-## [ ] 5.5 Update count view Monster
-
-## [ ] 5.6 Get data Monsters in bag
-    POST /api/v1/monster/list
+## [ ] 5.4.1 Update data monster happy
+    POST /api/v1/monster/happy
 ###### Query parameters:
-| Field | Description | Optional | Default |
-| --- | -------------|---|---|
-| playerId |Player's ID|No | 0 |
-| pageIndex |Current page of monster in bag|Yes | 0 |
-| pageLimit |Maximum page of the bag|Yes | 10 |
+| Field | Description | Optional |
+| --- | -------------|---|
+| mPlayerId |Monster's ID of this player|No |
+| mPlayerStatusHappiness |Add food's Code to monster|Yes |
+| mPlayerHappinessDatetime |Add time in seconds to this monster|Yes |
 ###### Returns:
+```javascript
+{
+    isSuccess : bool,
+    errorCode : int,
+    errorMessage : string
+}
+```
+
+## [ ] 5.4.2 Update data monster health
+    POST /api/v1/monster/happy
+###### Query parameters:
+| Field | Description | Optional |
+| --- | -------------|---|
+| mPlayerId |Monster's ID of this player|No |
+| mPlayerStatusHealth |Add food's Code to monster|Yes |
+| mPlayerHealthDatetime |Add time in seconds to this monster|Yes |
+###### Returns:
+```javascript
+{
+    isSuccess : bool,
+    errorCode : int,
+    errorMessage : string
+}
+```
+
+## [...] 5.6 Get data Monsters in bag
+    POST /api/v1/monster/inbag/{playerId : string}?page=0&limit=10
+### Query parameters:
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---|---| --- |
+| playerId |Player's ID|No | 0 | Yes
+| page |Current page of monster in bag|Yes | 0 | Yes
+| limit |Maximum page of the bag|Yes | 10 | Yes
+### Returns:
 ```javascript
 {
     isSuccess : bool,

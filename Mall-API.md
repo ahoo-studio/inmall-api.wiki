@@ -2,12 +2,12 @@
 
 ## 8.1 Getdata malls
     POST /api/v1/mall/list
-###### Query parameters:
+### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
-| pageIndex |Current page of Malls list|Yes | 0 |
-| pageLimit |Maximum page of Malls list|Yes | 10 |
-###### Returns:
+| page |Current page of Malls list|Yes | 0 |
+| limit |Maximum page of Malls list|Yes | 10 |
+### Returns:
 ```javascript
 {
     isSuccess : bool,

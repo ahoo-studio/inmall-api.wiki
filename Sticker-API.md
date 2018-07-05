@@ -47,7 +47,7 @@ POST byChannel : where inChannel=channelId and limit
     POST /api/v1/sticker/byFrom
 > **Note**
 POST byTo : where sendFromId=mPlayerId and limit
-POST byFrom : where sendToId=mPlayerId and limit
+POST byFrom : where sendToId=PlayerId and limit
 ###### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
