@@ -138,7 +138,7 @@
 }
 ```
 
-## [x] 5.4 Update data monster food
+## [x] 5.4.1 Update data monster food
     POST /api/v1/monster/food/{mPlayerId: string}
 ### Form data:
 | Field | Description | Optional |
@@ -170,15 +170,47 @@
 }
 ```
 
-## [ ] 5.4.1 Update data monster happy
-    POST /api/v1/monster/happy
-###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| mPlayerId |Monster's ID of this player|No |
-| mPlayerStatusHappiness |Add food's Code to monster|Yes |
-| mPlayerHappinessDatetime |Add time in seconds to this monster|Yes |
-###### Returns:
+## [x] 5.4.2 Update data monster happy
+    POST /api/v1/monster/happy/{mPlayerId: string}
+### Form data:
+| Field | Description | Optional | Auth
+| --- | ------------- | --- | --- |
+| mPlayerStatusHappiness |-|Yes | Yes
+| mPlayerHappinessDatetime |-|Yes | Yes
+
+### Returns:
+```json
+{
+    "data": {
+        "id": "5b35ee0508371345dc8e4dff",
+        "playerId": "5b2ca882bdfdd84f1fa5fe44",
+        "mPlayerName": "",
+        "mPlayerNewDateTime": "0001-01-01T00:00:00Z",
+        "mPlayerLastDateTime": "0001-01-01T00:00:00Z",
+        "mPlayerHabit": 0,
+        "mPlayerStatusFood": 1,
+        "mPlayerStatusHappiness": 3,
+        "mPlayerStatusHealth": 0,
+        "mPlayerFoodDatetime": "2018-07-06T04:26:57.683Z",
+        "mPlayerHappinessDatetime": "2018-07-06T04:34:02.408Z",
+        "mPlayerHealthDatetime": "0001-01-01T00:00:00Z",
+        "mDefaultId": "5b332284bdfdd84f1fbd6793",
+        "channelId": "",
+        "createAt": "2018-06-29T08:29:57.696Z",
+        "lastModified": "2018-07-06T04:29:07.766Z"
+    },
+    "isSuccess": true
+}
+```
+
+## [ ] 5.4.3 Update data monster health
+    POST /api/v1/monster/health/{mPlayerId: string}
+### Form data:
+| Field | Description | Optional | Auth
+| --- | -------------|---| --- |
+| mPlayerStatusHealth |-Yes | Yes
+| mPlayerHealthDatetime |-|Yes | Yes
+### Returns:
 ```javascript
 {
     isSuccess : bool,
@@ -187,24 +219,7 @@
 }
 ```
 
-## [ ] 5.4.2 Update data monster health
-    POST /api/v1/monster/happy
-###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| mPlayerId |Monster's ID of this player|No |
-| mPlayerStatusHealth |Add food's Code to monster|Yes |
-| mPlayerHealthDatetime |Add time in seconds to this monster|Yes |
-###### Returns:
-```javascript
-{
-    isSuccess : bool,
-    errorCode : int,
-    errorMessage : string
-}
-```
-
-## [x] 5.6 Get data Monsters in bag
+## [x] 5.5 Get data Monsters in bag
     GET /api/v1/monster/inbag/{playerId : string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
@@ -248,7 +263,7 @@
 }
 ```
 
-## [x] 5.7 Get data default monster info
+## [x] 5.6 Get data default monster info
     GET /api/v1/monsterDefault/info/{id: string}
 ### Url Parameters:
 | Field | Description | Optional | Auth
@@ -278,7 +293,7 @@
 }
 ```
 
-## [x] 5.8 Get data default monsters list
+## [x] 5.7 Get data default monsters list
     GET /api/v1/monsterDefault?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default |
@@ -320,7 +335,7 @@
 }
 ```
 
-## [x] 5.9 Add default monsters  (backend)
+## [x] 5.8 Add default monsters  (backend)
     POST /api/v1/monsterDefault/add
 ### JSON body:
 | Field | Description | Optional |
@@ -358,7 +373,7 @@
 }
 ```
 
-## [x] 5.10 Update default monsters (backend)
+## [x] 5.9 Update default monsters (backend)
     POST /api/v1/monsterDefault/{id: string}
 ### JSON body:
 | Field | Description | Optional |
