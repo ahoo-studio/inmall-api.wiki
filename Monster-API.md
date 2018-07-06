@@ -203,19 +203,35 @@
 }
 ```
 
-## [ ] 5.4.3 Update data monster health
+## [x] 5.4.3 Update data monster health
     POST /api/v1/monster/health/{mPlayerId: string}
 ### Form data:
 | Field | Description | Optional | Auth
 | --- | -------------|---| --- |
-| mPlayerStatusHealth |-Yes | Yes
+| mPlayerStatusHealth |-|Yes | Yes
 | mPlayerHealthDatetime |-|Yes | Yes
 ### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "5b35ee0508371345dc8e4dff",
+        "playerId": "5b2ca882bdfdd84f1fa5fe44",
+        "mPlayerName": "",
+        "mPlayerNewDateTime": "0001-01-01T00:00:00Z",
+        "mPlayerLastDateTime": "0001-01-01T00:00:00Z",
+        "mPlayerHabit": 0,
+        "mPlayerStatusFood": 5,
+        "mPlayerStatusHappiness": 3,
+        "mPlayerStatusHealth": 10,
+        "mPlayerFoodDatetime": "2018-07-06T04:43:16.614Z",
+        "mPlayerHappinessDatetime": "2018-07-06T04:34:02.408Z",
+        "mPlayerHealthDatetime": "2018-07-06T04:49:03.933Z",
+        "mDefaultId": "5b332284bdfdd84f1fbd6793",
+        "channelId": "",
+        "createAt": "2018-06-29T08:29:57.696Z",
+        "lastModified": "2018-07-06T04:44:09.326Z"
+    },
+    "isSuccess": true
 }
 ```
 
