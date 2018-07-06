@@ -20,4 +20,8 @@
 ### Helpers
 * [x] [WildMonster](https://github.com/ahoo-studio/inmall-api/wiki/WildMonster)
 
+### More Information
+> For geospatial please review  https://docs.mongodb.com/manual/reference/geojson/#overview
+
+
 ![ER Diagram](https://github.com/ahoo-studio/inmall-api/wiki/assets/ER-Diagram-1.jpeg)

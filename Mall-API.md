@@ -1,6 +1,6 @@
 # 8. Mall
 
-## [x] 8.1 Getdata malls
+## [x] 8.1 Get malls list
     GET /api/v1/mall/list?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
@@ -51,96 +51,72 @@
 }
 ```
 
-## 8.2 Getdata mall info
-    POST /api/v1/mall/info
-###### Query parameters:
-| Field | Description | Optional | Default |
-| --- | -------------|---|---|
-| mallId |ID of this mall|No | 0 |
-###### Returns:
-```javascript
+## [x] 8.2 Get mall info
+    GET /api/v1/mall/info/{mallId : string}
+### Url parameters:
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---|---| --- |
+| mallId |ID of this mall|No | 0 | Yes
+### Returns:
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        mall :
-        {
-            mallId : int,
-            mallName : string,
-            mallDetail : text,
-            mallAddress : text,
-            mapLat : float,
-            mapLong : float,
-            mapOutdoorId : string,
-            mapIndoorId : string,
-            isActive : bool
-            floors :
-            [
-                {
-                    mallFloorId : int,
-                    mallFloorName : string,
-                    mallFloorDetail : string,
-                    mapIndoorFloorKey : string,
-                    mapIndoorFloorData : string,
-                }, ...
-            ],
-        }
-    }
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "5b3dd9c012455826051945ce",
+        "mallName": "Siam Discovery",
+        "mallDetail": "Siam Discovery",
+        "mallAddress": "",
+        "mapLat": 13.74664,
+        "mapLong": 100.531586,
+        "mapOutdoorId": "",
+        "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+        "isActive": true,
+        "location": {
+            "type": "",
+            "coordinates": null
+        },
+        "createAt": "0001-01-01T00:00:00Z",
+        "lastModified": "0001-01-01T00:00:00Z"
+    },
+    "isSuccess": true
 }
 ```
 
-## 8.2 Getdata floor info
+## [x] 8.3 Get mall floor info
     POST /api/v1/mall/floor/info
-###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| mallFloorId |ID of floor in mall|Yes |
-| mapIndoorFloorKey |Key of the indoor map on floor in mall|Yes |
-###### Returns:
-```javascript
+### Form data:
+| Field | Description | Optional | Auth
+| --- | -------------|---| --- |
+| mallFloorId |ID of floor in mall|Yes | Yes
+| mapIndoorFloorKey |Key of the indoor map on floor in mall|Yes | Yes
+### Returns:
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        mallId : int,
-        mallName : string,
-        mallDetail : text,
-        mallAddress : text,
-        mapLat : float,
-        mapLong : float,
-        mapOutdoorId : string,
-        mapIndoorId : string,
-        floors :
-        [
-            {
-                mallFloorId : int,
-                mallFloorName : string,
-                mallFloorDetail : string,
-                mapIndoorFloorKey : string,
-                mapIndoorFloorData : string,
-            }, ...
-        ],
-        floor :
+    "data": [
         {
-            mallFloorId : int,
-            mallFloorName : string,
-            mallFloorDetail : string,
-            mapIndoorFloorKey : string,
-            mapIndoorFloorData : string,
+            "_id": "5b3ddada12455826051945cf",
+            "mall": {
+                "_id": "5b3dd9c012455826051945ce",
+                "isActive": true,
+                "mallDetail": "Siam Discovery",
+                "mallName": "Siam Discovery",
+                "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+                "mapLat": 13.74664,
+                "mapLong": 100.531583,
+                "mapOutdoorId": ""
+            },
+            "mallFloorName": "Siam discovery-2",
+            "mallId": "5b3dd9c012455826051945ce",
+            "mapIndoorFloorData": "2",
+            "mapIndoorFloorKey": "Siam_discovery_2"
         }
-    }
-    errorCode : int,
-    errorMessage : string
+    ],
+    "isSuccess": true
 }
 ```
 
-## 8.3 Getdata shops
-
+## 8.4 Get data shops
     POST /api/v1/shop/list/byFloor
-
-###### Query parameters:
+### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
 | mallFloorId |ID of floor in mall|No | |
@@ -194,10 +170,10 @@
 }
 ```
 
-## 8.4 Add mall  (backend)
+## 8.5 Add mall  (backend)
 
-## 8.5 Update mall (backend)
+## 8.6 Update mall (backend)
 
-## 8.6 Add floor  (backend)
+## 8.7 Add floor  (backend)
 
-## 8.7 Update floor (backend)
+## 8.8 Update floor (backend)
