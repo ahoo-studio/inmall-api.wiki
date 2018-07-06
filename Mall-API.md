@@ -1,39 +1,53 @@
 # 8. Mall
 
-## 8.1 Getdata malls
-    POST /api/v1/mall/list
+## [x] 8.1 Getdata malls
+    GET /api/v1/mall/list?page=0&limit=10
 ### Query parameters:
-| Field | Description | Optional | Default |
-| --- | -------------|---|---|
-| page |Current page of Malls list|Yes | 0 |
-| limit |Maximum page of Malls list|Yes | 10 |
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---|---| --- |
+| page |Current page of Malls list|Yes | 0 | Yes
+| limit |Maximum page of Malls list|Yes | 10 | Yes
 ### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        pageIndex : int,
-        pageLength : int,
-        pageLimit : int,
-        pageTotal : int,
-        malls :
-        [
+    "data": {
+        "malls": [
             {
-                mallId : int,
-                mallName : string,
-                mallDetail : text,
-                mallAddress : text,
-                mapLat : float,
-                mapLong : float,
-                mapOutdoorId : string,
-                mapIndoorId : string,
-                isActive : bool
-            }, ...
-        ]
-    }
-    errorCode : int,
-    errorMessage : string
+                "id": "5b3b2d32b733055dca37bf7b",
+                "mallName": "Central Chang Wattana",
+                "mallDetail": "",
+                "mallAddress": "",
+                "mapLat": 0,
+                "mapLong": 0,
+                "mapOutdoorId": "",
+                "mapIndoorId": "",
+                "isActive": false,
+                "createAt": "0001-01-01T00:00:00Z",
+                "lastModified": "0001-01-01T00:00:00Z"
+            },
+            {
+                "id": "5b3dd9c012455826051945ce",
+                "mallName": "Siam Discovery",
+                "mallDetail": "Siam Discovery",
+                "mallAddress": "",
+                "mapLat": 13.74664,
+                "mapLong": 100.531586,
+                "mapOutdoorId": "",
+                "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+                "isActive": true,
+                "createAt": "0001-01-01T00:00:00Z",
+                "lastModified": "0001-01-01T00:00:00Z"
+            }
+        ],
+        "pageIndex": 0,
+        "pageLimit": 10,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        }
+    },
+    "isSuccess": true
 }
 ```
 
