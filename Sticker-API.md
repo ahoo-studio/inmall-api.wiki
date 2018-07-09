@@ -194,7 +194,7 @@ POST byFrom : where sendToId=PlayerId and limit
 }
 ```
 
-## [x] 4.6 Update sticker store(backend)
+## [x] 4.6 Update sticker store (backend)
     POST /api/v1/stickerStore/update/{stickerStoreId: string}
 ### Query parameters:
 | Field | Description | Optional | Auth

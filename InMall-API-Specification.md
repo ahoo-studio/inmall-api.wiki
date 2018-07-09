@@ -9,7 +9,7 @@
 * [ ] **...in-progress** [4. Sticker](https://github.com/ahoo-studio/inmall-api/wiki/Sticker-API)
 * [x] [5. Monster](https://github.com/ahoo-studio/inmall-api/wiki/Monster-API)
 * [x] [6. ZoneType](https://github.com/ahoo-studio/inmall-api/wiki/Zone-API)
-* [ ] [7. Item](https://github.com/ahoo-studio/inmall-api/wiki/Items-API)
+* [ ] **...in-progress** [7. Item](https://github.com/ahoo-studio/inmall-api/wiki/Items-API)
 * [x] [8. Mall](https://github.com/ahoo-studio/inmall-api/wiki/Mall-API) (**Admin-API not yet ready**)
 * [x] [8A. Shop](https://github.com/ahoo-studio/inmall-api/wiki/Shop-API)
 * [x] [9. Channel](https://github.com/ahoo-studio/inmall-api/wiki/Channels-API)
