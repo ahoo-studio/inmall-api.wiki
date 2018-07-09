@@ -113,39 +113,52 @@ POST byFrom : where sendToId=PlayerId and limit
 }
 ```
 
-## 4.4 Get data sticker store list
-    POST /api/v1/stickerStore/list
-###### Query parameters:
-| Field | Description | Optional | Default |
-| --- | -------------|---|---|
-| pageIndex |Current page of sticker|Yes | 0 |
-| pageLimit |Maximum page of sticker|Yes | 10 |
-###### Returns:
-```javascript
+## [x] 4.4 Get data sticker store list
+    POST /api/v1/stickerStore/list?page=0&limit=10
+### Query parameters:
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---|---| --- |
+| page |Current page of sticker|Yes | 0 | Yes
+| limit |Maximum page of sticker|Yes | 10 | Yes
+### Returns:
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        pageIndex : int,
-        pageLength : int,
-        pageLimit : int,
-        pageTotal : int,
-        stickers :
-        [
+    "data": {
+        "pageIndex": 0,
+        "pageLimit": 2,
+        "pages": 2,
+        "paging": {
+            "next": "/api/v1/stickerStore/list?page=1&limit=2",
+            "previous": ""
+        },
+        "stickers": [
             {
-                stickerStoreId : int,
-                stickerStoreName : string,
-                stickerStoreDetail : string,
-                stickerStoreLevel : int,
-                stickerStoreImage : string,
-                coin : int,
-                diamond : int
-                isActive : bool
-            }, ...
+                "id": "5b3f55bdbdfdd84f1ff86c6a",
+                "stickerStoreName": "Pikachu",
+                "stickerStoreDetail": "",
+                "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/0/0d/025Pikachu.png/revision/latest/scale-to-width-down/200?cb=20140328192412",
+                "stickerStoreLevel": 1,
+                "coin": 150,
+                "diamond": 10,
+                "isActive": false,
+                "createAt": "0001-01-01T00:00:00Z",
+                "lastModified": "0001-01-01T00:00:00Z"
+            },
+            {
+                "id": "5b3f5b39083713078734548e",
+                "stickerStoreName": "Cyndaquil",
+                "stickerStoreDetail": "",
+                "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/9/9b/155Cyndaquil.png/revision/latest/scale-to-width-down/200?cb=20140329012506",
+                "stickerStoreLevel": 1,
+                "coin": 150,
+                "diamond": 10,
+                "isActive": false,
+                "createAt": "2018-07-06T12:06:17.226Z",
+                "lastModified": "0001-01-01T00:00:00Z"
+            }
         ]
-    }
-    errorCode : int,
-    errorMessage : string
+    },
+    "isSuccess": true
 }
 ```
 
