@@ -174,26 +174,34 @@ POST byFrom : where sendToId=PlayerId and limit
 }
 ```
 
-## 4.6 Update sticker store(backend)
-    POST /api/v1/stickerStore/update
-###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| stickerStoreId |ID of the sticker in the store|No |
-| stickerStoreName |Name of the sticker in the store|Yes |
-| costumeDetail |Costume's detail|Yes |
-| stickerStoreDetail |Sticker's detail|Yes |
-| stickerStoreLevel |Sticker's level|Yes |
-| stickerStoreImage |Path of the Sticker's image|Yes |
-| coin |Price of the sticker by coins|Yes |
-| diamond |Price of the sticker by diamonds|Yes |
-| isActive |Can interract or not|Yes |
+## [x] 4.6 Update sticker store(backend)
+    POST /api/v1/stickerStore/update/{stickerStoreId: string}
+### Query parameters:
+| Field | Description | Optional | Auth
+| --- | -------------|---| --- |
+| stickerStoreName |Name of the sticker in the store|Yes | admin
+| stickerStoreDetail |Sticker's detail|Yes | admin
+| stickerStoreLevel |Sticker's level|Yes | admin
+| stickerStoreImage |Path of the Sticker's image|Yes | admin
+| coin |Price of the sticker by coins|Yes | admin
+| diamond |Price of the sticker by diamonds|Yes | admin
+| isActive |Can interract or not|Yes | admin
 
-###### Returns:
-```javascript
+### Returns:
+```json
 {
-    isSuccess : bool,
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "5b43112e0837137851003525",
+        "stickerStoreName": "Totodile",
+        "stickerStoreDetail": "Totodile is a small Pokémon that appears as a bipedal crocodile. While most of a Totodile's body is blue, they have a yellow, V-shaped marking across their chest, red eyes and spikes that go down its back to its tail. These Pokémon are well known for their large mouths, filled with razor-sharp teeth",
+        "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/d/df/158Totodile.png/revision/latest/scale-to-width-down/200?cb=20140329012507",
+        "stickerStoreLevel": 1,
+        "coin": 1000,
+        "diamond": 10,
+        "isActive": false,
+        "createAt": "2018-07-09T07:39:26.07Z",
+        "lastModified": "2018-07-09T07:38:05.437Z"
+    },
+    "isSuccess": true
 }
 ```
