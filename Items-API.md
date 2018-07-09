@@ -87,8 +87,13 @@
 ### Returns:
 ```javascript
 {
-    isSuccess : bool,
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "5b433c30aaea3c124c983cdb",
+        "itemCategoryName": "new categoryItems",
+        "itemCategoryOrder": 10,
+        "createAt": "2018-07-09T10:42:56.579Z",
+        "lastModified": "2018-07-09T10:48:13.326Z"
+    },
+    "isSuccess": true
 }
 ```
