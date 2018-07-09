@@ -87,26 +87,33 @@ POST byFrom : where sendToId=PlayerId and limit
 }
 ```
 
-## 4.3 Add sticker to friend
-    POST /api/v1/sticker/toFried
-###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| stickerStoreId |ID of this sticker in store|No |
-| sendFromId |This sticker is sent grom whose's ID|No |
-| sendToId |ID that this sticker is sent to|No |
-| inChannel |which channel|No |
+## [x] 4.3 Add sticker to friend
+    POST /api/v1/sticker/toFriend
+### Query parameters:
+| Field | Description | Optional | Auth
+| --- | -------------|---| --- |
+| stickerStoreId |ID of this sticker in store|No | Yes
+| sendFromPlayerId |This sticker is sent from whose's ID|No | Yes
+| sendToMPlayerId |ID that this sticker is sent to mPlayer |No | Yes
+| channelId |which channel|No | Yes
 
-###### Returns:
-```javascript
+### Returns:
+```json
 {
-    isSuccess : bool,
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "5b4330cb083713179f3058e3",
+        "stickerStoreId": "5b43112e0837137851003525",
+        "sendFromPlayerId": "5b2ca882bdfdd84f1fa5fe44",
+        "sendToMPlayerId": "5b35ee0508371345dc8e4dff",
+        "channelId": "5b3a1a9f083713dbfb387280",
+        "createAt": "2018-07-09T09:54:19.221Z",
+        "lastModified": "0001-01-01T00:00:00Z"
+    },
+    "isSuccess": true
 }
 ```
 
-## 4.4 Getdata sticker store list
+## 4.4 Get data sticker store list
     POST /api/v1/stickerStore/list
 ###### Query parameters:
 | Field | Description | Optional | Default |

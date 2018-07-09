@@ -56,7 +56,7 @@
 }
 ```
 
-## 7.7 Add default category item  (backend)
+## [...] 7.7 Add default category item  (backend)
     POST /api/v1/categoryItemDefault/add
 ### Query parameters:
 | Field | Description | Optional | Auth
@@ -72,7 +72,7 @@
 }
 ```
 
-## 7.8 Update default category item  (backend)
+## [...] 7.8 Update default category item  (backend)
     POST /api/v1/categoryItemDefault/update/{id: string}
 ### Query parameters:
 | Field | Description | Optional | Auth
