@@ -1,15 +1,52 @@
 # 4. Sticker
 
-## 4.1 Get data sticker list by channel
-    POST /api/v1/sticker/byChannel
+## [x] 4.1 Get data sticker list by channel
+    POST /api/v1/sticker/byChannel/{channelId: string}?page=0&limit=10
+### Query parameters:
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---|---| --- | 
+| channelId |ID of channel|No | | Yes
+| page |Current channels page|Yes | 0 | Yes
+| limit |Maximum of channels page|Yes | 10 | Yes
+
+### Returns:
+```json
+{
+    "data": {
+        "pageIndex": 0,
+        "pageLimit": 10,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        },
+        "stickers": [
+            {
+                "id": "5b4330cb083713179f3058e3",
+                "stickerStoreId": "5b43112e0837137851003525",
+                "sendFromPlayerId": "5b2ca882bdfdd84f1fa5fe44",
+                "sendToMPlayerId": "5b35ee0508371345dc8e4dff",
+                "channelId": "5b3a1a9f083713dbfb387280",
+                "createAt": "2018-07-09T09:54:19.221Z",
+                "lastModified": "0001-01-01T00:00:00Z"
+            }
+        ]
+    },
+    "isSuccess": true
+}
+```
+
+## 4.2 Get data sticker list by player
+    POST /api/v1/sticker/byTo
 > **Note**
-POST byChannel : where inChannel=channelId and limit
+POST byTo : where sendFromId=mPlayerId and limit
+POST byFrom : where sendToId=PlayerId and limit
 ###### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
-| channelId |ID of channel|No | |
-| pageIndex |Current channels page|Yes | 0 |
-| pageLimit |Maximum of channels page|Yes | 10 |
+| mPlayerId |Get player's monster ID|No ||
+| pageIndex |Current page|Yes | 0 |
+| pageLimit |Maximum page|Yes | 10 |
 ###### Returns:
 ```javascript
 {
@@ -37,13 +74,18 @@ POST byChannel : where inChannel=channelId and limit
             }, ...
         ]
     }
+
     errorCode : int,
     errorMessage : string
 }
 ```
 
-## 4.2 Get data sticker list by monster
-    POST /api/v1/sticker/byTo
+
+
+
+
+
+## 4.3 Get data sticker list by monster
     POST /api/v1/sticker/byFrom
 > **Note**
 POST byTo : where sendFromId=mPlayerId and limit
@@ -87,7 +129,9 @@ POST byFrom : where sendToId=PlayerId and limit
 }
 ```
 
-## [x] 4.3 Add sticker to friend
+
+
+## [x] 4.4 Add sticker to friend
     POST /api/v1/sticker/toFriend
 ### Query parameters:
 | Field | Description | Optional | Auth
@@ -113,7 +157,7 @@ POST byFrom : where sendToId=PlayerId and limit
 }
 ```
 
-## [x] 4.4 Get data sticker store list
+## [x] 4.5 Get data sticker store list
     POST /api/v1/stickerStore/list?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
@@ -162,7 +206,7 @@ POST byFrom : where sendToId=PlayerId and limit
 }
 ```
 
-## [x] 4.5 Add sticker store (backend)
+## [x] 4.6 Add sticker store (backend)
     POST /api/v1/stickerStore/add
 ### JSON body:
 | Field | Description | Optional | Auth
@@ -194,7 +238,7 @@ POST byFrom : where sendToId=PlayerId and limit
 }
 ```
 
-## [x] 4.6 Update sticker store (backend)
+## [x] 4.7 Update sticker store (backend)
     POST /api/v1/stickerStore/update/{stickerStoreId: string}
 ### Query parameters:
 | Field | Description | Optional | Auth
