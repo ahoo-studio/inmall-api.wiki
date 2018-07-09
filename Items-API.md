@@ -58,7 +58,7 @@
 
 ## [...] 7.7 Add default category item  (backend)
     POST /api/v1/categoryItemDefault/add
-### Query parameters:
+### Body parameters:
 | Field | Description | Optional | Auth
 | --- | -------------|---| --- |
 | itemCategoryName |Name of this item category|No | admin
