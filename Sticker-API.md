@@ -142,26 +142,35 @@ POST byFrom : where sendToId=PlayerId and limit
 }
 ```
 
-## 4.5 Add sticker store (backend)
+## [x] 4.5 Add sticker store (backend)
     POST /api/v1/stickerStore/add
-###### Query parameters:
-| Field | Description | Optional |
-| --- | -------------|---|
-| stickerStoreName |Name of the sticker in the store|No |
-| costumeDetail |Costume’s detail|Yes |
-| stickerStoreDetail |Sticker’s detail|Yes |
-| stickerStoreLevel |Sticker’s level|No |
-| stickerStoreImage |Path of the Sticker’s image|No |
-| coin |Price of the sticker by coins|No |
-| diamond |Price of the sticker by diamonds|No |
-| isActive |Can interract or not|Yes |
+### JSON body:
+| Field | Description | Optional | Auth
+| --- | -------------|---| --- |
+| stickerStoreName |Name of the sticker in the store|No | admin
+| stickerStoreDetail |Sticker’s detail|Yes | admin
+| stickerStoreLevel |Sticker’s level|No | admin
+| stickerStoreImage |Path of the Sticker’s image|No | admin
+| coin |Price of the sticker by coins|No | admin
+| diamond |Price of the sticker by diamonds|No | admin
+| isActive |Can interract or not|Yes | admin
 
-###### Returns:
-```javascript
+### Returns:
+```json
 {
-    isSuccess : bool,
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "",
+        "stickerStoreName": "Totodile",
+        "stickerStoreDetail": "",
+        "stickerStoreLevel": 1,
+        "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/d/df/158Totodile.png/revision/latest/scale-to-width-down/200?cb=20140329012507",
+        "coin": 150,
+        "diamond": 10,
+        "isActive": false,
+        "createAt": "2018-07-06T18:53:24.237018144+07:00",
+        "lastModified": "0001-01-01T00:00:00Z"
+    },
+    "isSuccess": true
 }
 ```
 
