@@ -66,9 +66,14 @@
 ### Returns:
 ```javascript
 {
-    isSuccess : bool,
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "5b433c30aaea3c124c983cdb",
+        "itemCategoryName": "new categoryItems",
+        "itemCategoryOrder": 1,
+        "createAt": "2018-07-09T10:42:56.579Z",
+        "lastModified": "2018-07-09T10:39:21.686Z"
+    },
+    "isSuccess": true
 }
 ```
 
