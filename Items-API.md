@@ -7,7 +7,15 @@
 ### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
-
+| itemPlayerId |Id of a itemPlayr|No |
+| playerId |PlayerId of a Playr|No |
+| itemId itemId of a item|No |
+| coin||No |
+| count||yes |
+| couponGiftId||yes |
+| couponHasKey||yes |
+| couponQRImage||yes |
+| couponpassword||yes |
 ## 7.5 Add default item  (backend)
     POST /api/v1/itemPlayer/add
 ### Query parameters:
