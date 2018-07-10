@@ -14,18 +14,17 @@
 * [x] [8A. Shop](https://github.com/ahoo-studio/inmall-api/wiki/Shop-API)
 * [x] [9. Channel](https://github.com/ahoo-studio/inmall-api/wiki/Channels-API)
 * [ ] [10. User](https://github.com/ahoo-studio/inmall-api/wiki/Users-API)
-* [ ] [PrivacyPolicy](###%2010.%20PrivacyPolicy)
-
-***
-
+* [ ] [PrivacyPolicy](###%2010.%20PrivacyPolicy)  
 ### Helpers
 * [x] [WildMonster](https://github.com/ahoo-studio/inmall-api/wiki/WildMonster)
+* ER Diagram
+* Authentication Diagram
 
 ### More Information
 > For geospatial please review  https://docs.mongodb.com/manual/reference/geojson/#overview
 
-
+### ER Diagram
 ![ER Diagram](https://github.com/ahoo-studio/inmall-api/wiki/assets/ER-Diagram-1.png)
-***
 
+### Authentication Diagram
 ![Auth Diagram](https://github.com/ahoo-studio/inmall-api/wiki/assets/Authentication.jpg)
