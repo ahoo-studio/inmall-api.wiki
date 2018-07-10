@@ -1,9 +1,8 @@
 # 7. Items
 
-## 7.1 Get data items in bag
+## 7.1 Get items in bag
 
-
-## 7.4 Add item in bag
+## 7.2 Add item in bag
 
 ## 7.5 Add default item  (backend)
     POST /api/v1/item/add
