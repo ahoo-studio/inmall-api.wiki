@@ -10,7 +10,6 @@
 | itemPlayerId |Id of a itemPlayr|No |
 | playerId |PlayerId of a Playr|No |
 | itemId|Id itemId of a item|No |
-| coin|Coins that player get|yes |
 | count||yes |
 | couponGiftId||yes |
 | couponHasKey||yes |
