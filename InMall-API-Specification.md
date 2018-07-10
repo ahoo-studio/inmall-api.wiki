@@ -17,7 +17,7 @@
 * [ ] [PrivacyPolicy](###%2010.%20PrivacyPolicy)  
 ### Helpers
 * [x] [WildMonster](https://github.com/ahoo-studio/inmall-api/wiki/WildMonster)
-* ER Diagram
+* [ER Diagram](https://github.com/ahoo-studio/inmall-api/wiki/InMall-API-Specification#er-diagram)
 * [Authentication Diagram](https://github.com/ahoo-studio/inmall-api/wiki/InMall-API-Specification#authentication-diagram)
 
 ### More Information
