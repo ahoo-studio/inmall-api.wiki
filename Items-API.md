@@ -3,9 +3,13 @@
 ## 7.1 Get items in bag
 
 ## 7.2 Add item in bag
+ POST /api/v1/item/add
+### Query parameters:
+| Field | Description | Optional |
+| --- | -------------|---|
 
 ## 7.5 Add default item  (backend)
-    POST /api/v1/item/add
+    POST /api/v1/itemPlayer/add
 ### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
