@@ -18,7 +18,7 @@
 ### Helpers
 * [x] [WildMonster](https://github.com/ahoo-studio/inmall-api/wiki/WildMonster)
 * ER Diagram
-* Authentication Diagram
+* [Authentication Diagram](https://github.com/ahoo-studio/inmall-api/wiki/InMall-API-Specification#authentication-diagram)
 
 ### More Information
 > For geospatial please review  https://docs.mongodb.com/manual/reference/geojson/#overview
