@@ -44,7 +44,7 @@
 ```
 
 ## 7.6 Update default item (backend)
-    POST /api/v1/item/update
+    POST /api/v1/item/{id: string}
 ### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
