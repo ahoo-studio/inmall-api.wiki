@@ -26,7 +26,6 @@
 {
     "data": {
         "id": "5b446d88aaea3c18e0354478",
-        "itemId": 0,
         "itemName": "newItemName",
         "itemDetail": "newItemDetail",
         "itemEffect": "newItemEffect",
@@ -65,9 +64,23 @@
 ### Returns:
 ```javascript
 {
-    isSuccess : bool,
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "5b446e87aaea3c36240d2ab1",
+        "itemName": "ItemName",
+        "itemDetail": "ItemDetail",
+        "itemEffect": "ItemEffect",
+        "coin": 2,
+        "diamond": 2,
+        "isActive": false,
+        "itemOrder": 2,
+        "itemAssetModel": "ItemAssetModel",
+        "itemAssetImageSlot": "AssetImageSlot",
+        "itemAssetVersion": "1.0.1",
+        "itemCategoryId": "5b443ce1aaea3c3bd0bb710a",
+        "createAt": "2018-07-10T08:29:59.319Z",
+        "lastModified": "2018-07-10T08:27:18.305Z"
+    },
+    "isSuccess": true
 }
 ```
 
