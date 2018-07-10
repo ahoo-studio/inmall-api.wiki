@@ -24,9 +24,24 @@
 ### Returns:
 ```javascript
 {
-    isSuccess : bool,
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "id": "5b446d88aaea3c18e0354478",
+        "itemId": 0,
+        "itemName": "newItemName",
+        "itemDetail": "newItemDetail",
+        "itemEffect": "newItemEffect",
+        "coin": 1,
+        "diamond": 1,
+        "isActive": false,
+        "itemOrder": 1,
+        "itemAssetModel": "newItemAssetModel",
+        "itemAssetImageSlot": "newAssetImageSlot",
+        "itemAssetVersion": "1.0.1",
+        "itemCategoryId": "5b443ce1aaea3c3bd0bb710a",
+        "createAt": "2018-07-10T08:25:44.612Z",
+        "lastModified": "2018-07-10T08:25:44.612Z"
+    },
+    "isSuccess": true
 }
 ```
 
