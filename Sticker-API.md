@@ -36,44 +36,38 @@
 }
 ```
 
-## [...] 4.2 Get sticker list by from player
+## [x] 4.2 Get sticker list by from player
     POST /api/v1/sticker/byFrom/{playerId :string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
 | playerId | Player ID|No | | Yes
-| pageIndex |Current page|Yes | 0 | Yes
-| pageLimit |Maximum page|Yes | 10 | Yes
+| page |Current page|Yes | 0 | Yes
+| limit |Maximum page|Yes | 10 | Yes
 ### Returns:
-```javascript
+```json
 {
-    isSuccess : bool,
-    data :
-    {
-        pageIndex : int,
-        pageLength : int,
-        pageLimit : int,
-        pageTotal : int,
-        stickers :
-        [
+    "data": {
+        "pageIndex": 0,
+        "pageLimit": 10,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        },
+        "stickers": [
             {
-                mStickerId : int,
-                stickerStoreId : int,
-                sendFromId : int,
-                sendToId : int,
-                inChannel : int,
-                stickerStoreName : string,
-                stickerStoreDetail : int,
-                stickerStoreLevel : int,
-                stickerStoreImage : string,
-                coin : int,
-                diamond : int,
-            }, ...
+                "id": "5b4330cb083713179f3058e3",
+                "stickerStoreId": "5b43112e0837137851003525",
+                "sendFromPlayerId": "5b2ca882bdfdd84f1fa5fe44",
+                "sendToMPlayerId": "5b35ee0508371345dc8e4dff",
+                "channelId": "5b3a1a9f083713dbfb387280",
+                "createAt": "2018-07-09T09:54:19.221Z",
+                "lastModified": "0001-01-01T00:00:00Z"
+            }
         ]
-    }
-
-    errorCode : int,
-    errorMessage : string
+    },
+    "isSuccess": true
 }
 ```
 
