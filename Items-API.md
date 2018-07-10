@@ -71,7 +71,7 @@
         "itemEffect": "ItemEffect",
         "coin": 2,
         "diamond": 2,
-        "isActive": false,
+        "isActive": true,
         "itemOrder": 2,
         "itemAssetModel": "ItemAssetModel",
         "itemAssetImageSlot": "AssetImageSlot",
