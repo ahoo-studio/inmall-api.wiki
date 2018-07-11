@@ -1,7 +1,7 @@
 # 7. Items
 
-## 7.1 Get items in bag
-GET /api/v1/itemPlayer/{playerId:string}
+## [x] 7.1 Get items in bag
+    GET /api/v1/itemPlayer/{playerId:string}
 ### Returns:
 ```javascript
 {
@@ -46,8 +46,8 @@ GET /api/v1/itemPlayer/{playerId:string}
 }
 ```
 
-## 7.2 Add item in bag
- POST /api/v1/itemPlayer/add
+## [x] 7.2 Add item in bag
+    POST /api/v1/itemPlayer/add
 ### Body parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
@@ -80,7 +80,7 @@ GET /api/v1/itemPlayer/{playerId:string}
 
 ## 7.5 Add default item  (backend)
     POST /api/v1/item/add
-### Query parameters:
+### JSON body:
 | Field | Description | Optional |
 | --- | -------------|---|
 | itemName |Name of a item|No |
@@ -119,7 +119,7 @@ GET /api/v1/itemPlayer/{playerId:string}
 
 ## 7.6 Update default item (backend)
     POST /api/v1/item/{id: string}
-### Query parameters:
+### JSON Body:
 | Field | Description | Optional |
 | --- | -------------|---|
 | itemId |ID of this item|No |
@@ -159,7 +159,7 @@ GET /api/v1/itemPlayer/{playerId:string}
 
 ## [x] 7.7 Add default category item  (backend)
     POST /api/v1/categoryItemDefault/add
-### Body parameters:
+### JSON Body:
 | Field | Description | Optional | Auth
 | --- | -------------|---| --- |
 | itemCategoryName |Name of this item category|No | admin
@@ -180,7 +180,7 @@ GET /api/v1/itemPlayer/{playerId:string}
 
 ## [x] 7.8 Update default category item  (backend)
     POST /api/v1/categoryItemDefault/update/{id: string}
-### Query parameters:
+### JSON Body:
 | Field | Description | Optional | Auth
 | --- | -------------|---| --- |
 | itemCategoryName |Name of this item category|No | admin
