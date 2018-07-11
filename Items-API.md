@@ -79,7 +79,7 @@ GET /api/v1/itemPlayer/{playerId:string}
 ```
 
 ## 7.5 Add default item  (backend)
-    POST /api/v1/itemPlayer/{playerId: string}
+    POST /api/v1/item/add
 ### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
