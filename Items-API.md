@@ -1,7 +1,7 @@
 # 7. Items
 
 ## 7.1 Get items in bag
-POST /api/v1/itemPlayer/{playerId:string}
+GET /api/v1/itemPlayer/{playerId:string}
 ### Returns:
 ```javascript
 {
