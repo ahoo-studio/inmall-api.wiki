@@ -1,6 +1,50 @@
 # 7. Items
 
 ## 7.1 Get items in bag
+POST /api/v1/itemPlayer/{playerId:string}
+### Returns:
+```javascript
+{
+    "data": {
+         "itemPlayer": [
+         {
+                "id": "5b44a66baaea3c28ecf7a51a",
+                "playerId": "5b2ca882bdfdd84f1fa5fe44",
+                "itemId": "5b444820aaea3c175828cbac",
+                "count": 2,
+                "isCoupon": false,
+                "CouponGirfId": "",
+                "couponHashKey": "test",
+                "couponQRImage": "",
+                "couponPassword": "1234",
+                "createAt": "2018-07-10T12:28:27.197Z",
+                "lastModified": "2018-07-10T12:28:27.197Z"
+            },
+            {
+                "id": "5b44a738aaea3c22c02773b6",
+                "playerId": "5b2ca882bdfdd84f1fa5fe44",
+                "itemId": "5b444820aaea3c175828cbac",
+                "count": 2,
+                "isCoupon": false,
+                "CouponGirfId": "",
+                "couponHashKey": "test",
+                "couponQRImage": "",
+                "couponPassword": "1234",
+                "createAt": "2018-07-10T12:31:52.62Z",
+                "lastModified": "2018-07-10T12:31:52.62Z"
+            }
+         ],
+        "pageIndex": 0,
+        "pageLimit": 10,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        }
+    },
+    "isSuccess": true
+}
+```
 
 ## 7.2 Add item in bag
  POST /api/v1/itemPlayer/add
@@ -35,7 +79,7 @@
 ```
 
 ## 7.5 Add default item  (backend)
-    POST /api/v1/itemPlayer/add
+    POST /api/v1/itemPlayer/{playerId: string}
 ### Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
