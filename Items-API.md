@@ -4,17 +4,36 @@
 
 ## 7.2 Add item in bag
  POST /api/v1/itemPlayer/add
-### Query parameters:
+### Body parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
-| itemPlayerId |Id of a itemPlayr|No |
 | playerId |PlayerId of a Playr|No |
 | itemId|Id itemId of a item|No |
-| count||yes |
-| couponGiftId||yes |
-| couponHasKey||yes |
-| couponQRImage||yes |
-| couponpassword||yes |
+| count|count of itemPlayer|No|
+| couponGiftId|couponGiftId|yes |
+| couponHasKey|couponHasKey|yes |
+| couponQRImage|couponQRImage|yes |
+| couponpassword|couponQRImage|yes |
+### Returns:
+```javascript
+{
+    "data": {
+        "id": "5b458ee6aaea3c282ca11efd",
+        "playerId": "5b306dbdbdfdd84f1fae8b40",
+        "itemId": "5b444820aaea3c175828cbac",
+        "count": 2,
+        "isCoupon": false,
+        "CouponGirfId": "",
+        "couponHashKey": "test",
+        "couponQRImage": "https://github.com/ahoo-studio/inmall-api/wiki/Items-API",
+        "couponPassword": "1234",
+        "createAt": "2018-07-11T05:00:22.425Z",
+        "lastModified": "2018-07-11T05:00:22.425Z"
+    },
+    "isSuccess": true
+}
+```
+
 ## 7.5 Add default item  (backend)
     POST /api/v1/itemPlayer/add
 ### Query parameters:
