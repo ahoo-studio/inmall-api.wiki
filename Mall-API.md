@@ -116,26 +116,27 @@
 
 ## 8.5 Add mall  (backend)
 ### JSON body:
-| Field | Description | Optional |
+| Field | Description | Optional | Auth
 | --- | -------------|---|
-| mallName | Name of mall|No|
-| mallDetail |Detail of mall|yes|
-| mallAddress|Address of mall|yes|
-| mapOutdoorId|mapOutdoorId of mall|No|
-| mapIndoorId|mapIndoorId of mall|No|
-| isActive|isActive of mall|No|
-| location|location of mall|No|
+| mallName | Name of mall|No|No
+| mallDetail |Detail of mall|yes|No
+| mallAddress|Address of mall|yes|No
+| mapOutdoorId|mapOutdoorId of mall|No|No
+| mapIndoorId|mapIndoorId of mall|No|No
+| isActive|isActive of mall|No|No
+| location|location of mall|No|No
 ## 8.6 Update mall (backend)
 ### JSON body:
-| Field | Description | Optional |
+
+| Field | Description | Optional | Auth
 | --- | -------------|---|
-| mallName | Name of mall|No|
-| mallDetail |Detail of mall|yes|
-| mallAddress|Address of mall|yes|
-| mapOutdoorId|mapOutdoorId of mall|No|
-| mapIndoorId|mapIndoorId of mall|No|
-| isActive|isActive of mall|No|
-| location|location of mall|No|
+| mallName | Name of mall|No|No
+| mallDetail |Detail of mall|yes|No
+| mallAddress|Address of mall|yes|No
+| mapOutdoorId|mapOutdoorId of mall|No|No
+| mapIndoorId|mapIndoorId of mall|No|No
+| isActive|isActive of mall|No|No
+| location|location of mall|No|No
 ## 8.7 Add floor  (backend)
 
 ## 8.8 Update floor (backend)
