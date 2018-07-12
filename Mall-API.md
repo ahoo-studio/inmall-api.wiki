@@ -115,6 +115,7 @@
 ```
 
 ## 8.5 Add mall  (backend)
+POST /api/v1/mall/add
 ### JSON body:
 | Field | Description | Optional | Auth
 | --- | -------------|---|---|
@@ -150,8 +151,8 @@
 }
 ```
 ## 8.6 Update mall (backend)
+POST /api/v1/mall/{mallId : string}
 ### JSON body:
-
 | Field | Description | Optional | Auth
 | --- | -------------|---|---|
 | mallName | Name of mall|No|No
@@ -186,5 +187,92 @@
 }
 ```
 ## 8.7 Add floor  (backend)
+POST /api/v1/mall/floor/add
+### JSON body:
+| Field | Description | Optional | Auth
+| --- | -------------|---| --- |
+| mallFloorName|mallFloorName of floor in mallFloor|No|No
+| mallFloorDetail|mallFloorDetail in mallFloor|Yes |No
+| mallId|mallId in mall|No |No
+| mapIndoorFloorData|mapIndoorFloorData in mallFloor|Yes |No
+| mapIndoorFloorKey|mapIndoorFloorKey in mallFloor|Yes |No
 
+### Returns:
+```json
+{
+    "data": {
+        "id": "5b47268aaaea3c3044450099",
+        "mallFloorName": "Siam_discovery-100",
+        "mallFloorDetail": "Siam_discovery-100",
+        "mapIndoorFloorKey": "100",
+        "mapIndoorFloorData": "Siam_discovery-100",
+        "mallId": "5b45dc38aaea3c08e0580ee0",
+        "createAt": "2018-07-12T09:59:38.882Z",
+        "lastModified": "2018-07-12T09:55:07.36Z",
+        "mall": {
+            "id": "5b45dc38aaea3c08e0580ee0",
+            "mallName": "new mall",
+            "mallDetail": "new Detail",
+            "mallAddress": "news Address",
+            "mapOutdoorId": "",
+            "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+            "isActive": true,
+            "location": {
+                "type": "point",
+                "coordinates": [
+                    13.7646,
+                    100.531586
+                ]
+            },
+            "createAt": "2018-07-11T10:30:16.163Z",
+            "lastModified": "2018-07-11T10:30:16.163Z"
+        }
+    },
+    "isSuccess": true
+}
+```
 ## 8.8 Update floor (backend)
+POST /api/v1/mall/floor/{mallId : string}
+### JSON body:
+| Field | Description | Optional | Auth
+| --- | -------------|---| --- |
+| mallFloorName|mallFloorName of floor in mallFloor|No|No
+| mallFloorDetail|mallFloorDetail in mallFloor|Yes |No
+| mallId|mallId in mall|No |No
+| mapIndoorFloorData|mapIndoorFloorData in mallFloor|Yes |No
+| mapIndoorFloorKey|mapIndoorFloorKey in mallFloor|Yes |No
+
+### Returns:
+```json
+{
+    "data": {
+        "id": "5b47268aaaea3c3044450099",
+        "mallFloorName": "Siam_discovery-100",
+        "mallFloorDetail": "Siam_discovery-100",
+        "mapIndoorFloorKey": "100",
+        "mapIndoorFloorData": "Siam_discovery-100",
+        "mallId": "5b45dc38aaea3c08e0580ee0",
+        "createAt": "2018-07-12T09:59:38.882Z",
+        "lastModified": "2018-07-12T09:55:07.36Z",
+        "mall": {
+            "id": "5b45dc38aaea3c08e0580ee0",
+            "mallName": "new mall",
+            "mallDetail": "new Detail",
+            "mallAddress": "news Address",
+            "mapOutdoorId": "",
+            "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+            "isActive": true,
+            "location": {
+                "type": "point",
+                "coordinates": [
+                    13.7646,
+                    100.531586
+                ]
+            },
+            "createAt": "2018-07-11T10:30:16.163Z",
+            "lastModified": "2018-07-11T10:30:16.163Z"
+        }
+    },
+    "isSuccess": true
+}
+```
