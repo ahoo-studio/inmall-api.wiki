@@ -117,7 +117,7 @@
 ## 8.5 Add mall  (backend)
 ### JSON body:
 | Field | Description | Optional | Auth
-| --- | -------------|---|
+| --- | -------------|---|---|
 | mallName | Name of mall|No|No
 | mallDetail |Detail of mall|yes|No
 | mallAddress|Address of mall|yes|No
@@ -129,7 +129,7 @@
 ### JSON body:
 
 | Field | Description | Optional | Auth
-| --- | -------------|---|
+| --- | -------------|---|---|
 | mallName | Name of mall|No|No
 | mallDetail |Detail of mall|yes|No
 | mallAddress|Address of mall|yes|No
