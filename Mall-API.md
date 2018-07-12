@@ -188,14 +188,14 @@ POST /api/v1/mall/{mallId : string}
 ```
 ## 8.7 Add floor  (backend)
 POST /api/v1/mall/floor/add
-### Form data:
+### JSON body:
 | Field | Description | Optional | Auth
 | --- | -------------|---| --- |
 | mallFloorName|mallFloorName of floor in mallFloor|No|No
 | mallFloorDetail|mallFloorDetail in mallFloor|Yes |No
 | mallId|mallId in mall|No |No
-| mapIndoorFloorData|mapIndoorFloorData in mallFloor|No |No
-| mapIndoorFloorKey|mapIndoorFloorKey in mallFloor|No |No
+| mapIndoorFloorData|mapIndoorFloorData in mallFloor|Yes |No
+| mapIndoorFloorKey|mapIndoorFloorKey in mallFloor|Yes |No
 
 ### Returns:
 ```json
@@ -233,14 +233,14 @@ POST /api/v1/mall/floor/add
 ```
 ## 8.8 Update floor (backend)
 POST /api/v1/mall/floor/{mallId : string}
-### Form data:
+### JSON body:
 | Field | Description | Optional | Auth
 | --- | -------------|---| --- |
 | mallFloorName|mallFloorName of floor in mallFloor|No|No
 | mallFloorDetail|mallFloorDetail in mallFloor|Yes |No
 | mallId|mallId in mall|No |No
-| mapIndoorFloorData|mapIndoorFloorData in mallFloor|No |No
-| mapIndoorFloorKey|mapIndoorFloorKey in mallFloor|No |No
+| mapIndoorFloorData|mapIndoorFloorData in mallFloor|Yes |No
+| mapIndoorFloorKey|mapIndoorFloorKey in mallFloor|Yes |No
 
 ### Returns:
 ```json
