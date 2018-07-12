@@ -79,7 +79,7 @@
 ```
 
 ## 7.5 Add default item  (backend)
-    POST /api/v1/item/add
+    POST /api/v1/itemDefault/add
 ### JSON body:
 | Field | Description | Optional |
 | --- | -------------|---|
@@ -118,7 +118,7 @@
 ```
 
 ## 7.6 Update default item (backend)
-    POST /api/v1/item/{id: string}
+    POST /api/v1/itemDefault/{id: string}
 ### JSON Body:
 | Field | Description | Optional |
 | --- | -------------|---|
@@ -157,8 +157,8 @@
 }
 ```
 
-## [x] 7.7 Add default category item  (backend)
-    POST /api/v1/categoryItemDefault/add
+## [x] 7.7 Add category item  (backend)
+    POST /api/v1/categoryItem/add
 ### JSON Body:
 | Field | Description | Optional | Auth
 | --- | -------------|---| --- |
@@ -178,8 +178,8 @@
 }
 ```
 
-## [x] 7.8 Update default category item  (backend)
-    POST /api/v1/categoryItemDefault/update/{id: string}
+## [x] 7.8 Update category item  (backend)
+    POST /api/v1/categoryItem/update/{id: string}
 ### JSON Body:
 | Field | Description | Optional | Auth
 | --- | -------------|---| --- |
