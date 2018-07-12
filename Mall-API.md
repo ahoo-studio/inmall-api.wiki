@@ -123,8 +123,32 @@
 | mallAddress|Address of mall|yes|No
 | mapOutdoorId|mapOutdoorId of mall|No|No
 | mapIndoorId|mapIndoorId of mall|No|No
-| isActive|isActive of mall|No|Noz
+| isActive|isActive of mall|No|No
 | location|location of mall|No|No
+### Returns:
+```json
+{
+    "data": {
+        "id": "5b46c4fcaaea3c0eac69374d",
+        "mallName": "mallName",
+        "mallDetail": "mallDetail",
+        "mallAddress": "mallAddress",
+        "mapOutdoorId": "",
+        "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+        "isActive": true,
+        "location": {
+            "type": "point",
+            "coordinates": [
+                13.7646,
+                100.531586
+            ]
+        },
+        "createAt": "2018-07-12T03:03:24.596Z",
+        "lastModified": "2018-07-12T03:03:24.596Z"
+    },
+    "isSuccess": true
+}
+```
 ## 8.6 Update mall (backend)
 ### JSON body:
 
@@ -137,6 +161,30 @@
 | mapIndoorId|mapIndoorId of mall|No|No
 | isActive|isActive of mall|No|No
 | location|location of mall|No|No
+### Returns:
+```json
+{
+    "data": {
+        "id": "5b46c4fcaaea3c0eac69374d",
+        "mallName": "mallName",
+        "mallDetail": "mallDetail",
+        "mallAddress": "mallAddress",
+        "mapOutdoorId": "",
+        "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+        "isActive": true,
+        "location": {
+            "type": "point",
+            "coordinates": [
+                13.7646,
+                100.531586
+            ]
+        },
+        "createAt": "2018-07-12T03:03:24.596Z",
+        "lastModified": "2018-07-12T03:03:24.596Z"
+    },
+    "isSuccess": true
+}
+```
 ## 8.7 Add floor  (backend)
 
 ## 8.8 Update floor (backend)
