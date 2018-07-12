@@ -123,7 +123,7 @@
 | mallAddress|Address of mall|yes|No
 | mapOutdoorId|mapOutdoorId of mall|No|No
 | mapIndoorId|mapIndoorId of mall|No|No
-| isActive|isActive of mall|No|No
+| isActive|isActive of mall|No|Noz
 | location|location of mall|No|No
 ## 8.6 Update mall (backend)
 ### JSON body:
