@@ -118,9 +118,24 @@
 ### JSON body:
 | Field | Description | Optional |
 | --- | -------------|---|
-| mallName | -------------|yes|
+| mallName | Name of mall|No|
+| mallDetail |Detail of mall|yes|
+| mallAddress|Address of mall|yes|
+| mapOutdoorId|mapOutdoorId of mall|No|
+| mapIndoorId|mapIndoorId of mall|No|
+| isActive|isActive of mall|No|
+| location|location of mall|No|
 ## 8.6 Update mall (backend)
-
+### JSON body:
+| Field | Description | Optional |
+| --- | -------------|---|
+| mallName | Name of mall|No|
+| mallDetail |Detail of mall|yes|
+| mallAddress|Address of mall|yes|
+| mapOutdoorId|mapOutdoorId of mall|No|
+| mapIndoorId|mapIndoorId of mall|No|
+| isActive|isActive of mall|No|
+| location|location of mall|No|
 ## 8.7 Add floor  (backend)
 
 ## 8.8 Update floor (backend)
