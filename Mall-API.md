@@ -115,7 +115,10 @@
 ```
 
 ## 8.5 Add mall  (backend)
-
+### JSON body:
+| Field | Description | Optional |
+| --- | -------------|---|
+| mallName | -------------|yes|
 ## 8.6 Update mall (backend)
 
 ## 8.7 Add floor  (backend)
