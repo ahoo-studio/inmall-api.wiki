@@ -1,8 +1,5 @@
 # 5. Monsters
 
-
-
-
 ## [x] 5.3 Get data Monster info
     GET /api/v1/monster/info
 ### Query parameters:
@@ -198,7 +195,7 @@
 ### Url Parameters:
 | Field | Description | Optional | Auth
 | --- | -------------| --- | --- |
-| id |Default monster's ID of a player|No | Yes
+| id | Default monster's ID of a player|No | Yes
 ### Returns:
 ```json
 {
@@ -223,7 +220,49 @@
 }
 ```
 
-## [x] 5.7 Get data default monsters list
+## [x] 5.7 Update default monster info
+    POST /api/v1/monsterDefault/info/{id: string}
+### Url Parameters:
+| Field | Description | Optional | Auth
+| --- | -------------| --- | --- |
+| id | Default monster's ID of a player|No | Yes
+### JSON body:
+| Field | Description | Optional |
+| --- | -------------|---|
+| mDefaultName |Name of default monster|Yes |
+| mDefaultTypeId |ID of default monster|Yes |
+| mDefaultJobCategory |Job Category of this default monster|Yes |
+| mDefaultJobLevel |Job level of this default monster|Yes |
+| mDefaultGroupId |Group's ID of this default monster|Yes |
+| mDefaultGroupLevel |Group's level of this default monster|Yes |
+| mDefaultTextDetail |Detail in text of this default monster|Yes |
+| mDefaultAssetImageSlot |Path of the Image slot|Yes |
+| mDefaultAssetVersion |Version of this monster asset|Yes |
+### Returns:
+```json
+{
+    "data": {
+        "id": "5b3dba2c083713ffc0c12788",
+        "mDefaultName": "mon",
+        "mDefaultTypeId": 1,
+        "mDefaultJobCategories": [
+            0
+        ],
+        "mDefaultJobLevel": 2,
+        "mDefaultGroupId": 1,
+        "mDefaultGroupLevel": 5,
+        "mDefaultTextDetail": "gg",
+        "mDefaultAssetModel": "1",
+        "mDefaultAssetImageSlot": "1",
+        "mDefaultAssetVersion": 1,
+        "createAt": "2018-07-05T06:26:52.578Z",
+        "lastModified": "2018-07-17T10:47:27.164Z"
+    },
+    "isSuccess": true
+}
+```
+
+## [x] 5.8 Get data default monsters list
     GET /api/v1/monsterDefault?page=0&limit=10&?sort=mDefaultGroupLevel:-1
 ### Query parameters:
 | Field | Description | Optional | Default |
@@ -265,7 +304,7 @@
 }
 ```
 
-## [x] 5.8 Add default monsters  (backend)
+## [x] 5.9 Add default monsters  (backend)
     POST /api/v1/monsterDefault/add
 ### JSON body:
 | Field | Description | Optional |
@@ -303,7 +342,7 @@
 }
 ```
 
-## [x] 5.9 Update default monsters (backend)
+## [x] 5.10 Update default monsters (backend)
     POST /api/v1/monsterDefault/{id: string}
 ### JSON body:
 | Field | Description | Optional |
