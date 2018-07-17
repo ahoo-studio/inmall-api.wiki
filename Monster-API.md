@@ -224,7 +224,7 @@
 ```
 
 ## [x] 5.7 Get data default monsters list
-    GET /api/v1/monsterDefault?page=0&limit=10
+    GET /api/v1/monsterDefault?page=0&limit=10&?sort=mDefaultGroupLevel:-1
 ### Query parameters:
 | Field | Description | Optional | Default |
 | --- | -------------|---|---|
