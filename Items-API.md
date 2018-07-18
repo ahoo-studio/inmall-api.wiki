@@ -1,37 +1,47 @@
 # 7. Items
 
 ## [x] 7.1 Get items in bag
-    GET /api/v1/itemPlayer/{playerId:string}
+    GET /api/v1/itemPlayer/{playerId:string}?fields=itemCategoryId
 ### Returns:
 ```javascript
 {
     "data": {
          "itemPlayer": [
-         {
-                "id": "5b44a66baaea3c28ecf7a51a",
-                "playerId": "5b2ca882bdfdd84f1fa5fe44",
-                "itemId": "5b444820aaea3c175828cbac",
-                "count": 2,
-                "isCoupon": false,
-                "CouponGirfId": "",
-                "couponHashKey": "test",
-                "couponQRImage": "",
-                "couponPassword": "1234",
-                "createAt": "2018-07-10T12:28:27.197Z",
-                "lastModified": "2018-07-10T12:28:27.197Z"
-            },
             {
-                "id": "5b44a738aaea3c22c02773b6",
+                "id": "5b486691aaea3c2c6c008587",
                 "playerId": "5b2ca882bdfdd84f1fa5fe44",
-                "itemId": "5b444820aaea3c175828cbac",
+                "itemId": "5b446d78aaea3c18e0354477",
                 "count": 2,
                 "isCoupon": false,
                 "CouponGirfId": "",
                 "couponHashKey": "test",
-                "couponQRImage": "",
+                "couponQRImage": "https://github.com/ahoo-studio/inmall-api/wiki/Items-API",
                 "couponPassword": "1234",
-                "createAt": "2018-07-10T12:31:52.62Z",
-                "lastModified": "2018-07-10T12:31:52.62Z"
+                "createAt": "2018-07-13T08:45:05.468Z",
+                "lastModified": "2018-07-13T08:45:05.468Z",
+                "item": {
+                    "id": "5b446d78aaea3c18e0354477",
+                    "itemName": "newItemName",
+                    "itemDetail": "newItemDetail",
+                    "itemEffect": "newItemEffect",
+                    "coin": 1,
+                    "diamond": 1,
+                    "isActive": false,
+                    "itemOrder": 5,
+                    "itemAssetModel": "newItemAssetModel",
+                    "itemAssetImageSlot": "newAssetImageSlot",
+                    "itemAssetVersion": "1.0.1",
+                    "itemCategoryId": "5b433c30aaea3c124c983cdb",
+                    "itemCategory": {
+                        "id": "5b433c30aaea3c124c983cdb",
+                        "itemCategoryName": "new categoryItems",
+                        "itemCategoryOrder": 10,
+                        "createAt": "2018-07-09T10:42:56.579Z",
+                        "lastModified": "2018-07-10T04:46:19.983Z"
+                    },
+                    "createAt": "2018-07-10T08:25:28.71Z",
+                    "lastModified": "2018-07-10T08:25:28.71Z"
+                }
             }
          ],
         "pageIndex": 0,
@@ -62,17 +72,40 @@
 ```javascript
 {
     "data": {
-        "id": "5b458ee6aaea3c282ca11efd",
-        "playerId": "5b306dbdbdfdd84f1fae8b40",
+        "id": "5b4ec0ac0837130998aced2c",
+        "playerId": "5b2ca882bdfdd84f1fa5fe44",
         "itemId": "5b444820aaea3c175828cbac",
-        "count": 2,
+        "count": 5,
         "isCoupon": false,
         "CouponGirfId": "",
-        "couponHashKey": "test",
-        "couponQRImage": "https://github.com/ahoo-studio/inmall-api/wiki/Items-API",
-        "couponPassword": "1234",
-        "createAt": "2018-07-11T05:00:22.425Z",
-        "lastModified": "2018-07-11T05:00:22.425Z"
+        "couponHashKey": "",
+        "couponQRImage": "",
+        "couponPassword": "",
+        "createAt": "2018-07-18T04:23:08.761Z",
+        "lastModified": "2018-07-18T04:23:08.761Z",
+        "item": {
+            "id": "5b444820aaea3c175828cbac",
+            "itemName": "testName",
+            "itemDetail": "testtest",
+            "itemEffect": "Effect",
+            "coin": 800,
+            "diamond": 100,
+            "isActive": false,
+            "itemOrder": 5,
+            "itemAssetModel": "test",
+            "itemAssetImageSlot": "test",
+            "itemAssetVersion": "01",
+            "itemCategoryId": "5b433c30aaea3c124c983cdb",
+            "itemCategory": {
+                "id": "5b433c30aaea3c124c983cdb",
+                "itemCategoryName": "new categoryItems",
+                "itemCategoryOrder": 10,
+                "createAt": "2018-07-09T10:42:56.579Z",
+                "lastModified": "2018-07-10T04:46:19.983Z"
+            },
+            "createAt": "2018-07-10T05:46:08.17Z",
+            "lastModified": "2018-07-10T08:06:59.097Z"
+        }
     },
     "isSuccess": true
 }

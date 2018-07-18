@@ -50,7 +50,7 @@
 }
 ``` 
 
-## [x] 8A-1 Get data shops by MapIndoorFloorKey.
+## [x] 8A-2 Get data shops by MapIndoorFloorKey.
     GET /api/v1/shop/floorKey/{mapIndoorFloorKey: string}?page=0&limit=10
 
 ## [x] 8A-3 Get data shops by mallId
