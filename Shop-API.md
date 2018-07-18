@@ -101,7 +101,6 @@
 | --- | -------------|---|---| --- |
 | page |Current page of shops on this floor|Yes | 0 | Yes
 | limit |Maximum page of shops on this floor|Yes | 10 | Yes
-
 ### Returns:
 ```json
 {
@@ -109,6 +108,16 @@
         "mallFloors": [
             {
                 "_id": "5b34bc381a58da6a606c9c8e",
+                "mall": {
+                    "_id": "5b3dd9c012455826051945ce",
+                    "isActive": true,
+                    "mallDetail": "Siam Discovery",
+                    "mallName": "Siam Discovery",
+                    "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+                    "mapLat": 13.74664,
+                    "mapLong": 100.531583,
+                    "mapOutdoorId": ""
+                },
                 "mallFloorName": "Siam discovery-G",
                 "mallId": "5b3dd9c012455826051945ce",
                 "mapIndoorFloorData": "G",
@@ -118,28 +127,16 @@
                     "mallFloorId": "5b34bc381a58da6a606c9c8e",
                     "shopName": "seven-eleven"
                 }
-            },
-            {
-                "_id": "5b34bc381a58da6a606c9c8e",
-                "mallFloorName": "Siam discovery-G",
-                "mallId": "5b3dd9c012455826051945ce",
-                "mapIndoorFloorData": "G",
-                "mapIndoorFloorKey": "Siam_discovery_G",
-                "shop": {
-                    "_id": "5b3f372c25bc001df266177b",
-                    "mallFloorId": "5b34bc381a58da6a606c9c8e",
-                    "shopName": "seven-eleven-2"
-                }
             }
         ],
-        "pageIndex": -1,
-        "pageLimit": 2,
-        "pages": 3,
+        "pageIndex": 0,
+        "pageLimit": 1,
+        "pages": 5,
         "paging": {
-            "next": "/api/v1/shop/byMall/5b3dd9c012455826051945ce?page=1&limit=2",
+            "next": "/api/v1/shop/byMall/5b3dd9c012455826051945ce?page=1&limit=1",
             "previous": ""
         }
     },
     "isSuccess": true
-}
+}         
 ```

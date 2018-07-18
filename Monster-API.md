@@ -1,6 +1,6 @@
 # 5. Monsters
 
-## [x] 5.3 Get data Monster info
+## [x] 5.1 Get data Monster info
     GET /api/v1/monster/info
 ### Query parameters:
 | Field | Description | Optional | Auth
@@ -49,7 +49,7 @@
 }
 ```
 
-## [x] 5.4.1 Update data monster food
+## [x] 5.2.1 Update data monster food
     POST /api/v1/monster/food/{mPlayerId: string}
 ### Form data:
 | Field | Description | Optional |
@@ -81,7 +81,7 @@
 }
 ```
 
-## [x] 5.4.2 Update data monster happy
+## [x] 5.2.2 Update data monster happy
     POST /api/v1/monster/happy/{mPlayerId: string}
 ### Form data:
 | Field | Description | Optional | Auth
@@ -114,7 +114,7 @@
 }
 ```
 
-## [x] 5.4.3 Update data monster health
+## [x] 5.2.3 Update data monster health
     POST /api/v1/monster/health/{mPlayerId: string}
 ### Form data:
 | Field | Description | Optional | Auth
@@ -146,7 +146,7 @@
 }
 ```
 
-## [x] 5.5 Get data Monsters in bag
+## [x] 5.3 Get Monsters in bag
     GET /api/v1/monster/inbag/{playerId : string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
@@ -188,6 +188,30 @@
     },
     "isSuccess": true
 }
+```
+
+## [ ] 5.4 Get Monsters in channel.
+    GET /api/v1/monster/inChannel/{playerId : string}?page=0&limit=10
+### Query parameters:
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---|---| --- |
+| playerId |Player's ID|No | - | Yes
+| page |Current page of monster in bag|Yes | 0 | Yes
+| limit |Maximum page of the bag|Yes | 10 | Yes
+### Returns:
+```json
+```
+
+## [ ] 5.5 Get All Player's Monsters.
+    GET /api/v1/monster/all/{playerId : string}?page=0&limit=10
+### Query parameters:
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---|---| --- |
+| playerId |Player's ID|No | - | Yes
+| page |Current page of monster in bag|Yes | 0 | Yes
+| limit |Maximum page of the bag|Yes | 10 | Yes
+### Returns:
+```json
 ```
 
 ## [x] 5.6 Get data default monster info
