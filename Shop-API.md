@@ -1,7 +1,7 @@
 # 8A
 
 ## [x] 8A-1 Get data shops by floorId
-    GET /api/v1/shop/byFloor/{mallFloorId: string}?page=0&limit=10
+    GET /api/v1/shop/byFloorId/{mallFloorId: string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
@@ -51,7 +51,7 @@
 ``` 
 
 ## [x] 8A-2 Get data shops by MapIndoorFloorKey.
-    GET /api/v1/shop/floorKey/{mapIndoorFloorKey: string}?page=0&limit=10
+    GET /api/v1/shop/byFloorKey/{mallFloorKey: string}?page=0&limit=10
 
 ## [x] 8A-3 Get data shops by mallId
     POST /api/v1/shop/byMall/{mallId: string}?page=0&limit=10
