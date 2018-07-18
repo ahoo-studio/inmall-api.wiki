@@ -86,7 +86,7 @@
     "isSuccess": true
 }
 ```
-## [x] 7A.2 Get WildItem 
+## [x] 7A.2 Pick WildItem in Bug
     POST /api/v1/wildItem/pick
 ### Json Body parameters:
 | Field | Description | Optional |
