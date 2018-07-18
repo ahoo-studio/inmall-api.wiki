@@ -205,16 +205,70 @@
 }
 ```
 
-## [ ] 5.4 Get Monsters in channel.
-    GET /api/v1/monster/inChannel/{playerId : string}?page=0&limit=10
+## [x] 5.4 Get Monsters in channel.
+    GET /api/v1/monster/inChannel/{playerId : string}?page=0&limit=10&fields=mDefaultId
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
 | playerId |Player's ID|No | - | Yes
 | page |Current page of monster in bag|Yes | 0 | Yes
 | limit |Maximum page of the bag|Yes | 10 | Yes
+| fields | Fields selection [mDefaultId]|Yes | - | Yes
 ### Returns:
 ```json
+{
+    "data": {
+        "monsters": [
+            {
+                "_id": "5b4710930837139ebc444bae",
+                "createAt": "2018-07-12T08:25:55.263Z",
+                "joinChannels": {
+                    "_id": "5b3a13d0083713cebe481416",
+                    "channelId": "5b3a13d0083713cebe481415",
+                    "createAt": "2018-07-02T12:00:16.637Z",
+                    "joinDateTime": "2018-07-02T12:00:16.637Z",
+                    "mPlayerId": "5b4710930837139ebc444bae",
+                    "playerId": "5b306dbdbdfdd84f1fae8b40"
+                },
+                "mDefaultId": "5b332284bdfdd84f1fbd6793",
+                "mPlayerFoodDatetime": "0001-01-01T00:00:00Z",
+                "mPlayerHabit": 0,
+                "mPlayerHappinessDatetime": "0001-01-01T00:00:00Z",
+                "mPlayerHealthDatetime": "0001-01-01T00:00:00Z",
+                "mPlayerName": "",
+                "mPlayerStatusFood": 0,
+                "mPlayerStatusHappiness": 0,
+                "mPlayerStatusHealth": 0,
+                "monsterDefault": {
+                    "_id": "5b332284bdfdd84f1fbd6793",
+                    "createAt": "2018-06-27T05:41:51.71Z",
+                    "lastModified": "2018-06-27T08:23:49.71Z",
+                    "mDefaultAssetImageSlot": "1",
+                    "mDefaultAssetModel": "1",
+                    "mDefaultAssetVersion": 1,
+                    "mDefaultGroupId": 1,
+                    "mDefaultGroupLevel": 1,
+                    "mDefaultJobCategories": [
+                        0
+                    ],
+                    "mDefaultJobLevel": 1,
+                    "mDefaultName": "mon-1",
+                    "mDefaultTextDetail": "bobo",
+                    "mDefaultTypeId": 1
+                },
+                "playerId": "5b2ca882bdfdd84f1fa5fe44"
+            }
+        ],
+        "pageIndex": 0,
+        "pageLimit": 1,
+        "pages": 1,
+        "paging": {
+            "next": "",
+            "previous": ""
+        }
+    },
+    "isSuccess": true
+}
 ```
 
 ## [x] 5.5 Get All Player's Monsters.
