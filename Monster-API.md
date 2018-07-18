@@ -202,7 +202,7 @@
 ```json
 ```
 
-## [ ] 5.5 Get All Player's Monsters.
+## [x] 5.5 Get All Player's Monsters.
     GET /api/v1/monster/all/{playerId : string}?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
@@ -210,8 +210,57 @@
 | playerId |Player's ID|No | - | Yes
 | page |Current page of monster in bag|Yes | 0 | Yes
 | limit |Maximum page of the bag|Yes | 10 | Yes
+| fields | Fields selection <mDefaultId>|Yes | - | Yes
 ### Returns:
 ```json
+{
+    "data": {
+        "monsters": [
+            {
+                "_id": "5b473243083713659d1b6cce",
+                "createAt": "2018-07-12T10:49:39.678Z",
+                "lastModified": "0001-01-01T00:00:00Z",
+                "mDefaultId": "5b332284bdfdd84f1fbd6793",
+                "mPlayerFoodDatetime": "0001-01-01T00:00:00Z",
+                "mPlayerHabit": 0,
+                "mPlayerHappinessDatetime": "0001-01-01T00:00:00Z",
+                "mPlayerHealthDatetime": "0001-01-01T00:00:00Z",
+                "mPlayerLastDateTime": "0001-01-01T00:00:00Z",
+                "mPlayerName": "",
+                "mPlayerNewDateTime": "0001-01-01T00:00:00Z",
+                "mPlayerStatusFood": 0,
+                "mPlayerStatusHappiness": 0,
+                "mPlayerStatusHealth": 0,
+                "monsterDefault": {
+                    "_id": "5b332284bdfdd84f1fbd6793",
+                    "createAt": "2018-06-27T05:41:51.71Z",
+                    "lastModified": "2018-06-27T08:23:49.71Z",
+                    "mDefaultAssetImageSlot": "1",
+                    "mDefaultAssetModel": "1",
+                    "mDefaultAssetVersion": 1,
+                    "mDefaultGroupId": 1,
+                    "mDefaultGroupLevel": 1,
+                    "mDefaultJobCategories": [
+                        0
+                    ],
+                    "mDefaultJobLevel": 1,
+                    "mDefaultName": "mon-1",
+                    "mDefaultTextDetail": "bobo",
+                    "mDefaultTypeId": 1
+                },
+                "playerId": "5b2ca882bdfdd84f1fa5fe44"
+            }
+        ],
+        "pageIndex": 10,
+        "pageLimit": 1,
+        "pages": 180,
+        "paging": {
+            "next": "/api/v1/monster/all/5b2ca882bdfdd84f1fa5fe44?page=11&limit=1",
+            "previous": "/api/v1/monster/all/5b2ca882bdfdd84f1fa5fe44?page=9&limit=1"
+        }
+    },
+    "isSuccess": true
+}
 ```
 
 ## [x] 5.6 Get data default monster info
