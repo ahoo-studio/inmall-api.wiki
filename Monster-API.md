@@ -147,42 +147,57 @@
 ```
 
 ## [x] 5.3 Get Monsters in bag
-    GET /api/v1/monster/inbag/{playerId : string}?page=0&limit=10
+    GET /api/v1/monster/inbag/{playerId : string}?page=0&limit=10&fields=mDefaultId
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
 | playerId |Player's ID|No | - | Yes
 | page |Current page of monster in bag|Yes | 0 | Yes
 | limit |Maximum page of the bag|Yes | 10 | Yes
+| fields | Fields selection [mDefaultId]|Yes | - | Yes
 ### Returns:
 ```json
 {
     "data": {
         "monsters": [
             {
-                "_id": "5b3db647083713eb63be397e",
-                "channelId": 0,
-                "createAt": "2018-07-05T06:10:15.464Z",
+                "_id": "5b4710930837139ebc444bae",
+                "createAt": "2018-07-12T08:25:55.263Z",
                 "joinChannels": [],
-                "lastModified": "2018-07-05T06:10:15.464Z",
                 "mDefaultId": "5b332284bdfdd84f1fbd6793",
-                "mPlayerFoodAddCode": "",
-                "mPlayerFoodAddSec": 0,
+                "mPlayerFoodDatetime": "0001-01-01T00:00:00Z",
                 "mPlayerHabit": 0,
-                "mPlayerLastDateTime": "0001-01-01T00:00:00Z",
+                "mPlayerHappinessDatetime": "0001-01-01T00:00:00Z",
+                "mPlayerHealthDatetime": "0001-01-01T00:00:00Z",
                 "mPlayerName": "",
-                "mPlayerNewDateTime": "0001-01-01T00:00:00Z",
+                "mPlayerStatusFood": 0,
                 "mPlayerStatusHappiness": 0,
-                "mPlayerStatusHunger": 0,
-                "mPlayerStatusTreat": 0,
+                "mPlayerStatusHealth": 0,
+                "monsterDefault": {
+                    "_id": "5b332284bdfdd84f1fbd6793",
+                    "createAt": "2018-06-27T05:41:51.71Z",
+                    "lastModified": "2018-06-27T08:23:49.71Z",
+                    "mDefaultAssetImageSlot": "1",
+                    "mDefaultAssetModel": "1",
+                    "mDefaultAssetVersion": 1,
+                    "mDefaultGroupId": 1,
+                    "mDefaultGroupLevel": 1,
+                    "mDefaultJobCategories": [
+                        0
+                    ],
+                    "mDefaultJobLevel": 1,
+                    "mDefaultName": "mon-1",
+                    "mDefaultTextDetail": "bobo",
+                    "mDefaultTypeId": 1
+                },
                 "playerId": "5b2ca882bdfdd84f1fa5fe44"
             }
         ],
         "pageIndex": 0,
-        "pageLimit": 5,
-        "pages": 1,
+        "pageLimit": 1,
+        "pages": 189,
         "paging": {
-            "next": "",
+            "next": "/api/v1/monster/inbag/5b2ca882bdfdd84f1fa5fe44?page=1&limit=1",
             "previous": ""
         }
     },
@@ -203,14 +218,14 @@
 ```
 
 ## [x] 5.5 Get All Player's Monsters.
-    GET /api/v1/monster/all/{playerId : string}?page=0&limit=10
+    GET /api/v1/monster/all/{playerId : string}?page=0&limit=10&fields=mDefaultId
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
 | playerId |Player's ID|No | - | Yes
 | page |Current page of monster in bag|Yes | 0 | Yes
 | limit |Maximum page of the bag|Yes | 10 | Yes
-| fields | Fields selection <mDefaultId>|Yes | - | Yes
+| fields | Fields selection [mDefaultId]|Yes | - | Yes
 ### Returns:
 ```json
 {
