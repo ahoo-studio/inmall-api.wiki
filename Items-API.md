@@ -111,7 +111,10 @@
 }
 ```
 
-## 7.5 Add default item  (backend)
+## [ ] 7.3 Get default item
+    POST /api/v1/itemDefault
+
+## [x] 7.5 Add default item  (backend)
     POST /api/v1/itemDefault/add
 ### JSON body:
 | Field | Description | Optional |
@@ -131,20 +134,26 @@
 ```javascript
 {
     "data": {
-        "id": "5b446d88aaea3c18e0354478",
-        "itemName": "newItemName",
-        "itemDetail": "newItemDetail",
-        "itemEffect": "newItemEffect",
-        "coin": 1,
+        "_id": "5b4ec94a0837131e576af931",
+        "coin": 500,
+        "createAt": "2018-07-18T04:59:54.324Z",
         "diamond": 1,
         "isActive": false,
-        "itemOrder": 1,
-        "itemAssetModel": "newItemAssetModel",
-        "itemAssetImageSlot": "newAssetImageSlot",
-        "itemAssetVersion": "1.0.1",
-        "itemCategoryId": "5b443ce1aaea3c3bd0bb710a",
-        "createAt": "2018-07-10T08:25:44.612Z",
-        "lastModified": "2018-07-10T08:25:44.612Z"
+        "itemAssetImageSlot": "1",
+        "itemAssetModel": "1",
+        "itemAssetVersion": "as",
+        "itemCategory": {
+            "_id": "5b433691aaea3c2550326abb",
+            "createAt": "2018-07-09T10:18:57.043Z",
+            "itemCategoryName": "kaewTest",
+            "itemCategoryOrder": 1,
+            "lastModified": "2018-07-09T10:18:57.043Z"
+        },
+        "itemCategoryId": "5b433691aaea3c2550326abb",
+        "itemDetail": "",
+        "itemEffect": "",
+        "itemName": "atest",
+        "itemOrder": 0
     },
     "isSuccess": true
 }
