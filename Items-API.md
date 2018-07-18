@@ -2,6 +2,10 @@
 
 ## [x] 7.1 Get items in bag
     GET /api/v1/itemPlayer/{playerId:string}?fields=itemCategoryId
+### Query parameters:
+| Field | Description | Optional |Default
+| --- | -------------|---|---|
+|fields|fields|Yes|itemCategoryId|
 ### Returns:
 ```javascript
 {
@@ -111,9 +115,97 @@
 }
 ```
 
-## [ ] 7.3 Get default item
-    POST /api/v1/itemDefault
-
+## [X] 7.3 Get default item
+    GET /api/v1/itemDefault?fields=itemCategoryId
+### Query parameters:
+| Field | Description | Optional |Default
+| --- | -------------|---|---|
+|fields|fields|Yes|itemCategoryId|
+### Returns:
+```javascript
+{
+    "data": {
+        "item": [
+            {
+                "_id": "5b482e7caaea3c2b44158ede",
+                "coin": 1,
+                "createAt": "2018-07-13T04:45:48.533Z",
+                "diamond": 1,
+                "isActive": false,
+                "itemAssetImageSlot": "AssetImageSlot",
+                "itemAssetModel": "ItemAssetModel",
+                "itemAssetVersion": "1.0.1",
+                "itemCategory": {
+                    "_id": "5b433691aaea3c2550326abb",
+                    "createAt": "2018-07-09T10:18:57.043Z",
+                    "itemCategoryName": "kaewTest",
+                    "itemCategoryOrder": 1,
+                    "lastModified": "2018-07-09T10:18:57.043Z"
+                },
+                "itemCategoryId": "5b433691aaea3c2550326abb",
+                "itemDetail": "detail",
+                "itemEffect": "effect",
+                "itemName": "name",
+                "itemOrder": 1,
+                "lastModified": "2018-07-13T07:37:40.306Z"
+            },
+            {
+                "_id": "5b4ec87d0837131a59f7098f",
+                "coin": 500,
+                "createAt": "2018-07-18T04:56:29.253Z",
+                "diamond": 1,
+                "isActive": false,
+                "itemAssetImageSlot": "1",
+                "itemAssetModel": "1",
+                "itemAssetVersion": "as",
+                "itemCategory": {
+                    "_id": "5b433691aaea3c2550326abb",
+                    "createAt": "2018-07-09T10:18:57.043Z",
+                    "itemCategoryName": "kaewTest",
+                    "itemCategoryOrder": 1,
+                    "lastModified": "2018-07-09T10:18:57.043Z"
+                },
+                "itemCategoryId": "5b433691aaea3c2550326abb",
+                "itemDetail": "",
+                "itemEffect": "",
+                "itemName": "atest",
+                "itemOrder": 0
+            },
+            {
+                "_id": "5b4ec94a0837131e576af931",
+                "coin": 500,
+                "createAt": "2018-07-18T04:59:54.324Z",
+                "diamond": 1,
+                "isActive": false,
+                "itemAssetImageSlot": "1",
+                "itemAssetModel": "1",
+                "itemAssetVersion": "2",
+                "itemCategory": {
+                    "_id": "5b433691aaea3c2550326abb",
+                    "createAt": "2018-07-09T10:18:57.043Z",
+                    "itemCategoryName": "kaewTest",
+                    "itemCategoryOrder": 1,
+                    "lastModified": "2018-07-09T10:18:57.043Z"
+                },
+                "itemCategoryId": "5b433691aaea3c2550326abb",
+                "itemDetail": "",
+                "itemEffect": "",
+                "itemName": "atesttestt1",
+                "itemOrder": 0,
+                "lastModified": "2018-07-18T04:59:25.19Z"
+            }
+        ],
+        "pageIndex": 1,
+        "pageLimit": 10,
+        "pages": 2,
+        "paging": {
+            "next": "",
+            "previous": "/api/v1/item?page=0&limit=10"
+        }
+    },
+    "isSuccess": true
+}
+```
 ## [x] 7.5 Add default item  (backend)
     POST /api/v1/itemDefault/add
 ### JSON body:
