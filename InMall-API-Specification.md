@@ -25,6 +25,12 @@
 ### More Information
 > For geospatial please review  https://docs.mongodb.com/manual/reference/geojson/#overview
 
+> DateTime referrence  
+// 2006-01-02T15:04:05Z  
+// 2006-01-02T15:04:05+07:00  
+t, _ = time.Parse(time.RFC3339, "2006-01-02T15:04:05Z")  
+t, _ = time.Parse(time.RFC3339, "2006-01-02T15:04:05+07:00")  
+
 ### ER Diagram
 ![ER Diagram](https://github.com/ahoo-studio/inmall-api/wiki/assets/ER-Diagram-1.png)
 

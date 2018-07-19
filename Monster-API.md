@@ -44,6 +44,15 @@
 }
 ```
 
+## [ ] 5.2 Update monster info
+    POST /api/v1/monster/info/{mPlayerId: string}
+### Form data:
+| Field | Description | Optional |
+| --- | -------------|---|
+| mPlayerName | - | - |
+| mPlayerHabit | - | - |
+| mPlayerNewDateTime | - | - |
+| mPlayerLastDateTime | - | - |
 ## [x] 5.2.1 Update data monster food
     POST /api/v1/monster/food/{mPlayerId: string}
 ### Form data:
