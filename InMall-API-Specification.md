@@ -9,6 +9,7 @@
 * [x] [4. Sticker](https://github.com/ahoo-studio/inmall-api/wiki/Sticker-API)
 * [x] [5. Monster](https://github.com/ahoo-studio/inmall-api/wiki/Monster-API)
 * [x] [5A. WildMonster](https://github.com/ahoo-studio/inmall-api/wiki/WildMonster)
+* [x] [5B. MonsterDefault](https://github.com/ahoo-studio/inmall-api/wiki/MonsterDefault)
 * [x] [6. ZoneType](https://github.com/ahoo-studio/inmall-api/wiki/Zone-API)
 * [x] [7. ItemPlayer, ItemDefault, categoryItem](https://github.com/ahoo-studio/inmall-api/wiki/Items-API)
 * [ ] [7A. WildItem](https://github.com/ahoo-studio/inmall-api/wiki/WildItem)
