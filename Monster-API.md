@@ -88,7 +88,6 @@
 | --- | ------------- | --- | --- |
 | mPlayerStatusHappiness |-|Yes | Yes
 | mPlayerHappinessDatetime |-|Yes | Yes
-
 ### Returns:
 ```json
 {
