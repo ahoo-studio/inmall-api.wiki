@@ -1,6 +1,6 @@
 # 5. Monsters
 
-## [x] 5.1 Get data Monster info
+## [x] 5.1 Get Player Monster info
     GET /api/v1/monster/info
 ### Query parameters:
 | Field | Description | Optional | Auth
@@ -146,7 +146,7 @@
 }
 ```
 
-## [x] 5.3 Get Monsters in bag
+## [x] 5.3 Get Player Monsters in bag
     GET /api/v1/monster/inbag/{playerId : string}?page=0&limit=10&fields=mDefaultId
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
@@ -205,7 +205,7 @@
 }
 ```
 
-## [x] 5.4 Get Monsters in channel.
+## [x] 5.4 Get Player Monsters in channel.
     GET /api/v1/monster/inChannel/{playerId : string}?page=0&limit=10&fields=mDefaultId
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
@@ -271,7 +271,7 @@
 }
 ```
 
-## [x] 5.5 Get All Player's Monsters.
+## [x] 5.5 Get All Player Monsters.
     GET /api/v1/monster/all/{playerId : string}?page=0&limit=10&fields=mDefaultId
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
@@ -332,7 +332,7 @@
 }
 ```
 
-## [x] 5.6 Get data default monster info
+## [x] 5.6 Get default monster info
     GET /api/v1/monsterDefault/info/{id: string}
 ### Url Parameters:
 | Field | Description | Optional | Auth
@@ -404,7 +404,7 @@
 }
 ```
 
-## [x] 5.8 Get data default monsters list
+## [x] 5.8 Get default monsters list
     GET /api/v1/monsterDefault?page=0&limit=10&?sort=mDefaultGroupLevel:-1
 ### Query parameters:
 | Field | Description | Optional | Default |
@@ -446,7 +446,7 @@
 }
 ```
 
-## [x] 5.9 Add default monsters  (backend)
+## [x] 5.9 Add default monster  (backend)
     POST /api/v1/monsterDefault/add
 ### JSON body:
 | Field | Description | Optional |
@@ -484,7 +484,7 @@
 }
 ```
 
-## [x] 5.10 Update default monsters (backend)
+## [x] 5.10 Update default monster (backend)
     POST /api/v1/monsterDefault/{id: string}
 ### JSON body:
 | Field | Description | Optional |
