@@ -44,7 +44,7 @@
 }
 ```
 
-## [ ] 5.2 Update monster info
+## [x] 5.2 Update monster info
     POST /api/v1/monster/info/{mPlayerId: string}
 ### Form data:
 | Field | Description | Optional |
@@ -53,6 +53,47 @@
 | mPlayerHabit | - | - |
 | mPlayerNewDateTime | - | - |
 | mPlayerLastDateTime | - | - |
+### Returns:
+```json
+{
+    "data": {
+        "_id": "5b4710930837139ebc444bae",
+        "createAt": "2018-07-12T08:25:55.263Z",
+        "lastModified": "2018-07-19T15:56:13.878Z",
+        "mDefaultId": "5b332284bdfdd84f1fbd6793",
+        "mPlayerFoodDatetime": "2018-07-19T13:46:01.487Z",
+        "mPlayerHabit": "8",
+        "mPlayerHappinessDatetime": "2018-07-19T13:46:01.529Z",
+        "mPlayerHealthDatetime": "2018-07-19T13:46:01.571Z",
+        "mPlayerLastDateTime": "",
+        "mPlayerName": "bobon",
+        "mPlayerNewDateTime": "2006-01-02T08:04:05Z",
+        "mPlayerStatusFood": 10,
+        "mPlayerStatusHappiness": 10,
+        "mPlayerStatusHealth": 10,
+        "monstersDefault": {
+            "_id": "5b332284bdfdd84f1fbd6793",
+            "createAt": "2018-06-27T05:41:51.71Z",
+            "lastModified": "2018-06-27T08:23:49.71Z",
+            "mDefaultAssetImageSlot": "1",
+            "mDefaultAssetModel": "1",
+            "mDefaultAssetVersion": 1,
+            "mDefaultGroupId": 1,
+            "mDefaultGroupLevel": 1,
+            "mDefaultJobCategories": [
+                0
+            ],
+            "mDefaultJobLevel": 1,
+            "mDefaultName": "mon-1",
+            "mDefaultTextDetail": "bobo",
+            "mDefaultTypeId": 1
+        },
+        "playerId": "5b2ca882bdfdd84f1fa5fe44"
+    },
+    "isSuccess": true
+}
+```
+
 ## [x] 5.2.1 Update data monster food
     POST /api/v1/monster/food/{mPlayerId: string}
 ### Form data:
