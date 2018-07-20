@@ -12,7 +12,7 @@
 * [x] [5B. MonsterDefault](https://github.com/ahoo-studio/inmall-api/wiki/MonsterDefault)
 * [x] [6. ZoneType](https://github.com/ahoo-studio/inmall-api/wiki/Zone-API)
 * [x] [7. ItemPlayer, ItemDefault, categoryItem](https://github.com/ahoo-studio/inmall-api/wiki/Items-API)
-* [ ] [7A. WildItem](https://github.com/ahoo-studio/inmall-api/wiki/WildItem)
+* [x] [7A. WildItem](https://github.com/ahoo-studio/inmall-api/wiki/WildItem)
 * [x] [8. Mall, MallFloor](https://github.com/ahoo-studio/inmall-api/wiki/Mall-API)
 * [x] [8A. Shop](https://github.com/ahoo-studio/inmall-api/wiki/Shop-API)
 * [x] [9. Channel](https://github.com/ahoo-studio/inmall-api/wiki/Channels-API)
