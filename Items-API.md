@@ -206,6 +206,7 @@
     "isSuccess": true
 }
 ```
+
 ## [x] 7.5 Add default item  (backend)
     POST /api/v1/itemDefault/add
 ### JSON body:

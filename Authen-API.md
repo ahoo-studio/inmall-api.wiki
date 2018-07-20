@@ -53,7 +53,22 @@ Player -> costumeSelectId = -1
 }
 ```
 
-## [x] 0.3 RefreshToken
+## [x] 0.3 Traditional Login
+    POST /api/v1/auth/login
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| email | - | No |
+| password | - | No |
+### Return:
+``` json
+{
+    "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMzA2ZGJkYmRmZGQ4NGYxZmFlOGI0MCIsImV4cCI6MTUzMDE1ODY0NiwiaWF0IjoxNTMwMDcyMjQ2LCJpc3MiOiJuYXR0YXBvbi5yQGxpdmUuY29tIn0.XghHHAg5qKRLqYuQ7g7Y7qolT4YeAlbwJrQcGDp1AHQ",
+    "isSuccess": true
+}
+```
+
+## [x] 0.4 RefreshToken
     GET /api/v1/auth/refreshToken
 ### Headers:
 | Field | Description | Optional |
