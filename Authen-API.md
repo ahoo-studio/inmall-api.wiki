@@ -31,7 +31,7 @@ Player -> costumeSelectId = -1
 }
 ```
 
-## [x] 0.2 Register or login (Facebook)
+## 0.2 Register or login (Facebook)
     POST /api/v1/auth/registerOrLogin/facebook
 ### Form data:
 | Field | Description | Optional |
