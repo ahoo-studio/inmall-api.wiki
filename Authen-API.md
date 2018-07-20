@@ -9,6 +9,8 @@
 > **Note** 
 **Register setup default**
 ```
+User -> roles = ["user"] 
+<!-- User -> authenTypeId = 1 -->
 Player -> playerName = "undefined"
 Player -> teamPlayerId = -1
 Player -> coin = 500
@@ -38,7 +40,8 @@ Player -> costumeSelectId = -1
 > **Note**
 **Register setup default**
 ```
-Player -> authenTypeId = 1
+User -> roles = ["user"] 
+User -> authenTypeId = 1
 Player -> playerName = "undefined"
 Player -> teamPlayerId = -1
 Player -> coin = 500
@@ -78,6 +81,25 @@ Player -> costumeSelectId = -1
 ``` json
 {
     "data": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5hdHRhcG9uLnJAbGl2ZS5jb20iLCJpZCI6IjViMzA2ZGJkYmRmZGQ4NGYxZmFlOGI0MCIsImV4cCI6MTUzMDE1ODY0NiwiaWF0IjoxNTMwMDcyMjQ2LCJpc3MiOiJuYXR0YXBvbi5yQGxpdmUuY29tIn0.XghHHAg5qKRLqYuQ7g7Y7qolT4YeAlbwJrQcGDp1AHQ",
+    "isSuccess": true
+}
+```
+
+## [x] 0.5 Traditional Register
+    GET /api/v1/auth/register
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| email | - | No |
+| password | - | No |
+### Return:
+``` json
+{
+    "data": {
+        "message": "Verification email will send to you as rattajak.n3@gmail.com",
+        "secret": "SVDlTh5deIzbyOHHyT3bl5CmfRfwvViVbR-mHSk-QtXheDE5Jg==",
+        "success": true
+    },
     "isSuccess": true
 }
 ```
