@@ -88,7 +88,7 @@
 ```
 ## [x] 7A.2 Pick WildItem in Bug
     POST /api/v1/wildItem/pick
-### Form Data:
+## Forms body:
 | Field | Description | Optional |
 | --- | -------------|---|
 | wildItemId|wildItemId of a Item |Yes |
