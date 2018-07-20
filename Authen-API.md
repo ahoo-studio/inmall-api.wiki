@@ -86,7 +86,7 @@ Player -> costumeSelectId = -1
 ```
 
 ## [x] 0.5 Traditional Register
-    GET /api/v1/auth/register
+    POST /api/v1/auth/register
 ### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -98,6 +98,57 @@ Player -> costumeSelectId = -1
     "data": {
         "message": "Verification email will send to you as rattajak.n3@gmail.com",
         "secret": "SVDlTh5deIzbyOHHyT3bl5CmfRfwvViVbR-mHSk-QtXheDE5Jg==",
+        "success": true
+    },
+    "isSuccess": true
+}
+```
+
+## [x] 0.6 Verify Account
+    POST /api/v1/auth/verifyAccount
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| secret | secret hash string | No |
+### Return:
+``` json
+{
+    "data": {
+        "id": "5b51ae5e083713dbe7d4f6f0",
+        "name": "",
+        "firstname": "",
+        "lastname": "",
+        "email": "rattajak.n3@gmail.com",
+        "gender": "",
+        "birthdate": "",
+        "tel": "",
+        "authenTypeId": -1,
+        "authenId": "",
+        "authenToken": "",
+        "verified": true,
+        "verifiedAt": "2018-07-20T10:26:50.003Z",
+        "roles": [
+            "user"
+        ],
+        "createAt": "2018-07-20T09:41:50.66Z",
+        "lastModified": "2018-07-20T10:24:11.53Z"
+    },
+    "isSuccess": true
+}
+```
+
+## [x] 0.7 Resend Activation Email
+    POST /api/v1/auth/resendEmail
+### Form data:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| email | - | No |
+### Return:
+``` json
+{
+    "data": {
+        "message": "Verification email will send to you as rattajak.n2@gmail.com",
+        "secret": "mF4TgVedPAeVUBDApw9o8CgtY2M15nUxOR52Z89w1II-MBRMyA==",
         "success": true
     },
     "isSuccess": true
