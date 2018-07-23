@@ -116,11 +116,12 @@
 ```
 
 ## [X] 7.3 Get default item
-    GET /api/v1/itemDefault?fields=itemCategoryId
+    GET /api/v1/itemDefault?fields=itemCategoryId&sort=itemOrder:1
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
 |fields|fields|Yes|itemCategoryId|
+|sort|fields for sort|Yes|itemOrder|
 ### Returns:
 ```javascript
 {
