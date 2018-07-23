@@ -11,82 +11,100 @@
 ```javascript
 {
     "data": {
-        "limit": 5,
-        "monsters": [
+        "items": [
             {
-                "_id": "5b34c0edbdfdd84f1fc77da9",
-                "count": 5,
-                "createAt": "2018-06-28T11:10:01.806Z",
-                "expiredDateTime": "0001-01-01T00:00:00Z",
-                "isActive": false,
+                "_id": "5b4c416eaaea3c2af4a34c98",
+                "count": 6,
+                "createAt": "2018-07-16T06:55:42.714Z",
+                "expiredDateTime": "2018-01-01T00:00:00Z",
+                "isAtive": false,
                 "isGoldenMinutes": false,
-                "isReachDateTime": true,
-                "lastModified": "2018-06-28T11:10:01.806Z",
-                "mDefaultId": "5b332284bdfdd84f1fbd6793",
-                "monsterDefault": {
-                    "_id": "5b332284bdfdd84f1fbd6793",
-                    "createAt": "2018-06-27T05:41:51.71Z",
-                    "lastModified": "2018-06-27T08:23:49.71Z",
-                    "mDefaultAssetImageSlot": "1",
-                    "mDefaultAssetModel": "1",
-                    "mDefaultAssetVersion": 1,
-                    "mDefaultGroupId": 1,
-                    "mDefaultGroupLevel": 1,
-                    "mDefaultJobCategories": [
-                        0
-                    ],
-                    "mDefaultJobLevel": 1,
-                    "mDefaultName": "mon-1",
-                    "mDefaultTextDetail": "bobo",
-                    "mDefaultTypeId": 1
+                "isReachDateTime": false,
+                "item": {
+                    "_id": "5b482e7caaea3c2b44158ede",
+                    "coin": 1,
+                    "createAt": "2018-07-18T16:35:12.303Z",
+                    "diamond": 0,
+                    "isActive": false,
+                    "itemAssetImageSlot": "",
+                    "itemAssetModel": "ItemAssetModel",
+                    "itemAssetVersion": "1.0.1",
+                    "itemCategoryId": "5b443ce1aaea3c3bd0bb710a",
+                    "itemDetail": "tt",
+                    "itemEffect": "",
+                    "itemName": "nameItem",
+                    "itemOrder": 0,
+                    "lastModified": "2018-07-20T08:07:28.136Z"
                 },
-                "startDateTime": "0001-01-01T00:00:00Z",
-                "toMallFloor": "5b34bc381a58da6a606c9c8e",
+                "itemId": "5b482e7caaea3c2b44158ede",
+                "toMallFloor": "5b473213aaea3c185c17127d",
                 "toShop": "5b34bbe41a58da6a606c9c89",
-                "zoneTypeId": 2
+                "zoneTypeId": 3
             },
             {
-                "_id": "5b34d268bdfdd84f1fc82a7f",
-                "count": 10,
-                "createAt": "2018-06-28T12:24:37.512Z",
-                "expiredDateTime": "0001-01-01T00:00:00Z",
-                "isActive": false,
+                "_id": "5b4c41c3aaea3c2af4a34c99",
+                "count": 2,
+                "createAt": "2018-07-16T06:57:07.399Z",
+                "expiredDateTime": "2018-01-01T00:00:00Z",
+                "isAtive": true,
+                "isGoldenMinutes": true,
+                "isReachDateTime": true,
+                "item": {
+                    "_id": "5b482e7caaea3c2b44158ede",
+                    "coin": 1,
+                    "createAt": "2018-07-18T16:35:12.303Z",
+                    "diamond": 0,
+                    "isActive": false,
+                    "itemAssetImageSlot": "",
+                    "itemAssetModel": "ItemAssetModel",
+                    "itemAssetVersion": "1.0.1",
+                    "itemCategoryId": "5b443ce1aaea3c3bd0bb710a",
+                    "itemDetail": "tt",
+                    "itemEffect": "",
+                    "itemName": "nameItem",
+                    "itemOrder": 0,
+                    "lastModified": "2018-07-20T08:07:28.136Z"
+                },
+                "itemId": "5b482e7caaea3c2b44158ede",
+                "toMallFloor": "5b473213aaea3c185c17127d",
+                "toShop": "5b34bbe41a58da6a606c9c89",
+                "zoneTypeId": 3
+            },
+            {
+                "_id": "5b4c41cfaaea3c2af4a34c9a",
+                "count": 5,
+                "createAt": "2018-07-16T06:57:19.605Z",
+                "expiredDateTime": "2018-01-01T00:00:00Z",
+                "isAtive": true,
                 "isGoldenMinutes": false,
                 "isReachDateTime": true,
-                "lastModified": "2018-06-28T12:24:37.512Z",
-                "mDefaultId": "5b332284bdfdd84f1fbd6793",
-                "monsterDefault": {
-                    "_id": "5b332284bdfdd84f1fbd6793",
-                    "createAt": "2018-06-27T05:41:51.71Z",
-                    "lastModified": "2018-06-27T08:23:49.71Z",
-                    "mDefaultAssetImageSlot": "1",
-                    "mDefaultAssetModel": "1",
-                    "mDefaultAssetVersion": 1,
-                    "mDefaultGroupId": 1,
-                    "mDefaultGroupLevel": 1,
-                    "mDefaultJobCategories": [
-                        0
-                    ],
-                    "mDefaultJobLevel": 1,
-                    "mDefaultName": "mon-1",
-                    "mDefaultTextDetail": "bobo",
-                    "mDefaultTypeId": 1
+                "item": {
+                    "_id": "5b482e7caaea3c2b44158ede",
+                    "coin": 1,
+                    "createAt": "2018-07-18T16:35:12.303Z",
+                    "diamond": 0,
+                    "isActive": false,
+                    "itemAssetImageSlot": "",
+                    "itemAssetModel": "ItemAssetModel",
+                    "itemAssetVersion": "1.0.1",
+                    "itemCategoryId": "5b443ce1aaea3c3bd0bb710a",
+                    "itemDetail": "tt",
+                    "itemEffect": "",
+                    "itemName": "nameItem",
+                    "itemOrder": 0,
+                    "lastModified": "2018-07-20T08:07:28.136Z"
                 },
-                "startDateTime": "0001-01-01T00:00:00Z",
-                "toMallFloor": "5b34bc381a58da6a606c9c8e",
+                "itemId": "5b482e7caaea3c2b44158ede",
+                "toMallFloor": "5b473213aaea3c185c17127d",
                 "toShop": "5b34bbe41a58da6a606c9c89",
-                "zoneTypeId": 2
+                "zoneTypeId": 3
             }
         ],
-        "query": {
-            "toMallFloor": "5b34bc381a58da6a606c9c8e",
-            "zoneTypeId": 2
-        }
+        "limit": 5
     },
     "isSuccess": true
-}
 ```
-## [x] 7A.2 Pick WildItem in Bug
+## [x] 7A.2 Pick WildItem in bag
     POST /api/v1/wildItem/pick
 ## Forms body:
 | Field | Description | Optional |
