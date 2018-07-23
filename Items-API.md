@@ -62,7 +62,7 @@
 
 ## [x] 7.2 Add item in bag
     POST /api/v1/itemPlayer/add
-### Body parameters:
+### Json Body parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
 | playerId |PlayerId of a Playr|No |
