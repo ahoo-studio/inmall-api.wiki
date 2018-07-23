@@ -153,7 +153,7 @@
     "isSuccess": true
 }
 ```
-## [x] 7A.3 Add WildItem
+## [x] 7A.3 Add WildItem (Backend)
     POST /api/v1/wildItem/
 ### Json Body parameters:
 | Field | Description | Optional |
