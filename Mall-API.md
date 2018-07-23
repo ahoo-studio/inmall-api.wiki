@@ -13,37 +13,47 @@
     "data": {
         "malls": [
             {
-                "id": "5b3b2d32b733055dca37bf7b",
-                "mallName": "Central Chang Wattana",
-                "mallDetail": "",
-                "mallAddress": "",
-                "mapLat": 0,
-                "mapLong": 0,
-                "mapOutdoorId": "",
-                "mapIndoorId": "",
-                "isActive": false,
-                "createAt": "0001-01-01T00:00:00Z",
-                "lastModified": "0001-01-01T00:00:00Z"
-            },
-            {
                 "id": "5b3dd9c012455826051945ce",
                 "mallName": "Siam Discovery",
                 "mallDetail": "Siam Discovery",
                 "mallAddress": "",
-                "mapLat": 13.74664,
-                "mapLong": 100.531586,
                 "mapOutdoorId": "",
                 "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
                 "isActive": true,
+                "location": {
+                    "type": "point",
+                    "coordinates": [
+                        13.74664,
+                        100.531586
+                    ]
+                },
                 "createAt": "0001-01-01T00:00:00Z",
                 "lastModified": "0001-01-01T00:00:00Z"
+            },
+            {
+                "id": "5b45dc38aaea3c08e0580ee0",
+                "mallName": "new mall",
+                "mallDetail": "new Detail",
+                "mallAddress": "news Address",
+                "mapOutdoorId": "",
+                "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+                "isActive": true,
+                "location": {
+                    "type": "point",
+                    "coordinates": [
+                        13.7646,
+                        100.531586
+                    ]
+                },
+                "createAt": "2018-07-11T10:30:16.163Z",
+                "lastModified": "2018-07-11T10:30:16.163Z"
             }
         ],
         "pageIndex": 0,
-        "pageLimit": 10,
-        "pages": 1,
+        "pageLimit": 2,
+        "pages": 6,
         "paging": {
-            "next": "",
+            "next": "/api/v1/mall/list?page=1&limit=2",
             "previous": ""
         }
     },
@@ -65,14 +75,15 @@
         "mallName": "Siam Discovery",
         "mallDetail": "Siam Discovery",
         "mallAddress": "",
-        "mapLat": 13.74664,
-        "mapLong": 100.531586,
         "mapOutdoorId": "",
         "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
         "isActive": true,
         "location": {
-            "type": "",
-            "coordinates": null
+            "type": "point",
+            "coordinates": [
+                13.74664,
+                100.531586
+            ]
         },
         "createAt": "0001-01-01T00:00:00Z",
         "lastModified": "0001-01-01T00:00:00Z"
@@ -97,11 +108,16 @@
             "mall": {
                 "_id": "5b3dd9c012455826051945ce",
                 "isActive": true,
+                "location": {
+                    "coordinates": [
+                        13.74664,
+                        100.531583
+                    ],
+                    "type": "point"
+                },
                 "mallDetail": "Siam Discovery",
                 "mallName": "Siam Discovery",
                 "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
-                "mapLat": 13.74664,
-                "mapLong": 100.531583,
                 "mapOutdoorId": ""
             },
             "mallFloorName": "Siam discovery-2",
@@ -150,6 +166,7 @@ POST /api/v1/mall/add
     "isSuccess": true
 }
 ```
+
 ## 8.6 Update mall (backend)
 POST /api/v1/mall/{mallId : string}
 ### JSON body:
