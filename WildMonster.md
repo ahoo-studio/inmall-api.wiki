@@ -100,12 +100,12 @@
 }
 ```
 
-## [x] Add wildMonster  (backend)
+## [x] 5A-3 Add wildMonster  (backend)
     POST /api/v1/wildMonster/add
 ### JSON body:
 | Field | Description | Optional | Auth
 | --- | -------------|---| --- |
-| * All fields | | No | admin
+| * All fields |- | No | admin
 ### Returns:
 ```json
 {
