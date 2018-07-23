@@ -1,8 +1,8 @@
 # 0. Authentication API.
 
-## [...] 0.1 Register or login (Microsoft Azure AD B2C)
+## [x] 0.1 Register or login (Microsoft Azure AD B2C)
     POST /api/v1/auth/registerOrLogin/microsoftAD
-### Query parameters:
+### Form data:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | `JWTToken` |Login Microsoft Azure ADB2C|No|
@@ -20,14 +20,27 @@ Player -> costumeSelectId = -1
 ### Returns:
 ```javascript
 {
-    isSuccess : bool,
-    data :
-    {
-        isLogin : bool,
-        playerId : string,
-    }
-    errorCode : int,
-    errorMessage : string
+    "data": {
+        "exp": 1529053383,
+        "nbf": 1529049783,
+        "ver": "1.0",
+        "iss": "https://login.microsoftonline.com/89a75cd7-6526-4f3f-8dea-0bdce25494e8/v2.0/",
+        "sub": "a459b3bb-3c13-483b-9fbd-3d7b61c76cf0",
+        "aud": "4c6b5f37-92ad-4efe-87f7-faf5b6912648",
+        "nonce": "defaultNonce",
+        "iat": 1529049783,
+        "auth_time": 1529049783,
+        "given_name": "tanarat",
+        "family_name": "u-jaleankid",
+        "name": "",
+        "idp": "live.com",
+        "oid": "",
+        "emails": [
+            "sa_leesoft@hotmail.com"
+        ],
+        "tfp": "B2C_1_BOBO-POL"
+    },
+    "isSuccess": true
 }
 ```
 
