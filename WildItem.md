@@ -162,7 +162,7 @@
 | zoneTypeId|zoneTypeId of a ZoneType|Yes |
 | toShop|toShop of a Shops|yes |
 | toMallFloor|toMallFloor of a mallFloor| yes |
-| connt|Count| no] |
+| connt|Count| no |
 | expiredDateTime| expiredDateTime | yes |
 | startDateTime| startDateTime| yes |
 | isReachDateTime| isReachDateTime| yes |
