@@ -69,19 +69,19 @@
 }
 ```
 
-##### 1.3 Update player costumes (select/update/new)
+## 1.3 Update player costumes (select/update/new)
 *    GET /api/v1/player/costume
     **(No longer maintenance please use /player/info instead.)**
 *    POST /api/v1/player/costume
 *    POST /api/v1/player/costume/new
         **(buy new costume)**
 
-###### Query parameters:
+### Query parameters:
 | Field | Description | Optional | Auth
 | ------ | ------------------------------|----|---------|
 | costumeSelectId |ID of the selected costume|No | Yes
 
-###### Returns:
+### Returns:
 ```json
 {
     "data": {
@@ -103,17 +103,17 @@
 }
 ```
 
-##### 1.4 Update player.teamplayer (update)
+## 1.4 Update player.teamplayer (update)
 *    GET /api/v1/player/teamplayer
         **(No longer maintenance please use /player/info instead.)**
 
 *    POST /api/v1/player/teamplayer
 
-###### Query parameters:
+### Query parameters:
 | Field | Description | Optional | Auth
 | ------ | -----------|---|---|
 | teamPlayerId |Team type of game|No| Yes
-###### Returns:
+### Returns:
 ```json
 {
     "data": {
@@ -135,15 +135,15 @@
 }
 ```
 
-##### 1.5 Getdata players list (backend)
+## 1.5 Getdata players list (backend)
 *    GET /api/v1/players?page=0&limit=10
 
-###### Query parameters:
+### Query parameters:
 | Field | Description | Optional | Default | Authen
 | --- | -------------|---|---|---|
 | page |Current index of page|Yes | 0 | admin
 | limit |Maximum number of page|Yes | 10 | admin
-###### Returns:
+### Returns:
 ```json
 {
     "data": {
