@@ -184,36 +184,22 @@
 {
     "data": {
         "pageIndex": 0,
-        "pageLimit": 2,
-        "pages": 2,
+        "pageLimit": 1,
+        "pages": 3,
         "paging": {
-            "next": "/api/v1/stickerStore/list?page=1&limit=2",
+            "next": "/api/v1/stickerStore/list?page=1&limit=1",
             "previous": ""
         },
         "stickers": [
             {
-                "id": "5b3f55bdbdfdd84f1ff86c6a",
-                "stickerStoreName": "Pikachu",
+                "_id": "5b3f55bdbdfdd84f1ff86c6a",
+                "coin": 150,
+                "diamond": 10,
+                "isActive": false,
                 "stickerStoreDetail": "",
                 "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/0/0d/025Pikachu.png/revision/latest/scale-to-width-down/200?cb=20140328192412",
                 "stickerStoreLevel": 1,
-                "coin": 150,
-                "diamond": 10,
-                "isActive": false,
-                "createAt": "0001-01-01T00:00:00Z",
-                "lastModified": "0001-01-01T00:00:00Z"
-            },
-            {
-                "id": "5b3f5b39083713078734548e",
-                "stickerStoreName": "Cyndaquil",
-                "stickerStoreDetail": "",
-                "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/9/9b/155Cyndaquil.png/revision/latest/scale-to-width-down/200?cb=20140329012506",
-                "stickerStoreLevel": 1,
-                "coin": 150,
-                "diamond": 10,
-                "isActive": false,
-                "createAt": "2018-07-06T12:06:17.226Z",
-                "lastModified": "0001-01-01T00:00:00Z"
+                "stickerStoreName": "Pikachu"
             }
         ]
     },
