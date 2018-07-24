@@ -256,16 +256,16 @@
 ```json
 {
     "data": {
-        "id": "5b43112e0837137851003525",
-        "stickerStoreName": "Totodile",
-        "stickerStoreDetail": "Totodile is a small Pokémon that appears as a bipedal crocodile. While most of a Totodile's body is blue, they have a yellow, V-shaped marking across their chest, red eyes and spikes that go down its back to its tail. These Pokémon are well known for their large mouths, filled with razor-sharp teeth",
-        "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/d/df/158Totodile.png/revision/latest/scale-to-width-down/200?cb=20140329012507",
-        "stickerStoreLevel": 1,
-        "coin": 1000,
-        "diamond": 10,
+        "_id": "5b56d525083713fd27986e98",
+        "coin": 0,
+        "createAt": "2018-07-24T07:28:37.093Z",
+        "diamond": 0,
         "isActive": false,
-        "createAt": "2018-07-09T07:39:26.07Z",
-        "lastModified": "2018-07-09T07:38:05.437Z"
+        "lastModified": "2018-07-24T08:09:09.479Z",
+        "stickerStoreDetail": "Pidgey resembles a small, plump-bodied bird. It is brown in color, with a cream-colored throat and belly. The tips of its wings share the same color. Both its feet and beak are a pinkish-gray color. Its plumage is fairly nondescript, particularly compared to its evolutions, Pidgeotto and Pidgeot. It has black markings around its eyes and a small crest of brown and cream feathers above its eyes.",
+        "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/5/55/016Pidgey.png/revision/latest/scale-to-width-down/200?cb=20140328192030",
+        "stickerStoreLevel": 1,
+        "stickerStoreName": "Pidgey"
     },
     "isSuccess": true
 }
