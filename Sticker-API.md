@@ -172,13 +172,14 @@
 }
 ```
 
-## [x] 4.5 Get data sticker store list
+## [x] 4.5 Get sticker store list
     POST /api/v1/stickerStore/list?page=0&limit=10
 ### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
-| page |Current page of sticker|Yes | 0 | Yes
-| limit |Maximum page of sticker|Yes | 10 | Yes
+| page | Current page of sticker|Yes | 0 | Yes
+| limit | Maximum page of sticker|Yes | 10 | Yes
+
 ### Returns:
 ```json
 {
@@ -224,16 +225,15 @@
 ```json
 {
     "data": {
-        "id": "",
-        "stickerStoreName": "Totodile",
-        "stickerStoreDetail": "",
-        "stickerStoreLevel": 1,
-        "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/d/df/158Totodile.png/revision/latest/scale-to-width-down/200?cb=20140329012507",
+        "_id": "5b56d48f083713fd27986e97",
         "coin": 150,
+        "createAt": "2018-07-24T07:26:07.824Z",
         "diamond": 10,
         "isActive": false,
-        "createAt": "2018-07-06T18:53:24.237018144+07:00",
-        "lastModified": "0001-01-01T00:00:00Z"
+        "stickerStoreDetail": "",
+        "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/d/df/158Totodile.png/revision/latest/scale-to-width-down/200?cb=20140329012507",
+        "stickerStoreLevel": 1,
+        "stickerStoreName": "Totodile3"
     },
     "isSuccess": true
 }
