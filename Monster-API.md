@@ -132,8 +132,9 @@
 ### Form data:
 | Field | Description | Optional | Auth
 | --- | ------------- | --- | --- |
-| mPlayerStatusHappiness |-|Yes | Yes
-| mPlayerHappinessDatetime |-|Yes | Yes
+| mPlayerStatusHappiness |-| No | Yes
+| mPlayerHappinessDatetime |-| No | Yes
+| mPlayerHappyId | item id | No | Yes
 ### Returns:
 ```json
 {
