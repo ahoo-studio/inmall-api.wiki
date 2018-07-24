@@ -99,8 +99,9 @@
 ### Form data:
 | Field | Description | Optional |
 | --- | -------------|---|
-| mPlayerStatusFood |Add food's Code to monster|Yes |
-| mPlayerFoodDatetime |Add time in seconds to this monster|Yes |
+| mPlayerStatusFood |Add food's Code to monster| No |
+| mPlayerFoodDatetime |Add time in seconds to this monster| No |
+| mPlayerFoodId | item id | No |
 ### Returns:
 ```json
 {
