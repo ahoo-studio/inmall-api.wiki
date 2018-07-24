@@ -59,7 +59,6 @@
 | --- | -------------|---| --- |
 | wildMonsterId |Wild Monster's ID|No | Yes
 | playerId |Player's ID|No | Yes
-
 ### Returns:
 ```json
 {
@@ -110,8 +109,8 @@
 ```json
 {
     "data": {
-        "id": "5b55ab36083713f4f5bf9d4b",
-        "mDefaultId": "356233333232383462646664643834663166626436373933",
+        "id": "5b56a75c08371313991affa3",
+        "mDefaultId": "5b332284bdfdd84f1fbd6793",
         "toShop": "",
         "toMallFloor": "",
         "count": 10,
@@ -121,7 +120,7 @@
         "isReachDateTime": false,
         "isActive": false,
         "isGoldenMinutes": false,
-        "createAt": "2018-07-23T10:17:26.873Z",
+        "createAt": "2018-07-24T04:13:16.999Z",
         "lastModified": "0001-01-01T00:00:00Z"
     },
     "isSuccess": true
