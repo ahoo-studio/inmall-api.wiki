@@ -161,13 +161,12 @@
 ```json
 {
     "data": {
-        "id": "5b4330cb083713179f3058e3",
-        "stickerStoreId": "5b43112e0837137851003525",
+        "_id": "5b56bd6f083713b9e0ddd6b4",
+        "channelId": "5b3a1a9f083713dbfb387280",
+        "createAt": "2018-07-24T05:47:27.819Z",
         "sendFromPlayerId": "5b2ca882bdfdd84f1fa5fe44",
         "sendToMPlayerId": "5b35ee0508371345dc8e4dff",
-        "channelId": "5b3a1a9f083713dbfb387280",
-        "createAt": "2018-07-09T09:54:19.221Z",
-        "lastModified": "0001-01-01T00:00:00Z"
+        "stickerStoreId": "5b43112e0837137851003525"
     },
     "isSuccess": true
 }
