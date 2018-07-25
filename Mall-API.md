@@ -293,3 +293,67 @@ POST /api/v1/mall/floor/{mallId : string}
     "isSuccess": true
 }
 ```
+## 8.9 Mall nearBy
+GeT /api/v1/mall/nearBy
+### Url parameters:
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---|---| --- |
+| page |Current page of Malls list|Yes | 0 | Yes
+| limit |Maximum page of Malls list|Yes | 10 | Yes
+|lat|lattiude|No|No||
+|long|longitude|No|No||
+|min|minDistance|yes|No||
+|max|maxDistance|yes|No||
+### Returns:
+```json
+{
+    "data": {
+        "malls": [
+            {
+                "id": "5b3dd9c012455826051945ce",
+                "mallName": "Siam Discovery",
+                "mallDetail": "Siam Discovery",
+                "mallAddress": "",
+                "mapOutdoorId": "",
+                "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+                "isActive": true,
+                "location": {
+                    "type": "point",
+                    "coordinates": [
+                        13.74664,
+                        100.531586
+                    ]
+                },
+                "createAt": "0001-01-01T00:00:00Z",
+                "lastModified": "0001-01-01T00:00:00Z"
+            },
+            {
+                "id": "5b45dc38aaea3c08e0580ee0",
+                "mallName": "new mall",
+                "mallDetail": "new Detail",
+                "mallAddress": "news Address",
+                "mapOutdoorId": "",
+                "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+                "isActive": true,
+                "location": {
+                    "type": "point",
+                    "coordinates": [
+                        13.7646,
+                        100.531586
+                    ]
+                },
+                "createAt": "2018-07-11T10:30:16.163Z",
+                "lastModified": "2018-07-11T10:30:16.163Z"
+            }
+        ],
+        "pageIndex": 0,
+        "pageLimit": 2,
+        "pages": 6,
+        "paging": {
+            "next": "/api/v1/mall/nearBy?page=1&limit=2",
+            "previous": ""
+        }
+    },
+    "isSuccess": true
+}
+```
