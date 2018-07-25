@@ -294,7 +294,7 @@ POST /api/v1/mall/floor/{mallId : string}
 }
 ```
 ## 8.9 Mall nearBy
-GeT /api/v1/mall/nearBy
+GET /api/v1/mall/nearBy
 ### Url parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
