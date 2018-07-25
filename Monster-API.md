@@ -100,7 +100,6 @@
 | Field | Description | Optional |
 | --- | -------------|---|
 | mPlayerStatusFood |Add food's Code to monster| No |
-| mPlayerFoodDatetime |Add time in seconds to this monster. Default is time.Now | No |
 | mPlayerFoodId | item id | No |
 ### Returns:
 ```json
@@ -133,7 +132,6 @@
 | Field | Description | Optional | Auth
 | --- | ------------- | --- | --- |
 | mPlayerStatusHappiness |-| No | Yes
-| mPlayerHappinessDatetime | Default is time.Now | No | Yes
 | mPlayerHappyId | item id | No | Yes
 ### Returns:
 ```json
@@ -166,7 +164,6 @@
 | Field | Description | Optional | Auth
 | --- | -------------|---| --- |
 | mPlayerStatusHealth |-| No | Yes
-| mPlayerHealthDatetime | Default is time.Now | No | Yes
 | mPlayerHealthId | item id | No | Yes
 ### Returns:
 ```json

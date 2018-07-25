@@ -1,6 +1,6 @@
 # 1. Player API
 
-## 1.1 Getdata player info
+## 1.1 Get player info
     GET /api/v1/player/info?fields=player,user
 **Query parameters:**
 | Field | Description | Optional | Auth
@@ -48,7 +48,7 @@
 }
 ```
 
-## 1.2 Getdata and update player coin/diamond
+## 1.2 Get and update player coin/diamond
     GET /api/v1/player/coinAndDiamond 
         **(No longer maintenance please use /player/info instead.)**
     POST /api/v1/player/coinAndDiamond
