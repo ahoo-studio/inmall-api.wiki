@@ -16,7 +16,7 @@
 * [x] [8. Mall, MallFloor](https://github.com/ahoo-studio/inmall-api/wiki/Mall-API)
 * [x] [8A. Shop](https://github.com/ahoo-studio/inmall-api/wiki/Shop-API)
 * [x] [9. Channel](https://github.com/ahoo-studio/inmall-api/wiki/Channels-API)
-* [ ] [10. User](https://github.com/ahoo-studio/inmall-api/wiki/Users-API)
+* [x] [10. User](https://github.com/ahoo-studio/inmall-api/wiki/Users-API)
 * [ ] [PrivacyPolicy](###%2010.%20PrivacyPolicy)  
 ### Helpers
 * [ER Diagram](https://github.com/ahoo-studio/inmall-api/wiki/InMall-API-Specification#er-diagram)
