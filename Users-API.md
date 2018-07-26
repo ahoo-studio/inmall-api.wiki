@@ -51,3 +51,44 @@
     "isSuccess": true
 }
 ```
+
+## [x] 10.2 Update User
+    Post /api/v1/user
+### Headers:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `Authorization` | Access token | No|
+### Url query:
+| Field | Description | Optional |
+| ------ | ----------------------------------|---------|
+| `userId` | userId (optional when no accessToken) | Yes |
+### Json Form
+| Field | Description | Optional | Auth
+| --- | ------ |---|---|
+| firstName | - | Yes |
+| lastName | - | Yes |
+| name | - | Yes |
+| gender | - | Yes |
+### Return:
+``` json
+{
+    "data": {
+        "_id": "5b4329f0bdfdd84f1f01c209",
+        "authenId": "",
+        "authenToken": "",
+        "authenTypeId": 0,
+        "birthdate": "",
+        "createAt": "2018-07-09T09:30:02.493Z",
+        "email": "rattajak.n@gmail.com",
+        "firstname": "mzget",
+        "gender": "male",
+        "lastModified": "2018-07-26T07:17:00.017Z",
+        "lastname": "test",
+        "name": "mzget",
+        "roles": [],
+        "tel": "",
+        "verified": false
+    },
+    "isSuccess": true
+}
+```
