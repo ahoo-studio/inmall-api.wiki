@@ -135,8 +135,8 @@
 }
 ```
 
-## 1.5 Getdata players list (backend)
-*    GET /api/v1/players?page=0&limit=10
+## 1.5 Get players list (backend)
+*    GET /api/v1/player/all?page=0&limit=10
 
 ### Query parameters:
 | Field | Description | Optional | Default | Authen
