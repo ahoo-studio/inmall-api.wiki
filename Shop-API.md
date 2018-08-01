@@ -140,3 +140,61 @@
     "isSuccess": true
 }         
 ```
+## [x] 8A-3 Get data shops Nearby
+    POST /api/v1/shop/NearBy/long=100.5488514&lat=13.8001134&page=0&limit=10
+### Query parameters:
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---|---| --- |
+| long |Longitude of Shop  on this floor|Yes | 0 | Yes
+|lat |Longitude of shops on this floor|Yes | 10 | Yes
+| page |Current page of shops on this floor|Yes | 0 | Yes
+| limit |Maximum page of shops on this floor|Yes | 10 | Yes
+### Returns:
+```json
+   "shop": [
+            {
+                "_id": "5b3f372c25bc001df266177b",
+                "dist": {
+                    "calculated": 2098.9154463510504
+                },
+                "location": {
+                    "coordinates": [
+                        100.558631896973,
+                        13.8164014816284
+                    ],
+                    "type": "Point"
+                },
+                "mall": {
+                    "_id": "5b5856a1aaea3c16b4f4bd64",
+                    "createAt": "2018-07-25T10:53:21.35Z",
+                    "isActive": true,
+                    "lastModified": "",
+                    "location": {
+                        "coordinates": [
+                            100.55863189697266,
+                            13.816401481628418
+                        ],
+                        "type": "Point"
+                    },
+                    "mallAddress": "ลาดพร้าว",
+                    "mallDetail": "ลาดพร้าว",
+                    "mallName": "ลาดพร้าว",
+                    "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+                    "mapOutdoorId": "Test"
+                },
+                "mallFloor": {
+                    "_id": "5b472cb5aaea3c304445009b",
+                    "createAt": "2018-07-12T10:25:57.952Z",
+                    "lastModified": "2018-07-12T10:43:32.574Z",
+                    "mallFloorDetail": "Siam_discovery-999",
+                    "mallFloorName": "Siam_discovery-999",
+                    "mallId": "5b5856a1aaea3c16b4f4bd64",
+                    "mapIndoorFloorData": "Siam_discovery-999",
+                    "mapIndoorFloorKey": "555"
+                },
+                "mallFloorId": "5b472cb5aaea3c304445009b",
+                "shopName": "seven-eleven-2"
+            }
+        ]
+    },
+```
