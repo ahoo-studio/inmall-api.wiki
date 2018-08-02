@@ -43,7 +43,7 @@
 ```
 
 ## [x] 11.2 Add Friend List
-    GET /api/v1/friend/addFriendList/{playerId: string}
+    GET /api/v1/friend/addFriendList/{friendId: string}
 ## Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
