@@ -43,11 +43,12 @@
 ```
 
 ## [x] 11.2 Add Friend List
-    GET /api/v1/friend/addFriendList
+    GET /api/v1/friend/addFriendList/{playerId: string}
 ## Query parameters:
 | Field | Description | Optional |
 | --- | -------------|---|
-| playerId|playerId of a player |Yes |
+| page |Current page of friend on this player|Yes | 0 | Yes
+| limit |Maximum page of friend on this player|Yes | 10 | Yes
 ### Returns:
 ```javascript
 {
