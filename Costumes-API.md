@@ -10,12 +10,17 @@
 ###### Returns:
 ```json
 {
-    "data": {
-        "costumes": [
+    "data": [
             {
                 "id": "5b31d6f0bdfdd84f1fb77e2d",
-                "costumeName": "test update",
-                "costumeDetail": "A+",
+                "costumeNameEng": "costumeNameEng",
+                "costumeDetailEng": "costumeDetailEng",
+                "costumeNameThai": "costumeNameThai",
+                "costumeDetailThai": "costumeDetailThai",
+                "costumeNameChi1": "costumeNameChi1",
+                "costumeDetailChi1": "costumeDetailChi1",
+                "costumeNameChi2": "costumeNameChi2",
+                "costumeDetailChi2": "costumeDetailChi2",
                 "coin": 1000,
                 "diamond": 1,
                 "isActive": true,
