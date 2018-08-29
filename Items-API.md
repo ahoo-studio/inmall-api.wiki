@@ -144,9 +144,18 @@
                     "lastModified": "2018-07-09T10:18:57.043Z"
                 },
                 "itemCategoryId": "5b433691aaea3c2550326abb",
-                "itemDetail": "detail",
-                "itemEffect": "effect",
-                "itemName": "name",
+                "itemDetailChi1": "",
+                "itemDetailChi2": "itemDetailChi2",
+                "itemDetailEng": "itemDetailEng",
+                "itemDetailThai": "itemDetailThai",
+                "itemEffectChi1": "",
+                "itemEffectChi2": "itemEffectChi2",
+                "itemEffectEng": "itemEffectThai",
+                "itemEffectThai": "itemEffectThai",
+                "itemNameChi1": "",
+                "itemNameChi2": "itemNameChi2",
+                "itemNameEng": "itemNameEng",
+                "itemNameThai": "itemNameThai
                 "itemOrder": 1,
                 "lastModified": "2018-07-13T07:37:40.306Z"
             },
@@ -167,9 +176,18 @@
                     "lastModified": "2018-07-09T10:18:57.043Z"
                 },
                 "itemCategoryId": "5b433691aaea3c2550326abb",
-                "itemDetail": "",
-                "itemEffect": "",
-                "itemName": "atest",
+                "itemDetailChi1": "",
+                "itemDetailChi2": "itemDetailChi2",
+                "itemDetailEng": "itemDetailEng",
+                "itemDetailThai": "itemDetailThai",
+                "itemEffectChi1": "",
+                "itemEffectChi2": "itemEffectChi2",
+                "itemEffectEng": "itemEffectThai",
+                "itemEffectThai": "itemEffectThai",
+                "itemNameChi1": "",
+                "itemNameChi2": "itemNameChi2",
+                "itemNameEng": "itemNameEng",
+                "itemNameThai": "itemNameThai
                 "itemOrder": 0
             },
             {
