@@ -155,7 +155,7 @@
                 "itemNameChi1": "",
                 "itemNameChi2": "itemNameChi2",
                 "itemNameEng": "itemNameEng",
-                "itemNameThai": "itemNameThai
+                "itemNameThai": "itemNameThai"
                 "itemOrder": 1,
                 "lastModified": "2018-07-13T07:37:40.306Z"
             },
@@ -187,7 +187,7 @@
                 "itemNameChi1": "",
                 "itemNameChi2": "itemNameChi2",
                 "itemNameEng": "itemNameEng",
-                "itemNameThai": "itemNameThai
+                "itemNameThai": "itemNameThai",
                 "itemOrder": 0
             },
             {
@@ -207,9 +207,18 @@
                     "lastModified": "2018-07-09T10:18:57.043Z"
                 },
                 "itemCategoryId": "5b433691aaea3c2550326abb",
-                "itemDetail": "",
-                "itemEffect": "",
-                "itemName": "atesttestt1",
+                "itemDetailChi1": "",
+                "itemDetailChi2": "itemDetailChi2",
+                "itemDetailEng": "itemDetailEng",
+                "itemDetailThai": "itemDetailThai",
+                "itemEffectChi1": "",
+                "itemEffectChi2": "itemEffectChi2",
+                "itemEffectEng": "itemEffectThai",
+                "itemEffectThai": "itemEffectThai",
+                "itemNameChi1": "",
+                "itemNameChi2": "itemNameChi2",
+                "itemNameEng": "itemNameEng",
+                "itemNameThai": "itemNameThai",
                 "itemOrder": 0,
                 "lastModified": "2018-07-18T04:59:25.19Z"
             }
@@ -231,9 +240,18 @@
 ### JSON body:
 | Field | Description | Optional |
 | --- | -------------|---|
-| itemName |Name of a item|No |
-| itemDetail |Detail of a item|Yes |
-| itemEffect |Effect of this item|Yes |
+| itemNameEng |Name English of a item|No |
+| itemNameThai |Name Thai of a item|No |
+| itemNameChi1 |Name Chinese of a item|No |
+| itemNameChi2 |Name Chinese 2 of a item|No |
+| itemDetailEng |Detail English of a item|Yes |
+| itemDetailThai |Detail Thai of a item|Yes |
+| itemDetailChi1 |Detail Chinese of a item|Yes |
+| itemDetailChi2 |Detail Chinese 2 of a item|Yes |
+| itemEffectEng |Effect English of this item|Yes |
+| itemEffectThai |Effect Thai of this item|Yes |
+| itemEffectChi1 |Effect Chinese of this item|Yes |
+| itemEffectChi2 |Effect Chinese 2 of this item|Yes |
 | coin |Coins that player get|No |
 | diamond |Diamonds that player get|No |
 | isActive |Can interact or not|Yes |
@@ -277,9 +295,18 @@
 | Field | Description | Optional |
 | --- | -------------|---|
 | itemId |ID of this item|No |
-| itemName |Name of this item|No |
-| itemDetail |Detail of this item|Yes |
-| itemEffect |Effect of this item|Yes |
+| itemNameEng |Name English of a item|No |
+| itemNameThai |Name Thai of a item|No |
+| itemNameChi1 |Name Chinese of a item|No |
+| itemNameChi2 |Name Chinese 2 of a item|No |
+| itemDetailEng |Detail English of a item|Yes |
+| itemDetailThai |Detail Thai of a item|Yes |
+| itemDetailChi1 |Detail Chinese of a item|Yes |
+| itemDetailChi2 |Detail Chinese 2 of a item|Yes |
+| itemEffectEng |Effect English of this item|Yes |
+| itemEffectThai |Effect Thai of this item|Yes |
+| itemEffectChi1 |Effect Chinese of this item|Yes |
+| itemEffectChi2 |Effect Chinese 2 of this item|Yes |
 | coin |Price of this item in coins|No |
 | diamond |Price of this item in diamonds|No |
 | isActive |Can interact or not|Yes |
@@ -293,9 +320,18 @@
 {
     "data": {
         "id": "5b446e87aaea3c36240d2ab1",
-        "itemName": "ItemName",
-        "itemDetail": "ItemDetail",
-        "itemEffect": "ItemEffect",
+        "itemDetailChi1": "",
+        "itemDetailChi2": "itemDetailChi2",
+        "itemDetailEng": "itemDetailEng",
+        "itemDetailThai": "itemDetailThai",
+        "itemEffectChi1": "",
+        "itemEffectChi2": "itemEffectChi2",
+        "itemEffectEng": "itemEffectThai",
+        "itemEffectThai": "itemEffectThai",
+        "itemNameChi1": "",
+        "itemNameChi2": "itemNameChi2",
+        "itemNameEng": "itemNameEng",
+        "itemNameThai": "itemNameThai",
         "coin": 2,
         "diamond": 2,
         "isActive": true,
