@@ -45,8 +45,14 @@
 ###### Query parameters:
 | Field | Description | Optional | Auth
 | --- | -------------|---|---|
-| costumeName |Name of the costume|No | admin
-| costumeDetail |Detail about this costume|Yes | admin
+| costumeNameEng |NameEnglist of the costume|No | admin
+| costumeDetailEng |DetailEnglist about this costume|Yes | admin
+| costumeNameThai |NameThai of the costume|No | admin
+| costumeDetailThai |DetailThai about this costume|Yes | admin
+| costumeNameChi1 |Name Chinese of the costume|No | admin
+| costumeDetailChi1 |Detail Chinese about this costume|Yes | admin
+| costumeNameChi2  |Name Chinese 2 of the costume|No | admin
+| costumeDetailChi2 |Detail Chinese 2 about this costume|Yes | admin
 | coin |Costume price in coins|No | admin
 | diamond |Costume price in diamonds|No | admin
 | isActive |Can interact with|No | admin
@@ -87,8 +93,14 @@
 ###### Query parameters:
 | Field | Description | Optional | Auth
 | --- | -------------|---|---| 
-| costumeName |Name of a costume|Yes | admin
-| costumeDetail |Detail of this costume|Yes | admin
+| costumeNameEng |NameEnglist of the costume|No | admin
+| costumeDetailEng |DetailEnglist about this costume|Yes | admin
+| costumeNameThai |NameThai of the costume|No | admin
+| costumeDetailThai |DetailThai about this costume|Yes | admin
+| costumeNameChi1 |Name Chinese of the costume|No | admin
+| costumeDetailChi1 |Detail Chinese about this costume|Yes | admin
+| costumeNameChi2  |Name Chinese 2 of the costume|No | admin
+| costumeDetailChi2 |Detail Chinese 2 about this costume|Yes | admin
 | coin |Price of a costume by coins|Yes | admin
 | diamond |Price of a costume by diamonds|Yes | admin
 | isActive |Can buy or not|Yes | admin
