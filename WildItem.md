@@ -12,94 +12,52 @@
 {
     "data": {
         "items": [
-            {
-                "_id": "5b4c416eaaea3c2af4a34c98",
-                "count": 6,
-                "createAt": "2018-07-16T06:55:42.714Z",
+             {
+                "_id": "5b87ae13aaea3cc90060fd38",
+                "count": 3,
+                "couponGiftId": "test",
+                "couponGiftNameChi1": "test",
+                "couponGiftNameChi2": "test",
+                "couponGiftNameEng": "test",
+                "couponGiftNameThai": "test",
+                "createAt": "2018-08-30T08:42:59.636Z",
                 "expiredDateTime": "2018-01-01T00:00:00Z",
-                "isAtive": false,
+                "isActive": false,
                 "isGoldenMinutes": false,
                 "isReachDateTime": false,
                 "item": {
-                    "_id": "5b482e7caaea3c2b44158ede",
-                    "coin": 1,
-                    "createAt": "2018-07-18T16:35:12.303Z",
-                    "diamond": 0,
+                    "_id": "5b866f50aaea3c29a8ec53b4",
+                    "coin": 5,
+                    "createAt": "2018-08-29T10:02:56.261Z",
+                    "diamond": 1,
                     "isActive": false,
-                    "itemAssetImageSlot": "",
+                    "itemAssetImageSlot": "test",
                     "itemAssetModel": "ItemAssetModel",
-                    "itemAssetVersion": "1.0.1",
-                    "itemCategoryId": "5b443ce1aaea3c3bd0bb710a",
-                    "itemDetail": "tt",
-                    "itemEffect": "",
-                    "itemName": "nameItem",
-                    "itemOrder": 0,
-                    "lastModified": "2018-07-20T08:07:28.136Z"
+                    "itemAssetVersion": "1.0.2",
+                    "itemCategoryId": "5b433691aaea3c2550326abb",
+                    "itemDetailChi1": "",
+                    "itemDetailChi2": "itemDetailChi2",
+                    "itemDetailEng": "itemDetailEng",
+                    "itemDetailThai": "itemDetailThai",
+                    "itemEffectChi1": "",
+                    "itemEffectChi2": "itemEffectChi2",
+                    "itemEffectEng": "itemEffectThai",
+                    "itemEffectThai": "itemEffectThai",
+                    "itemNameChi1": "",
+                    "itemNameChi2": "itemNameChi2",
+                    "itemNameEng": "itemNameEng",
+                    "itemNameThai": "itemNameThai",
+                    "itemOrder": 80
                 },
-                "itemId": "5b482e7caaea3c2b44158ede",
-                "toMallFloor": "5b473213aaea3c185c17127d",
+                "itemId": "5b866f50aaea3c29a8ec53b4",
+                "lastModified": "2018-08-30T08:47:42.215Z",
+                "startDateTime": "2018-01-01T00:00:00Z",
+                "toMall": "5b3dd9c012455826051945ce",
+                "toMallFloor": "5b34bc381a58da6a606c9c8e",
                 "toShop": "5b34bbe41a58da6a606c9c89",
-                "zoneTypeId": 3
-            },
-            {
-                "_id": "5b4c41c3aaea3c2af4a34c99",
-                "count": 2,
-                "createAt": "2018-07-16T06:57:07.399Z",
-                "expiredDateTime": "2018-01-01T00:00:00Z",
-                "isAtive": true,
-                "isGoldenMinutes": true,
-                "isReachDateTime": true,
-                "item": {
-                    "_id": "5b482e7caaea3c2b44158ede",
-                    "coin": 1,
-                    "createAt": "2018-07-18T16:35:12.303Z",
-                    "diamond": 0,
-                    "isActive": false,
-                    "itemAssetImageSlot": "",
-                    "itemAssetModel": "ItemAssetModel",
-                    "itemAssetVersion": "1.0.1",
-                    "itemCategoryId": "5b443ce1aaea3c3bd0bb710a",
-                    "itemDetail": "tt",
-                    "itemEffect": "",
-                    "itemName": "nameItem",
-                    "itemOrder": 0,
-                    "lastModified": "2018-07-20T08:07:28.136Z"
-                },
-                "itemId": "5b482e7caaea3c2b44158ede",
-                "toMallFloor": "5b473213aaea3c185c17127d",
-                "toShop": "5b34bbe41a58da6a606c9c89",
-                "zoneTypeId": 3
-            },
-            {
-                "_id": "5b4c41cfaaea3c2af4a34c9a",
-                "count": 5,
-                "createAt": "2018-07-16T06:57:19.605Z",
-                "expiredDateTime": "2018-01-01T00:00:00Z",
-                "isAtive": true,
-                "isGoldenMinutes": false,
-                "isReachDateTime": true,
-                "item": {
-                    "_id": "5b482e7caaea3c2b44158ede",
-                    "coin": 1,
-                    "createAt": "2018-07-18T16:35:12.303Z",
-                    "diamond": 0,
-                    "isActive": false,
-                    "itemAssetImageSlot": "",
-                    "itemAssetModel": "ItemAssetModel",
-                    "itemAssetVersion": "1.0.1",
-                    "itemCategoryId": "5b443ce1aaea3c3bd0bb710a",
-                    "itemDetail": "tt",
-                    "itemEffect": "",
-                    "itemName": "nameItem",
-                    "itemOrder": 0,
-                    "lastModified": "2018-07-20T08:07:28.136Z"
-                },
-                "itemId": "5b482e7caaea3c2b44158ede",
-                "toMallFloor": "5b473213aaea3c185c17127d",
-                "toShop": "5b34bbe41a58da6a606c9c89",
-                "zoneTypeId": 3
-            }
-        ],
+                "zoneTypeId": 2
+            }       
+       ],
         "limit": 5
     },
     "isSuccess": true
@@ -114,41 +72,48 @@
 ### Returns:
 ```javascript
 {
-    "data": {
-        "id": "5b4c50e4aaea3c1e14d6369c",
-        "playerId": "5b306dbdbdfdd84f1fae8b44",
-        "itemId": "5b482e7caaea3c2b44158ede",
-        "count": 6,
-        "isCoupon": false,
-        "CouponGirfId": "",
+    "data":{
+        "CouponGiftId": "",
+        "_id": "5b87b000aaea3cbfd034890a",
+        "count": 0,
         "couponHashKey": "",
-        "couponQRImage": "",
         "couponPassword": "",
-        "createAt": "2018-07-16T08:01:40.5Z",
-        "lastModified": "0001-01-01T00:00:00Z",
+        "couponQRImage": "",
+        "createAt": "2018-08-30T08:51:12.506Z",
+        "isCoupon": false,
         "item": {
-            "id": "5b482e7caaea3c2b44158ede",
-            "itemName": "name",
-            "itemDetail": "detail",
-            "itemEffect": "effect",
-            "coin": 1,
+            "_id": "5b866f50aaea3c29a8ec53b4",
+            "coin": 5,
+            "createAt": "2018-08-29T10:02:56.261Z",
             "diamond": 1,
             "isActive": false,
-            "itemOrder": 1,
+            "itemAssetImageSlot": "test",
             "itemAssetModel": "ItemAssetModel",
-            "itemAssetImageSlot": "AssetImageSlot",
-            "itemAssetVersion": "1.0.1",
-            "itemCategoryId": "5b433691aaea3c2550326abb",
+            "itemAssetVersion": "1.0.2",
             "itemCategory": {
-                "id": "5b433691aaea3c2550326abb",
+                "_id": "5b433691aaea3c2550326abb",
+                "createAt": "2018-07-09T10:18:57.043Z",
                 "itemCategoryName": "kaewTest",
                 "itemCategoryOrder": 1,
-                "createAt": "2018-07-09T10:18:57.043Z",
                 "lastModified": "2018-07-09T10:18:57.043Z"
             },
-            "createAt": "2018-07-13T04:45:48.533Z",
-            "lastModified": "2018-07-13T07:37:40.306Z"
-        }
+            "itemCategoryId": "5b433691aaea3c2550326abb",
+            "itemDetailChi1": "itemDetailChi1",
+            "itemDetailChi2": "itemDetailChi2",
+            "itemDetailEng": "itemDetailEng",
+            "itemDetailThai": "itemDetailThai",
+            "itemEffectChi1": "itemEffectChi1",
+            "itemEffectChi2": "itemEffectChi2",
+            "itemEffectEng": "itemEffectThai",
+            "itemEffectThai": "itemEffectThai",
+            "itemNameChi1": "itemNameChi1",
+            "itemNameChi2": "itemNameChi2",
+            "itemNameEng": "itemNameEng",
+            "itemNameThai": "itemNameThai",
+            "itemOrder": 80
+        },
+        "itemId": "5b866f50aaea3c29a8ec53b4",
+        "playerId": "5b59b1157c74daf430fe53a8"
     },
     "isSuccess": true
 }
@@ -162,47 +127,42 @@
 | zoneTypeId|zoneTypeId of a ZoneType|Yes |
 | toShop|toShop of a Shops|yes |
 | toMallFloor|toMallFloor of a mallFloor| yes |
+| toMall|toMall of a mall| yes |
 | connt|Count| no |
 | expiredDateTime| expiredDateTime | yes |
 | startDateTime| startDateTime| yes |
 | isReachDateTime| isReachDateTime| yes |
-| isAtive| isAtive| yes |
+| isActive| isActive| yes |
+| couponGiftId|couponGiftId | yes |
+| couponGiftNameEng|couponGiftEng | yes |
+| couponGiftNameThai|couponGiftThai | yes |
+| couponGiftNameChi1|couponGiftChi1 | yes |
+| couponGiftNameChi2|couponGiftChi2 | yes |
 | isGoldenMinutes| isGoldenMinutes| yes |
 ### Returns:
 ```javascript
 {
-    "data": [
-        {
-            "id": "5b4c413faaea3c2af4a34c97",
-            "itemId": "5b482e7caaea3c2b44158ede",
+    "data": {
+            "id": "5b87ae13aaea3cc90060fd38",
+            "itemId": "5b866f50aaea3c29a8ec53b4",
+            "isReachDateTime": false,
+            "isActive": false,
+            "startDateTime": "2018-01-01T00:00:00Z",
+            "expiredDateTime": "2018-01-01T00:00:00Z",
+            "count": 10,
+            "toMall": "5b3dd9c012455826051945ce",
+            "toMallFloor": "5b34bc381a58da6a606c9c8e",
+            "toShop": "5b34bbe41a58da6a606c9c89",
             "zoneTypeId": 2,
-            "toShop": "5b34bbe41a58da6a606c9c89",
-            "toMallFloor": "5b473213aaea3c185c17127d",
-            "count": 5,
-            "expiredDateTime": "2018-01-01T00:00:00Z",
-            "startDateTime": "0001-01-01T00:00:00Z",
-            "isReachDateTime": false,
-            "isAtive": false,
+            "couponGiftId": "test",
+            "couponGiftNameEng": "test",
+            "couponGiftNameThai": "test",
+            "couponGiftNameChi1": "test",
+            "couponGiftNameChi2": "test",
             "isGoldenMinutes": false,
-            "createAt": "2018-07-16T06:54:55.129Z",
-            "lastModified": "0001-01-01T00:00:00Z"
-        },
-        {
-            "id": "5b4c416eaaea3c2af4a34c98",
-            "itemId": "5b482e7caaea3c2b44158ede",
-            "zoneTypeId": 3,
-            "toShop": "5b34bbe41a58da6a606c9c89",
-            "toMallFloor": "5b473213aaea3c185c17127d",
-            "count": 6,
-            "expiredDateTime": "2018-01-01T00:00:00Z",
-            "startDateTime": "0001-01-01T00:00:00Z",
-            "isReachDateTime": false,
-            "isAtive": false,
-            "isGoldenMinutes": false,
-            "createAt": "2018-07-16T06:55:42.714Z",
-            "lastModified": "0001-01-01T00:00:00Z"
-        }
-    ],
+            "createAt": "2018-08-30T08:42:59.636Z",
+            "lastModified": "0001-01-01T00:00:00Z",
+    },
     "isSuccess": true
 }
 ```
