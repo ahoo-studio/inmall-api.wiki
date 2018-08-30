@@ -22,7 +22,7 @@
             "teamPlayerId": -1,
             "userId": "5b51a8f5083713c64d4a6d3d"
         },
-        "friendActiveStatus": false,
+        "friendActiveStatus": 1,
         "friendId": "5b51a8577c74daf430bf2cb5",
         "player": {
             "_id": "5b5186817c74daf430bdcdef",
@@ -66,7 +66,7 @@
                              "teamPlayerId": -1,
                              "userId": "5b51a8f5083713c64d4a6d3d"
                            },
-                    "friendActiveStatus": false,
+                    "friendActiveStatus": 1,
                     "friendId": "5b51a8577c74daf430bf2cb5",
                     "playerId": "5b5186817c74daf430bdcdef"
                  }
@@ -83,7 +83,7 @@
     "isSuccess": true
 }
 ```
-## [x] 11.3 Get Friend Add 
+## [x] 11.3 Get player Add 
     GET /api/v1/friends/player/{playerId: string}
 ## Query parameters:
 | Field | Description | Optional |
@@ -108,7 +108,7 @@
                              "teamPlayerId": -1,
                              "userId": "5b51a8f5083713c64d4a6d3d"
                            },
-                    "friendActiveStatus": false,
+                    "friendActiveStatus": 1,
                     "friendId": "5b51a8577c74daf430bf2cb5",
                     "playerId": "5b5186817c74daf430bdcdef",
                     "player": {
