@@ -17,11 +17,16 @@
                 "mall": {
                     "_id": "5b3dd9c012455826051945ce",
                     "isActive": true,
+                    "location": {
+                        "coordinates": [
+                            100.531583,
+                            13.74664
+                        ],
+                        "type": "Point"
+                    },
                     "mallDetail": "Siam Discovery",
                     "mallName": "Siam Discovery",
                     "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
-                    "mapLat": 13.74664,
-                    "mapLong": 100.531583,
                     "mapOutdoorId": ""
                 },
                 "mallFloorName": "Siam discovery-G",
@@ -30,13 +35,34 @@
                 "mapIndoorFloorKey": "Siam_discovery_G",
                 "shop": {
                     "_id": "5b34bbe41a58da6a606c9c89",
+                    "filenameLogo1": "filenameLogo1",
+                    "filenameLogo2": "filenameLogo2",
+                    "location": {
+                        "coordinates": [
+                            100.558631896973,
+                            13.8164014816284
+                        ],
+                        "type": "Point"
+                    },
                     "mallFloorId": "5b34bc381a58da6a606c9c8e",
-                    "shopName": "seven-eleven"
+                    "shopAdsId": "5b34bbe41a58da6a606c9c89",
+                    "shopCategoryId": "",
+                    "shopCode": "shopCode",
+                    "shopDetailChi1": "shopDetailChi1",
+                    "shopDetailChi2": "shopDetailChi2",
+                    "shopDetailThai": "shopDetailThai",
+                    "shopName": "seven-eleven",
+                    "shopNameChi1": "shopNameChi1",
+                    "shopNameChi2": "shopNameChi2",
+                    "shopNameEng": "shopNameEng",
+                    "shopNameThai": "shopNameThai",
+                    "shopTel": "shopTel",
+                    "shopUrl": "shopUrl"
                 }
             }
         ],
-        "pageIndex": -1,
-        "pageLimit": -1,
+        "pageIndex": 0,
+        "pageLimit": 10,
         "pages": 1,
         "paging": {
             "next": "",
@@ -60,30 +86,56 @@
     "data": {
         "mallFloors": [
             {
-                "_id": "5b3da1d0fdffa5083fcf2626",
+                "_id": "5b34bc381a58da6a606c9c8e",
                 "mall": {
                     "_id": "5b3dd9c012455826051945ce",
                     "isActive": true,
+                    "location": {
+                        "coordinates": [
+                            100.531583,
+                            13.74664
+                        ],
+                        "type": "Point"
+                    },
                     "mallDetail": "Siam Discovery",
                     "mallName": "Siam Discovery",
                     "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
-                    "mapLat": 13.74664,
-                    "mapLong": 100.531583,
                     "mapOutdoorId": ""
                 },
-                "mallFloorName": "Siam discovery-1",
+                "mallFloorName": "Siam discovery-G",
                 "mallId": "5b3dd9c012455826051945ce",
-                "mapIndoorFloorData": "1",
-                "mapIndoorFloorKey": "Siam_discovery_1",
+                "mapIndoorFloorData": "G",
+                "mapIndoorFloorKey": "Siam_discovery_G",
                 "shop": {
-                    "_id": "5b3b0739aed858125ccac0fa",
-                    "mallFloorId": "5b3da1d0fdffa5083fcf2626",
-                    "shopName": "True Shop"
+                    "_id": "5b34bbe41a58da6a606c9c89",
+                    "filenameLogo1": "filenameLogo1",
+                    "filenameLogo2": "filenameLogo2",
+                    "location": {
+                        "coordinates": [
+                            100.558631896973,
+                            13.8164014816284
+                        ],
+                        "type": "Point"
+                    },
+                    "mallFloorId": "5b34bc381a58da6a606c9c8e",
+                    "shopAdsId": "5b34bbe41a58da6a606c9c89",
+                    "shopCategoryId": "",
+                    "shopCode": "shopCode",
+                    "shopDetailChi1": "shopDetailChi1",
+                    "shopDetailChi2": "shopDetailChi2",
+                    "shopDetailThai": "shopDetailThai",
+                    "shopName": "seven-eleven",
+                    "shopNameChi1": "shopNameChi1",
+                    "shopNameChi2": "shopNameChi2",
+                    "shopNameEng": "shopNameEng",
+                    "shopNameThai": "shopNameThai",
+                    "shopTel": "shopTel",
+                    "shopUrl": "shopUrl"
                 }
             }
         ],
-        "pageIndex": -1,
-        "pageLimit": -1,
+        "pageIndex": 0,
+        "pageLimit": 10,
         "pages": 1,
         "paging": {
             "next": "",
@@ -106,16 +158,21 @@
 {
     "data": {
         "mallFloors": [
-            {
+             {
                 "_id": "5b34bc381a58da6a606c9c8e",
                 "mall": {
                     "_id": "5b3dd9c012455826051945ce",
                     "isActive": true,
+                    "location": {
+                        "coordinates": [
+                            100.531583,
+                            13.74664
+                        ],
+                        "type": "Point"
+                    },
                     "mallDetail": "Siam Discovery",
                     "mallName": "Siam Discovery",
                     "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
-                    "mapLat": 13.74664,
-                    "mapLong": 100.531583,
                     "mapOutdoorId": ""
                 },
                 "mallFloorName": "Siam discovery-G",
@@ -124,11 +181,32 @@
                 "mapIndoorFloorKey": "Siam_discovery_G",
                 "shop": {
                     "_id": "5b34bbe41a58da6a606c9c89",
+                    "filenameLogo1": "filenameLogo1",
+                    "filenameLogo2": "filenameLogo2",
+                    "location": {
+                        "coordinates": [
+                            100.558631896973,
+                            13.8164014816284
+                        ],
+                        "type": "Point"
+                    },
                     "mallFloorId": "5b34bc381a58da6a606c9c8e",
-                    "shopName": "seven-eleven"
+                    "shopAdsId": "5b34bbe41a58da6a606c9c89",
+                    "shopCategoryId": "",
+                    "shopCode": "shopCode",
+                    "shopDetailChi1": "shopDetailChi1",
+                    "shopDetailChi2": "shopDetailChi2",
+                    "shopDetailThai": "shopDetailThai",
+                    "shopName": "seven-eleven",
+                    "shopNameChi1": "shopNameChi1",
+                    "shopNameChi2": "shopNameChi2",
+                    "shopNameEng": "shopNameEng",
+                    "shopNameThai": "shopNameThai",
+                    "shopTel": "shopTel",
+                    "shopUrl": "shopUrl"
                 }
-            }
-        ],
+         }
+         ],
         "pageIndex": 0,
         "pageLimit": 1,
         "pages": 5,
