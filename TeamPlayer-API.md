@@ -59,15 +59,28 @@
     "data": [
         {
             "id": "5b3217d8bdfdd84f1fba1d35",
-            "teamPlayerName": "redTeam",
-            "teamPlayerDetail": "",
+            "teamPlayerNameEng": "teamPlayerNameEng",
+            "teamPlayerNameThai": "teamPlayerNameThai",
+            "teamPlayerNameChi1": "teamPlayerNameChi1",
+            "teamPlayerNameChi2": "teamPlayerNameChi2",
+            "teamPlayerDetailEng": "teamPlayerDetailEng",
+            "teamPlayerDetailThai": "teamPlayerDetailThai",
+            "teamPlayerDetailChi1": "teamPlayerDetailChi1",
+            "teamPlayerDetailChi2": "teamPlayerDetailChi2",
             "createAt": "2018-06-26T10:44:02.695Z",
             "lastModified": "2018-06-26T10:44:02.695Z"
         },
         {
             "id": "5b3217debdfdd84f1fba1d49",
-            "teamPlayerName": "redTeam",
-            "teamPlayerDetail": "",
+            "teamPlayerNameEng": "teamPlayerNameEng",
+            "teamPlayerNameThai": "teamPlayerNameThai",
+            "teamPlayerNameChi1": "teamPlayerNameChi1",
+            "teamPlayerNameChi2": "teamPlayerNameChi2",
+            "teamPlayerDetailEng": "teamPlayerDetailEng",
+            "teamPlayerDetailThai": "teamPlayerDetailThai",
+            "teamPlayerDetailChi1": "teamPlayerDetailChi1",
+            "teamPlayerDetailChi2": "teamPlayerDetailChi2",
+            
             "createAt": "2018-06-26T10:44:08.558Z",
             "lastModified": "2018-06-26T10:44:08.558Z"
         }
