@@ -2,11 +2,17 @@
 
 ## 3.1 Get data teamPlayer list
     GET /api/v1/teamPlayer?page=0,limit=10
-#### JSon Body:
+#### Query parameters:
 | Field | Description | Optional | Auth
 | --- | -------------|---|---|
-| teamPlayerName | Name of a team|No | admin
-| teamPlayerDetail | Detail of this team|Yes | admin
+| teamPlayerNameEng | Name English of a team|No | admin
+| teamPlayerNameThai | Name Thai of a team|No | admin
+| teamPlayerNameTChi1 | Name Chinese of a team|No | admin
+| teamPlayerNameTChi2 | Name Chinese 2 of a team|No | admin
+| teamPlayerDetailEng | Detail English of this team|Yes | admin
+| teamPlayerDetailThai | Detail Thailand of this team|Yes | admin
+| teamPlayerDetailChi1 | Detail Chinese of this team|Yes | admin
+| teamPlayerDetailChi2 | Detail Chinese 2 of this team|Yes | admin
 #### 
 Return
 ```json
