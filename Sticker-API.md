@@ -22,25 +22,31 @@
         },
         "stickers": [
             {
-                "_id": "5b4330cb083713179f3058e3",
-                "channelId": "5b3a1a9f083713dbfb387280",
-                "createAt": "2018-07-09T09:54:19.221Z",
-                "sendFromPlayerId": "5b2ca882bdfdd84f1fa5fe44",
-                "sendToMPlayerId": "5b35ee0508371345dc8e4dff",
+                "_id": "5b88bf1baaea3c23c0688014",
+                "channelId": "5b3dd4d108371324709f9817",
+                "createAt": "2018-08-31T04:07:55.192Z",
+                "sendFromPlayerId": "5b59888b7c74daf430fbe889",
+                "sendToMPlayerId": "5b59b1157c74daf430fe53a8",
                 "stickerStore": {
-                    "_id": "5b43112e0837137851003525",
-                    "coin": 1000,
-                    "coint": 1000,
-                    "createAt": "2018-07-09T07:39:26.07Z",
-                    "diamond": 10,
-                    "isActive": false,
-                    "lastModified": "2018-07-09T07:38:05.437Z",
-                    "stickerStoreDetail": "Totodile is a small Pokémon that appears as a bipedal crocodile. While most of a Totodile's body is blue, they have a yellow, V-shaped marking across their chest, red eyes and spikes that go down its back to its tail. These Pokémon are well known for their large mouths, filled with razor-sharp teeth",
+                    "_id": "5b88ba0baaea3c23c0688013",
+                    "coin": 1,
+                    "createAt": "2018-08-31T03:46:19.981Z",
+                    "diamon": 1,
+                    "diamond": 0,
+                    "isActive": true,
+                    "lastModified": "2018-08-31T04:16:59.001Z",
+                    "stickerStoreDetailChi1": "stickerStoreDetailChi1",
+                    "stickerStoreDetailChi2": "stickerStoreDetailChi2",
+                    "stickerStoreDetailEng": "stickerStoreDetailEng",
+                    "stickerStoreDetailThai": "stickerStoreDetailThai",
                     "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/d/df/158Totodile.png/revision/latest/scale-to-width-down/200?cb=20140329012507",
                     "stickerStoreLevel": 1,
-                    "stickerStoreName": "Totodile"
+                    "stickerStoreNameChi1": "stickerStoreNameChi1",
+                    "stickerStoreNameChi2": "stickerStoreNameChi2",
+                    "stickerStoreNameEng": "stickerStoreNameEng",
+                    "stickerStoreNameThai": "stickerStoreNameThai"
                 },
-                "stickerStoreId": "5b43112e0837137851003525"
+                "stickerStoreId": "5b88ba0baaea3c23c0688013"
             }
         ]
     },
@@ -69,37 +75,37 @@
         },
         "stickers": [
             {
-                "_id": "5b4330cb083713179f3058e3",
-                "channelId": "5b3a1a9f083713dbfb387280",
-                "createAt": "2018-07-09T09:54:19.221Z",
-                "sendFromPlayerId": "5b2ca882bdfdd84f1fa5fe44",
-                "sendToMPlayerId": "5b35ee0508371345dc8e4dff",
+                "_id": "5b88bf1baaea3c23c0688014",
+                "channelId": "5b3dd4d108371324709f9817",
+                "createAt": "2018-08-31T04:07:55.192Z",
+                "sendFromPlayerId": "5b59888b7c74daf430fbe889",
+                "sendToMPlayerId": "5b59b1157c74daf430fe53a8",
                 "stickerStore": {
-                    "_id": "5b43112e0837137851003525",
-                    "coin": 1000,
-                    "coint": 1000,
-                    "createAt": "2018-07-09T07:39:26.07Z",
-                    "diamond": 10,
-                    "isActive": false,
-                    "lastModified": "2018-07-09T07:38:05.437Z",
-                    "stickerStoreDetail": "Totodile is a small Pokémon that appears as a bipedal crocodile. While most of a Totodile's body is blue, they have a yellow, V-shaped marking across their chest, red eyes and spikes that go down its back to its tail. These Pokémon are well known for their large mouths, filled with razor-sharp teeth",
+                    "_id": "5b88ba0baaea3c23c0688013",
+                    "coin": 1,
+                    "createAt": "2018-08-31T03:46:19.981Z",
+                    "diamon": 1,
+                    "diamond": 0,
+                    "isActive": true,
+                    "lastModified": "2018-08-31T03:48:23.699Z",
+                    "stickerStoreDetailChi1": "stickerStoreDetailChi1",
+                    "stickerStoreDetailChi2": "stickerStoreDetailChi2",
+                    "stickerStoreDetailEng": "stickerStoreDetailEng",
+                    "stickerStoreDetailThai": "stickerStoreDetailThai",
                     "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/d/df/158Totodile.png/revision/latest/scale-to-width-down/200?cb=20140329012507",
                     "stickerStoreLevel": 1,
-                    "stickerStoreName": "Totodile"
+                    "stickerStoreNameChi1": "stickerStoreNameChi1",
+                    "stickerStoreNameChi2": "stickerStoreNameChi2",
+                    "stickerStoreNameEng": "stickerStoreNameEng",
+                    "stickerStoreNameThai": "stickerStoreNameThai"
                 },
-                "stickerStoreId": "5b43112e0837137851003525"
+                "stickerStoreId": "5b88ba0baaea3c23c0688013"
             }
         ]
     },
     "isSuccess": true
 }
 ```
-
-
-
-
-
-
 ## [x] 4.3 Get sticker list by to monster
     POST /api/v1/sticker/byTo/{mPlayerId :string}?page=0&limit=10
 ### Query parameters:
@@ -121,25 +127,31 @@
         },
         "stickers": [
             {
-                "_id": "5b4330cb083713179f3058e3",
-                "channelId": "5b3a1a9f083713dbfb387280",
-                "createAt": "2018-07-09T09:54:19.221Z",
-                "sendFromPlayerId": "5b2ca882bdfdd84f1fa5fe44",
-                "sendToMPlayerId": "5b35ee0508371345dc8e4dff",
+                "_id": "5b88bf1baaea3c23c0688014",
+                "channelId": "5b3dd4d108371324709f9817",
+                "createAt": "2018-08-31T04:07:55.192Z",
+                "sendFromPlayerId": "5b59888b7c74daf430fbe889",
+                "sendToMPlayerId": "5b59b1157c74daf430fe53a8",
                 "stickerStore": {
-                    "_id": "5b43112e0837137851003525",
-                    "coin": 1000,
-                    "coint": 1000,
-                    "createAt": "2018-07-09T07:39:26.07Z",
-                    "diamond": 10,
-                    "isActive": false,
-                    "lastModified": "2018-07-09T07:38:05.437Z",
-                    "stickerStoreDetail": "Totodile is a small Pokémon that appears as a bipedal crocodile. While most of a Totodile's body is blue, they have a yellow, V-shaped marking across their chest, red eyes and spikes that go down its back to its tail. These Pokémon are well known for their large mouths, filled with razor-sharp teeth",
+                    "_id": "5b88ba0baaea3c23c0688013",
+                    "coin": 1,
+                    "createAt": "2018-08-31T03:46:19.981Z",
+                    "diamon": 1,
+                    "diamond": 0,
+                    "isActive": true,
+                    "lastModified": "2018-08-31T03:48:23.699Z",
+                    "stickerStoreDetailChi1": "stickerStoreDetailChi1",
+                    "stickerStoreDetailChi2": "stickerStoreDetailChi2",
+                    "stickerStoreDetailEng": "stickerStoreDetailEng",
+                    "stickerStoreDetailThai": "stickerStoreDetailThai",
                     "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/d/df/158Totodile.png/revision/latest/scale-to-width-down/200?cb=20140329012507",
                     "stickerStoreLevel": 1,
-                    "stickerStoreName": "Totodile"
+                    "stickerStoreNameChi1": "stickerStoreNameChi1",
+                    "stickerStoreNameChi2": "stickerStoreNameChi2",
+                    "stickerStoreNameEng": "stickerStoreNameEng",
+                    "stickerStoreNameThai": "stickerStoreNameThai"
                 },
-                "stickerStoreId": "5b43112e0837137851003525"
+                "stickerStoreId": "5b88ba0baaea3c23c0688013"
             }
         ]
     },
@@ -213,8 +225,14 @@
 ### JSON body:
 | Field | Description | Optional | Auth
 | --- | -------------|---| --- |
-| stickerStoreName |Name of the sticker in the store|No | admin
-| stickerStoreDetail |Sticker’s detail|Yes | admin
+| stickerStoreNameEng |Name Eng of the sticker in the store|No | admin
+| stickerStoreNameThai |Name Thai of the sticker in the store|No | admin
+| stickerStoreNameChi1 |Name Chinese of the sticker in the store|No | admin
+| stickerStoreNameChi2 |Name Chinese 2 of the sticker in the store|No | admin
+| stickerStoreDetailEng |Sticker’s detail English|Yes | admin
+| stickerStoreDetailThai |Sticker’s detail Thai|Yes | admin
+| stickerStoreDetailChi1 |Sticker’s detail Chainese|Yes | admin
+| stickerStoreDetailChi2 |Sticker’s detail Chainese 2|Yes | admin
 | stickerStoreLevel |Sticker’s level|No | admin
 | stickerStoreImage |Path of the Sticker’s image|No | admin
 | coin |Price of the sticker by coins|No | admin
@@ -225,15 +243,23 @@
 ```json
 {
     "data": {
-        "_id": "5b56d48f083713fd27986e97",
-        "coin": 150,
-        "createAt": "2018-07-24T07:26:07.824Z",
-        "diamond": 10,
-        "isActive": false,
-        "stickerStoreDetail": "",
+        "_id": "5b88ba0baaea3c23c0688013",
+        "coin": 1,
+        "createAt": "2018-08-31T03:46:19.981Z",
+        "diamon": 1,
+        "diamond": 0,
+        "isActive": true,
+        "lastModified": "2018-08-31T04:16:59.001Z",
+        "stickerStoreDetailChi1": "stickerStoreDetailChi1",
+        "stickerStoreDetailChi2": "stickerStoreDetailChi2",
+        "stickerStoreDetailEng": "stickerStoreDetailEng",
+        "stickerStoreDetailThai": "stickerStoreDetailThai",
         "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/d/df/158Totodile.png/revision/latest/scale-to-width-down/200?cb=20140329012507",
         "stickerStoreLevel": 1,
-        "stickerStoreName": "Totodile3"
+        "stickerStoreNameChi1": "stickerStoreNameChi1",
+        "stickerStoreNameChi2": "stickerStoreNameChi2",
+        "stickerStoreNameEng": "stickerStoreNameEng",
+        "stickerStoreNameThai": "stickerStoreNameThai"
     },
     "isSuccess": true
 }
@@ -244,8 +270,14 @@
 ### Query parameters:
 | Field | Description | Optional | Auth
 | --- | -------------|---| --- |
-| stickerStoreName |Name of the sticker in the store|Yes | admin
-| stickerStoreDetail |Sticker's detail|Yes | admin
+| stickerStoreNameEng |Name Eng of the sticker in the store|No | admin
+| stickerStoreNameThai |Name Thai of the sticker in the store|No | admin
+| stickerStoreNameChi1 |Name Chinese of the sticker in the store|No | admin
+| stickerStoreNameChi2 |Name Chinese 2 of the sticker in the store|No | admin
+| stickerStoreDetailEng |Sticker’s detail English|Yes | admin
+| stickerStoreDetailThai |Sticker’s detail Thai|Yes | admin
+| stickerStoreDetailChi1 |Sticker’s detail Chainese|Yes | admin
+| stickerStoreDetailChi2 |Sticker’s detail Chainese 2|Yes | admin
 | stickerStoreLevel |Sticker's level|Yes | admin
 | stickerStoreImage |Path of the Sticker's image|Yes | admin
 | coin |Price of the sticker by coins|Yes | admin
@@ -255,17 +287,24 @@
 ### Returns:
 ```json
 {
-    "data": {
-        "_id": "5b56d525083713fd27986e98",
-        "coin": 0,
-        "createAt": "2018-07-24T07:28:37.093Z",
+    "data":{ 
+        "_id": "5b88c593aaea3c37c4281948",
+        "coin": 1,
+        "createAt": "2018-08-31T04:35:31.797Z",
+        "diamon": 1,
         "diamond": 0,
-        "isActive": false,
-        "lastModified": "2018-07-24T08:09:09.479Z",
-        "stickerStoreDetail": "Pidgey resembles a small, plump-bodied bird. It is brown in color, with a cream-colored throat and belly. The tips of its wings share the same color. Both its feet and beak are a pinkish-gray color. Its plumage is fairly nondescript, particularly compared to its evolutions, Pidgeotto and Pidgeot. It has black markings around its eyes and a small crest of brown and cream feathers above its eyes.",
-        "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/5/55/016Pidgey.png/revision/latest/scale-to-width-down/200?cb=20140328192030",
+        "isActive": true,
+        "lastModified": "2018-08-31T04:32:53.031Z",
+        "stickerStoreDetailChi1": "stickerStoreDetailChi1",
+        "stickerStoreDetailChi2": "stickerStoreDetailChi2",
+        "stickerStoreDetailEng": "stickerStoreDetailEng",
+        "stickerStoreDetailThai": "stickerStoreDetailThai",
+        "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/d/df/158Totodile.png/revision/latest/scale-to-width-down/200?cb=20140329012507",
         "stickerStoreLevel": 1,
-        "stickerStoreName": "Pidgey"
+        "stickerStoreNameChi1": "stickerStoreName",
+        "stickerStoreNameChi2": "stickerStoreName",
+        "stickerStoreNameEng": "stickerStoreName",
+        "stickerStoreNameThai": "stickerStoreName"
     },
     "isSuccess": true
 }
