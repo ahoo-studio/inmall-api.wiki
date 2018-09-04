@@ -17,9 +17,10 @@
 * [x] [8A. Shop](https://github.com/ahoo-studio/inmall-api/wiki/Shop-API)
 * [x] [9. Channel](https://github.com/ahoo-studio/inmall-api/wiki/Channels-API)
 * [x] [10. User](https://github.com/ahoo-studio/inmall-api/wiki/Users-API)
-* [ ] [11. Friend](https://github.com/ahoo-studio/inmall-api/wiki/Friend-API)
-* [ ] [12. News](https://github.com/ahoo-studio/inmall-api/wiki/News-API)
-* [ ] [PrivacyPolicy](###%2010.%20PrivacyPolicy)  
+* [x] [11. Friend](https://github.com/ahoo-studio/inmall-api/wiki/Friend-API)
+* [x] [12. News](https://github.com/ahoo-studio/inmall-api/wiki/News-API)
+* [x] [12. NewsType](https://github.com/ahoo-studio/inmall-api/wiki/NewsType-API)
+* [x] [PrivacyPolicy](###%2010.%20PrivacyPolicy)  
 ### Helpers
 * [ER Diagram](https://github.com/ahoo-studio/inmall-api/wiki/InMall-API-Specification#er-diagram)
 * [Authentication Diagram](https://github.com/ahoo-studio/inmall-api/wiki/InMall-API-Specification#authentication-diagram)
