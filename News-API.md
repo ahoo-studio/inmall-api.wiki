@@ -1,7 +1,7 @@
 # 12. News API
 
 ### 12.1 Get data News list
-*    GET /api/v1/News/?page=0&limit=10
+*    GET /api/v1/News/c
 ###### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---|---|
