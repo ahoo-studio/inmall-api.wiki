@@ -92,8 +92,8 @@
 }
 ```
 
-## [x] 13.2 Add NewsType
-   POST /api/v1/newsType
+## [x] 13.3 Update NewsType
+   POST /api/v1/newsType/{id:srting}
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
