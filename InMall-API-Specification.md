@@ -20,6 +20,7 @@
 * [x] [11. Friend](https://github.com/ahoo-studio/inmall-api/wiki/Friend-API)
 * [x] [12. News](https://github.com/ahoo-studio/inmall-api/wiki/News-API)
 * [x] [13. NewsType](https://github.com/ahoo-studio/inmall-api/wiki/NewsType-API)
+* [x] [14. ShopMode](https://github.com/ahoo-studio/inmall-api/wiki/ShopMode-api)
 * [x] [PrivacyPolicy](###%2010.%20PrivacyPolicy)  
 ### Helpers
 * [ER Diagram](https://github.com/ahoo-studio/inmall-api/wiki/InMall-API-Specification#er-diagram)
