@@ -22,6 +22,7 @@
 * [x] [13. NewsType](https://github.com/ahoo-studio/inmall-api/wiki/NewsType-API)
 * [x] [14. ShopMode](https://github.com/ahoo-studio/inmall-api/wiki/ShopMode-api)
 * [x] [15. shopAsserts](https://github.com/ahoo-studio/inmall-api/wiki/shopAsserts-api)
+* [x] [16. shopAds](https://github.com/ahoo-studio/inmall-api/wiki/shopAds-api)
 * [x] [PrivacyPolicy](###%2010.%20PrivacyPolicy)  
 ### Helpers
 * [ER Diagram](https://github.com/ahoo-studio/inmall-api/wiki/InMall-API-Specification#er-diagram)
