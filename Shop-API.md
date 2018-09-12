@@ -51,7 +51,6 @@
                     "shopDetailChi1": "shopDetailChi1",
                     "shopDetailChi2": "shopDetailChi2",
                     "shopDetailThai": "shopDetailThai",
-                    "shopName": "seven-eleven",
                     "shopNameChi1": "shopNameChi1",
                     "shopNameChi2": "shopNameChi2",
                     "shopNameEng": "shopNameEng",
