@@ -118,7 +118,10 @@
 ### JSON body:
 | Field | Description | Optional |
 | --- | -------------|---|
-| mDefaultName |Name of default monster|No |
+| mDefaultNameEng |Name English of default monster|No |
+| mDefaultNameThai |Name Thailand of default monster|No |
+| mDefaultNameChi1 |Name Chinese of default monster|No |
+| mDefaultNameChi2 |Name Chinese2 of default monster|No |
 | mDefaultTypeId |ID of default monster|No |
 | mDefaultJobCategory |Job Category of this default monster|No |
 | mDefaultJobLevel |Job level of this default monster	|No |
@@ -132,22 +135,26 @@
 ```json
 {
     "data": {
-        "id": "5b332284bdfdd84f1fbd6793",
-        "mDefaultName": "mon-1",
-        "mDefaultTypeId": 0,
+        "_id": "5bacb25caaea3c1afc7c93de",
+        "createAt": "2018-09-27T10:35:08.446Z",
+        "mDefaultAssetImageSlot": "1",
+        "mDefaultAssetModel": "1",
+        "mDefaultAssetVersion": 1,
+        "mDefaultGroupId": 1,
+        "mDefaultGroupLevel": 1,
         "mDefaultJobCategories": [
-            0
+            0,
+            1,
+            3
         ],
-        "mDefaultJobLevel": 0,
-        "mDefaultGroupId": 0,
-        "mDefaultGroupLevel": 0,
-        "mDefaultTextDetail": "",
-        "mDefaultAssetModel": "",
-        "mDefaultAssetImageSlot": "",
-        "mDefaultAssetVersion": 0,
-        "mDefaultOrder": 10,
-        "createAt": "2018-06-27T05:41:51.71Z",
-        "lastModified": "2018-07-23T08:45:38.257Z"
+        "mDefaultJobLevel": 1,
+        "mDefaultNameChi1": "mDefaultNameChi1",
+        "mDefaultNameChi2": "mDefaultNameChi2",
+        "mDefaultNameEng": "mDefaultNameEng",
+        "mDefaultNameThai": "mDefaultNameThai",
+        "mDefaultOrder": 0,
+        "mDefaultTextDetail": "bobo1",
+        "mDefaultTypeId": 1
     },
     "isSuccess": true
 }
