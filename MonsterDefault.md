@@ -105,7 +105,10 @@
 {
     "data": {
         "id": "5b3dba2c083713ffc0c12788",
-        "mDefaultName": "mon-2",
+        "mDefaultNameChi1": "mDefaultNameChi1",
+        "mDefaultNameChi2": "mDefaultNameChi2",
+        "mDefaultNameEng": "mDefaultNameEng",
+        "mDefaultNameThai": "mDefaultNameThai",
         "mDefaultTypeId": 1,
         "mDefaultJobCategories": [
             0
