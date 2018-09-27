@@ -45,7 +45,10 @@
         "monsters": [
             {
                 "id": "5b3db831bdfdd84f1fe97989",
-                "mDefaultName": "mon-1",
+                "mDefaultNameChi1": "mDefaultNameChi1",
+                "mDefaultNameChi2": "mDefaultNameChi2",
+                "mDefaultNameEng": "mDefaultNameEng",
+                "mDefaultNameThai": "mDefaultNameThai",
                 "mDefaultTypeId": 1,
                 "mDefaultJobCategories": [
                     0
@@ -79,7 +82,10 @@
 ### JSON body:
 | Field | Description | Optional |
 | --- | -------------|---|
-| mDefaultName |Name of default monster|No |
+| mDefaultNameEng |Name English of default monster|No |
+| mDefaultNameThai |Name Thailand of default monster|No |
+| mDefaultNameChi1 |Name Chinese of default monster|No |
+| mDefaultNameChi2 |Name Chinese2 of default monster|No |
 | mDefaultTypeId |ID of default monster|No |
 | mDefaultJobCategory |Job Category of this default monster|No |
 | mDefaultJobLevel |Job level of this default monster|No |
