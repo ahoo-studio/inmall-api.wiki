@@ -10,22 +10,27 @@
 ```json
 {
     "data": {
-        "id": "5b332284bdfdd84f1fbd6793",
-        "mDefaultName": "mon-1",
-        "mDefaultTypeId": 0,
+        "id": "5bacb25caaea3c1afc7c93de",
+        "mDefaultNameEng": "mDefaultNameEng",
+        "mDefaultNameThai": "mDefaultNameThai",
+        "mDefaultNameChi1": "mDefaultNameChi1",
+        "mDefaultNameChi2": "mDefaultNameChi2",
+        "mDefaultTypeId": 1,
         "mDefaultJobCategories": [
-            0
+            0,
+            1,
+            3
         ],
-        "mDefaultJobLevel": 0,
-        "mDefaultGroupId": 0,
-        "mDefaultGroupLevel": 0,
-        "mDefaultTextDetail": "",
-        "mDefaultAssetModel": "",
-        "mDefaultAssetImageSlot": "",
-        "mDefaultAssetVersion": 0,
+        "mDefaultJobLevel": 1,
+        "mDefaultGroupId": 1,
+        "mDefaultGroupLevel": 1,
+        "mDefaultTextDetail": "bobo1",
+        "mDefaultAssetModel": "1",
+        "mDefaultAssetImageSlot": "1",
+        "mDefaultAssetVersion": 1,
         "mDefaultOrder": 10,
-        "createAt": "2018-06-27T05:41:51.71Z",
-        "lastModified": "2018-07-23T08:45:38.257Z"
+        "createAt": "2018-09-27T10:35:08.446Z",
+        "lastModified": "0001-01-01T00:00:00Z"
     },
     "isSuccess": true
 }
