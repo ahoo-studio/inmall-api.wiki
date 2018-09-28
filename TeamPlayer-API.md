@@ -5,14 +5,8 @@
 #### Query parameters:
 | Field | Description | Optional | Auth
 | --- | -------------|---|---|
-| teamPlayerNameEng | Name English of a team|No | admin
-| teamPlayerNameThai | Name Thai of a team|No | admin
-| teamPlayerNameTChi1 | Name Chinese of a team|No | admin
-| teamPlayerNameTChi2 | Name Chinese 2 of a team|No | admin
-| teamPlayerDetailEng | Detail English of this team|Yes | admin
-| teamPlayerDetailThai | Detail Thailand of this team|Yes | admin
-| teamPlayerDetailChi1 | Detail Chinese of this team|Yes | admin
-| teamPlayerDetailChi2 | Detail Chinese 2 of this team|Yes | admin
+| teamPlayerName | Name of a team|No | admin
+| teamPlayerDetail | Detail of this team|Yes | admin
 #### 
 Return
 ```json
@@ -26,27 +20,23 @@ Return
             "previous": ""
         },
         "teamPlayers": [
-            {
-                "id": "5b3217ccbdfdd84f1fba1d1b",
-                "teamPlayerName": "red",
-                "teamPlayerDetail": "",
+              {
+                "_id": "5b3217ccbdfdd84f1fba1d1b",
                 "createAt": "2018-06-26T10:43:50.267Z",
-                "lastModified": "2018-06-26T10:43:50.267Z"
+                "lastModified": "2018-06-26T10:43:50.267Z",
+                "teamPlayerDetail": {
+                    "chi1": "chi1",
+                    "chi2": "chi2",
+                    "en": "en",
+                    "th": "th"
+                },
+                "teamPlayerName": {
+                    "chi1": "chi1",
+                    "chi2": "chi2",
+                    "en": "en",
+                    "th": "th"
+                }
             },
-            {
-                "id": "5b3217d8bdfdd84f1fba1d35",
-                "teamPlayerName": "RedTeam",
-                "teamPlayerDetail": "AA",
-                "createAt": "2018-06-26T10:44:02.695Z",
-                "lastModified": "2018-06-26T11:42:54.4Z"
-            },
-            {
-                "id": "5b321e72bdfdd84f1fba5db1",
-                "teamPlayerName": "BlueTeam",
-                "teamPlayerDetail": "",
-                "createAt": "2018-06-26T11:12:12.585Z",
-                "lastModified": "2018-06-26T11:12:12.585Z"
-            }
         ]
     },
     "isSuccess": true
@@ -58,14 +48,8 @@ Return
 #### JSon Body:
 | Field | Description | Optional | Auth
 | --- | -------------|---|---|
-| teamPlayerNameEng | Name English of a team|No | admin
-| teamPlayerNameThai | Name Thai of a team|No | admin
-| teamPlayerNameTChi1 | Name Chinese of a team|No | admin
-| teamPlayerNameTChi2 | Name Chinese 2 of a team|No | admin
-| teamPlayerDetailEng | Detail English of this team|Yes | admin
-| teamPlayerDetailThai | Detail Thailand of this team|Yes | admin
-| teamPlayerDetailChi1 | Detail Chinese of this team|Yes | admin
-| teamPlayerDetailChi2 | Detail Chinese 2 of this team|Yes | admin
+| teamPlayerName | Name of a team|No | admin
+| teamPlayerDetail| Detail of this team|Yes | admin
 #### 
 Returns:
 ```json
