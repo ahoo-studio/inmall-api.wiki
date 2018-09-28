@@ -54,7 +54,7 @@
 ```
 
 ## [x] 14.2 Add ShopMode
-    POST /api/v1/shopMode
+    POST /api/v1/shopMode/add
 ### Json Body:
 | Field | Description | Optional |Default
 |----- | ----------- | --- |----
