@@ -78,31 +78,34 @@
         },
         "stickers": [
             {
-                "_id": "5b88bf1baaea3c23c0688014",
-                "channelId": "5b3dd4d108371324709f9817",
-                "createAt": "2018-08-31T04:07:55.192Z",
-                "sendFromPlayerId": "5b59888b7c74daf430fbe889",
-                "sendToMPlayerId": "5b59b1157c74daf430fe53a8",
+                "_id": "5bc898ad63998b1c041a9e85",
+                "channelId": "5b3afe400837131c5579cf70",
+                "createAt": "2018-10-18T14:29:01.1Z",
+                "sendFromPlayerId": "5bb773fb68efd87103266964",
+                "sendToMPlayerId": "5b4329f0bdfdd84f1f01c209",
                 "stickerStore": {
-                    "_id": "5b88ba0baaea3c23c0688013",
+                    "_id": "5bb75661cf7ae9e79e22de46",
                     "coin": 1,
-                    "createAt": "2018-08-31T03:46:19.981Z",
-                    "diamon": 1,
+                    "created_at": "2018-08-31T04:35:31.797Z",
                     "diamond": 0,
                     "isActive": true,
-                    "lastModified": "2018-08-31T03:48:23.699Z",
-                    "stickerStoreDetailChi1": "stickerStoreDetailChi1",
-                    "stickerStoreDetailChi2": "stickerStoreDetailChi2",
-                    "stickerStoreDetailEng": "stickerStoreDetailEng",
-                    "stickerStoreDetailThai": "stickerStoreDetailThai",
-                    "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/d/df/158Totodile.png/revision/latest/scale-to-width-down/200?cb=20140329012507",
+                    "stickerStoreDetail": {
+                        "chi1": "stickerStoreDetail",
+                        "chi2": "stickerStoreDetail",
+                        "eng": "stickerStoreDetail",
+                        "thai": "stickerStoreDetail"
+                    },
+                    "stickerStoreImage": "fileName.png",
                     "stickerStoreLevel": 1,
-                    "stickerStoreNameChi1": "stickerStoreNameChi1",
-                    "stickerStoreNameChi2": "stickerStoreNameChi2",
-                    "stickerStoreNameEng": "stickerStoreNameEng",
-                    "stickerStoreNameThai": "stickerStoreNameThai"
+                    "stickerStoreName": {
+                        "chi1": "stickerStoreName",
+                        "chi2": "stickerStoreName",
+                        "eng": "stickerStoreName",
+                        "thai": "stickerStoreName"
+                    },
+                    "updated_at": "2018-08-31T04:32:53.031Z"
                 },
-                "stickerStoreId": "5b88ba0baaea3c23c0688013"
+                "stickerStoreId": "5bb75661cf7ae9e79e22de46"
             }
         ]
     },
