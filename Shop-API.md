@@ -15,6 +15,43 @@
             {
                 "_id": "5bb7784568efd87103266969",
                 "created_at": "2018-10-08T11:01:46Z",
+                "mall": {
+                    "_id": "5bb772fc68efd87103266963",
+                    "created_at": "2018-08-29T11:22:16.859Z",
+                    "filenameLogo1": "filenameLogo1.png",
+                    "filenameLogo2": "filenameLogo2.png",
+                    "isActive": true,
+                    "isSponser": true,
+                    "location": {
+                        "coordinates": [
+                            100.531631,
+                            13.745122
+                        ],
+                        "type": "Point"
+                    },
+                    "mallAddress": {
+                        "chi1": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                        "chi2": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                        "eng": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                        "thai": "999 ถนน เพลินจิต แขวง ลุมพินี เขต ปทุมวัน กรุงเทพมหานคร 10330"
+                    },
+                    "mallDetail": {
+                        "chi1": "Gaysorn village",
+                        "chi2": "Gaysorn village",
+                        "eng": "Gaysorn village",
+                        "thai": "เกษร วิลเลจ"
+                    },
+                    "mallName": {
+                        "chi1": "Gaysorn village",
+                        "chi2": "Gaysorn village",
+                        "eng": "Gaysorn village",
+                        "thai": "เกษร วิลเลจ"
+                    },
+                    "mapIndoorId": "EIM-0a656478-3d18-40a3-bfda-8eaacc0d9e55",
+                    "mapOutdoorId": "GaysornVillage",
+                    "order": 1,
+                    "updated_at": "2018-10-07T22:35:30Z"
+                },
                 "mallFloorDetail": {
                     "chi1": "Gaysorn Village, Floor L",
                     "chi2": "Gaysorn Village, Floor L",
