@@ -14,41 +14,39 @@
         "news": [
             {
                 "_id": "5b8dd237aaea3c3fa4560211",
-                "createAt": "2018-09-04T00:30:47.736Z",
-                "lastModified": "2018-09-04T01:18:09.665Z",
-                "newsTypeDetailChi1": "newsTypeDetailChi1",
-                "newsTypeDetailChi2": "newsTypeDetailChi2",
-                "newsTypeDetailEng": "newsTypeDetailEng",
-                "newsTypeDetailThai": "newsTypeDetailThai",
-                "newsTypeNameChi1": "newsTypeNameChi1",
-                "newsTypeNameChi2": "newsTypeNameChi2",
-                "newsTypeNameEng": "Eng",
-                "newsTypeNameThai": "Thai"
+                "created_at": "2018-09-04T00:30:47.736Z",
+                "newsTypeDetail": {
+                    "chi1": "newsTypeDetailChi1",
+                    "chi2": "newsTypeDetailChi2",
+                    "eng": "newsTypeDetailEng",
+                    "thai": "newsTypeDetailThai"
+                },
+                "newsTypeName": {
+                    "chi1": "newsTypeName",
+                    "chi12": "newsTypeName",
+                    "eng": "newsTypeName",
+                    "thai": "newsTypeName"
+                },
+                "order": 1,
+                "updated_at": "2018-09-05T03:27:59.528Z"
             },
             {
-                "_id": "5b8dd92caaea3c31d06c2a1a",
-                "createAt": "2018-09-04T01:00:28.667Z",
-                "newsTypeDetailChi1": "newsTypeDetailChi1",
-                "newsTypeDetailChi2": "newsTypeDetailChi2",
-                "newsTypeDetailEng": "newsTypeDetailEng",
-                "newsTypeDetailThai": "newsTypeDetailThai",
-                "newsTypeNameChi1": "newsTypeNameChi1",
-                "newsTypeNameChi2": "newsTypeNameChi2",
-                "newsTypeNameEng": "newsTypeNameEng",
-                "newsTypeNameThai": "newsTypeNameThai"
-            },
-            {
-                "_id": "5b8e1ca0bd811f0001ffee5f",
-                "createAt": "2018-09-04T05:48:16.419Z",
-                "lastModified": "2018-09-04T05:47:57.55Z",
-                "newsTypeDetailChi1": "newsTypeDetailChi1",
-                "newsTypeDetailChi2": "newsTypeDetailChi2",
-                "newsTypeDetailEng": "newsTypeDetailEng",
-                "newsTypeDetailThai": "newsTypeDetailThai",
-                "newsTypeNameChi1": "newsTypeNameChi1",
-                "newsTypeNameChi2": "newsTypeNameChi2",
-                "newsTypeNameEng": "newsTypeNameEng",
-                "newsTypeNameThai": "ชนิดข่าวไทย"
+                "_id": "5bc04bdd5ae5873eb0007649",
+                "created_at": "2018-10-12T07:23:09Z",
+                "newsTypeDetail": {
+                    "chi1": "chi1",
+                    "chi2": "chi2",
+                    "eng": "eng",
+                    "thai": "tha"
+                },
+                "newsTypeName": {
+                    "chi1": "chi1",
+                    "chi2": "chi2",
+                    "eng": "eng",
+                    "thai": "thai"
+                },
+                "order": 1000,
+                "updated_at": "2018-10-12T07:23:09Z"
             }
         ],
         "pageIndex": 0,
