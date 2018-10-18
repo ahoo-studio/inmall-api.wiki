@@ -13,65 +13,85 @@
     "data": {
         "malls": [
             {
-                "id": "5b3dd9c012455826051945ce",
-                "mallNameEng": "mallNameEngUpdate",
-                "mallDetailEng": "mallDetailEng",
-                "mallAddressEng": "mallAddressEng",
-                "mallNameThai": "mallNameThai",
-                "mallDetailThai": "mallDetailThai",
-                "mallAddressThai": "mallAddressThai",
-                "mallNameChi1": "mallNameChi1",
-                "mallDetailChi1": "mallDetailChi1",
-                "mallAddressChi1": "mallAddressChi1",
-                "mallNameChi2": "mallNameChi2",
-                "mallDetailChi2": "mallDetailChi2",
-                "mallAddressChi2": "mallAddressChi2",
-                "mapOutdoorId": "",
-                "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+                "_id": "5bb772fc68efd87103266963",
+                "created_at": "2018-08-29T11:22:16.859Z",
+                "filenameLogo1": "filenameLogo1.png",
+                "filenameLogo2": "filenameLogo2.png",
                 "isActive": true,
+                "isSponser": true,
                 "location": {
-                    "type": "point",
                     "coordinates": [
-                        13.74664,
-                        100.531586
-                    ]
+                        100.531631,
+                        13.745122
+                    ],
+                    "type": "Point"
                 },
-                "createAt": "0001-01-01T00:00:00Z",
-                "lastModified": "0001-01-01T00:00:00Z"
+                "mallAddress": {
+                    "chi1": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                    "chi2": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                    "eng": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                    "thai": "999 ถนน เพลินจิต แขวง ลุมพินี เขต ปทุมวัน กรุงเทพมหานคร 10330"
+                },
+                "mallDetail": {
+                    "chi1": "Gaysorn village",
+                    "chi2": "Gaysorn village",
+                    "eng": "Gaysorn village",
+                    "thai": "เกษร วิลเลจ"
+                },
+                "mallName": {
+                    "chi1": "Gaysorn village",
+                    "chi2": "Gaysorn village",
+                    "eng": "Gaysorn village",
+                    "thai": "เกษร วิลเลจ"
+                },
+                "mapIndoorId": "EIM-0a656478-3d18-40a3-bfda-8eaacc0d9e55",
+                "mapOutdoorId": "GaysornVillage",
+                "order": 1,
+                "updated_at": "2018-10-07T22:35:30Z"
             },
             {
-                "id": "5b45dc38aaea3c08e0580ee0",
-                "mallNameEng": "mallNameEngUpdate",
-                "mallDetailEng": "mallDetailEng",
-                "mallAddressEng": "mallAddressEng",
-                "mallNameThai": "mallNameThai",
-                "mallDetailThai": "mallDetailThai",
-                "mallAddressThai": "mallAddressThai",
-                "mallNameChi1": "mallNameChi1",
-                "mallDetailChi1": "mallDetailChi1",
-                "mallAddressChi1": "mallAddressChi1",
-                "mallNameChi2": "mallNameChi2",
-                "mallDetailChi2": "mallDetailChi2",
-                "mallAddressChi2": "mallAddressChi2",
-                "mapOutdoorId": "",
-                "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+                "_id": "5bc6a5a5fe13590ad0002bc6",
+                "created_at": "2018-10-17T02:59:49Z",
+                "filenameLogo1": "MAAVMlvDvt.png",
+                "filenameLogo2": "PrU6dCr7RD.png",
                 "isActive": true,
+                "isSponser": true,
                 "location": {
-                    "type": "point",
                     "coordinates": [
-                        13.7646,
-                        100.531586
-                    ]
+                        13.5,
+                        12.3685
+                    ],
+                    "type": "Point"
                 },
-                "createAt": "2018-07-11T10:30:16.163Z",
-                "lastModified": "2018-07-11T10:30:16.163Z"
+                "mallAddress": {
+                    "chi1": "test",
+                    "chi2": "test",
+                    "eng": "test",
+                    "thai": "test"
+                },
+                "mallDetail": {
+                    "chi1": "test",
+                    "chi2": "test",
+                    "eng": "test",
+                    "thai": "test"
+                },
+                "mallName": {
+                    "chi1": "test",
+                    "chi2": "test",
+                    "eng": "test",
+                    "thai": "test"
+                },
+                "mapIndoorID": "tt",
+                "mapOutdoorID": "tt",
+                "order": 9,
+                "updated_at": "2018-10-17T18:11:59Z"
             }
         ],
-        "pageIndex": 0,
-        "pageLimit": 2,
-        "pages": 6,
+        "pageIndex": -1,
+        "pageLimit": -1,
+        "pages": 1,
         "paging": {
-            "next": "/api/v1/mall/list?page=1&limit=2",
+            "next": "",
             "previous": ""
         }
     },
@@ -89,31 +109,41 @@
 ```json
 {
     "data": {
-        "id": "5b3dd9c012455826051945ce",
-        "mallNameEng": "mallNameEng",
-        "mallDetailEng": "mallDetailEng",
-        "mallAddressEng": "mallAddressEng",
-        "mallNameThai": "mallNameThai",
-        "mallDetailThai": "mallDetailThai",
-        "mallAddressThai": "mallAddressThai",
-        "mallNameChi1": "mallNameChi1",
-        "mallDetailChi1": "mallDetailChi1",
-        "mallAddressChi1": "mallAddressChi1",
-        "mallNameChi2": "mallNameChi2",
-        "mallDetailChi2": "mallDetailChi2",
-        "mallAddressChi2": "mallAddressChi2",
-        "mapOutdoorId": "",
-        "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+        "_id": "5bb772fc68efd87103266963",
+        "created_at": "2018-08-29T11:22:16.859Z",
+        "filenameLogo1": "filenameLogo1.png",
+        "filenameLogo2": "filenameLogo2.png",
         "isActive": true,
+        "isSponser": true,
         "location": {
-            "type": "point",
             "coordinates": [
-                13.74664,
-                100.531586
-            ]
+                100.531631,
+                13.745122
+            ],
+            "type": "Point"
         },
-        "createAt": "0001-01-01T00:00:00Z",
-        "lastModified": "0001-01-01T00:00:00Z"
+        "mallAddress": {
+            "chi1": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+            "chi2": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+            "eng": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+            "thai": "999 ถนน เพลินจิต แขวง ลุมพินี เขต ปทุมวัน กรุงเทพมหานคร 10330"
+        },
+        "mallDetail": {
+            "chi1": "Gaysorn village",
+            "chi2": "Gaysorn village",
+            "eng": "Gaysorn village",
+            "thai": "เกษร วิลเลจ"
+        },
+        "mallName": {
+            "chi1": "Gaysorn village",
+            "chi2": "Gaysorn village",
+            "eng": "Gaysorn village",
+            "thai": "เกษร วิลเลจ"
+        },
+        "mapIndoorId": "EIM-0a656478-3d18-40a3-bfda-8eaacc0d9e55",
+        "mapOutdoorId": "GaysornVillage",
+        "order": 1,
+        "updated_at": "2018-10-07T22:35:30Z"
     },
     "isSuccess": true
 }
@@ -131,26 +161,61 @@
 {
     "data": [
         {
-            "_id": "5b3ddada12455826051945cf",
+            "_id": "5bb7784568efd87103266969",
+            "created_at": "2018-10-08T11:01:46Z",
             "mall": {
-                "_id": "5b3dd9c012455826051945ce",
+                "_id": "5bb772fc68efd87103266963",
+                "created_at": "2018-08-29T11:22:16.859Z",
+                "filenameLogo1": "filenameLogo1.png",
+                "filenameLogo2": "filenameLogo2.png",
                 "isActive": true,
+                "isSponser": true,
                 "location": {
                     "coordinates": [
-                        13.74664,
-                        100.531583
+                        100.531631,
+                        13.745122
                     ],
-                    "type": "point"
+                    "type": "Point"
                 },
-                "mallDetail": "Siam Discovery",
-                "mallName": "Siam Discovery",
-                "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
-                "mapOutdoorId": ""
+                "mallAddress": {
+                    "chi1": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                    "chi2": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                    "eng": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                    "thai": "999 ถนน เพลินจิต แขวง ลุมพินี เขต ปทุมวัน กรุงเทพมหานคร 10330"
+                },
+                "mallDetail": {
+                    "chi1": "Gaysorn village",
+                    "chi2": "Gaysorn village",
+                    "eng": "Gaysorn village",
+                    "thai": "เกษร วิลเลจ"
+                },
+                "mallName": {
+                    "chi1": "Gaysorn village",
+                    "chi2": "Gaysorn village",
+                    "eng": "Gaysorn village",
+                    "thai": "เกษร วิลเลจ"
+                },
+                "mapIndoorId": "EIM-0a656478-3d18-40a3-bfda-8eaacc0d9e55",
+                "mapOutdoorId": "GaysornVillage",
+                "order": 1,
+                "updated_at": "2018-10-07T22:35:30Z"
             },
-            "mallFloorName": "Siam discovery-2",
-            "mallId": "5b3dd9c012455826051945ce",
-            "mapIndoorFloorData": "2",
-            "mapIndoorFloorKey": "Siam_discovery_2"
+            "mallFloorDetail": {
+                "chi1": "Gaysorn Village, Floor L",
+                "chi2": "Gaysorn Village, Floor L",
+                "eng": "Gaysorn Village, Floor L",
+                "thai": "ศูนย์การค้าเกษร ชั้น L"
+            },
+            "mallFloorName": {
+                "chi1": "Gaysorn Village, Floor L",
+                "chi2": "Gaysorn Village, Floor L",
+                "eng": "Gaysorn Village, Floor L",
+                "thai": "ศูนย์การค้าเกษร ชั้น L"
+            },
+            "mallId": "5bb772fc68efd87103266963",
+            "mapIndoorFloorData": "1",
+            "mapIndoorFloorKey": "Gaysorn Village, Floor L",
+            "updated_at": "2018-10-08T11:03:12Z"
         }
     ],
     "isSuccess": true
