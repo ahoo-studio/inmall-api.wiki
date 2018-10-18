@@ -22,25 +22,27 @@
             {
                 "_id": "5b8f28fbaaea3c222caa6f2c",
                 "createAt": "2018-09-05T00:53:15.114Z",
-                "shopAdsImage": "",
-                "shopAdsImageLists": [],
-                "shopAdsNameChi1": "",
-                "shopAdsNameChi2": "",
-                "shopAdsNameEng": "",
-                "shopAdsNameThai": ""
-            },
-            {
-                "_id": "5b8f2999aaea3c222caa6f2d",
-                "createAt": "2018-09-05T00:55:53.524Z",
-                "lastModified": "2018-09-05T01:14:18.491Z",
-                "shopAdsImage": "AdsImage",
+                "filenameLogo1": {},
+                "filenameLogo2": {},
+                "lastModified": "2018-09-05T00:53:15.114Z",
+                "shopAdsImage": "fileName.png",
                 "shopAdsImageLists": [
-                    "shopAdsImageLists"
+                    "fileName1.png",
+                    "fileName2.png"
                 ],
-                "shopAdsNameChi1": "shopAdsNameChi1",
-                "shopAdsNameChi2": "shopAdsNameChi2",
-                "shopAdsNameEng": "shopAdsNameEng",
-                "shopAdsNameThai": "shopAdsNameThai"
+                "shopAdsName": {
+                    "chi1": "shopAdsName",
+                    "chi2": "shopAdsName",
+                    "eng": "shopAdsName",
+                    "thai": "shopAdsName"
+                },
+                "shopName": {
+                    "chi1": "test",
+                    "chi2": "test",
+                    "eng": "test",
+                    "thai": "test"
+                },
+                "updated_at": "2018-10-18T01:24:01Z"
             }
         ]
     },
