@@ -144,113 +144,54 @@
 ```javascript
 {
     "data": {
-        "item": [
+        "items": [
             {
-                "_id": "5b482e7caaea3c2b44158ede",
-                "coin": 1,
-                "createAt": "2018-07-13T04:45:48.533Z",
-                "diamond": 1,
-                "isActive": false,
-                "itemAssetImageSlot": "AssetImageSlot",
-                "itemAssetModel": "ItemAssetModel",
-                "itemAssetVersion": "1.0.1",
-                "itemCategory": {
-                    "_id": "5b433691aaea3c2550326abb",
-                    "createAt": "2018-07-09T10:18:57.043Z",
-                    "itemCategoryName": "kaewTest",
-                    "itemCategoryOrder": 1,
-                    "lastModified": "2018-07-09T10:18:57.043Z"
+                "_id": "5bb774c068efd87103266965",
+                "coin": 10,
+                "created_at": "2018-10-08T08:50:09Z",
+                "diamond": 10,
+                "isActive": true,
+                "itemAssertImageSlot": "itemAssertImageSlot",
+                "itemAssertModel": "itemAssertModel",
+                "itemAssertVersion": 1,
+                "itemCategoryId": "5bbd8f4d6a10e0dca422f0b4",
+                "itemDetail": {
+                    "chi1": "itemDetail",
+                    "chi2": "itemDetail",
+                    "eng": "itemDetail",
+                    "thai": "itemDetail"
                 },
-                "itemCategoryId": "5b433691aaea3c2550326abb",
-                "itemDetailChi1": "",
-                "itemDetailChi2": "itemDetailChi2",
-                "itemDetailEng": "itemDetailEng",
-                "itemDetailThai": "itemDetailThai",
-                "itemEffectChi1": "",
-                "itemEffectChi2": "itemEffectChi2",
-                "itemEffectEng": "itemEffectThai",
-                "itemEffectThai": "itemEffectThai",
-                "itemNameChi1": "",
-                "itemNameChi2": "itemNameChi2",
-                "itemNameEng": "itemNameEng",
-                "itemNameThai": "itemNameThai"
+                "itemName": {
+                    "chi1": "itemName",
+                    "chi2": "itemName",
+                    "eng": "itemName",
+                    "thai": "itemName"
+                },
                 "itemOrder": 1,
-                "lastModified": "2018-07-13T07:37:40.306Z"
+                "updated_at": "2018-10-10T09:00:01Z"
             },
             {
-                "_id": "5b4ec87d0837131a59f7098f",
-                "coin": 500,
-                "createAt": "2018-07-18T04:56:29.253Z",
-                "diamond": 1,
-                "isActive": false,
-                "itemAssetImageSlot": "1",
-                "itemAssetModel": "1",
-                "itemAssetVersion": "as",
-                "itemCategory": {
-                    "_id": "5b433691aaea3c2550326abb",
-                    "createAt": "2018-07-09T10:18:57.043Z",
-                    "itemCategoryName": "kaewTest",
-                    "itemCategoryOrder": 1,
-                    "lastModified": "2018-07-09T10:18:57.043Z"
+                "_id": "5bbb1a4152de4b1004000b74",
+                "created_at": "2018-10-08T08:50:09Z",
+                "itemName": {
+                    "chi1": "ttt",
+                    "chi2": "ttt",
+                    "eng": "tttsss",
+                    "thai": "ttt"
                 },
-                "itemCategoryId": "5b433691aaea3c2550326abb",
-                "itemDetailChi1": "",
-                "itemDetailChi2": "itemDetailChi2",
-                "itemDetailEng": "itemDetailEng",
-                "itemDetailThai": "itemDetailThai",
-                "itemEffectChi1": "",
-                "itemEffectChi2": "itemEffectChi2",
-                "itemEffectEng": "itemEffectThai",
-                "itemEffectThai": "itemEffectThai",
-                "itemNameChi1": "",
-                "itemNameChi2": "itemNameChi2",
-                "itemNameEng": "itemNameEng",
-                "itemNameThai": "itemNameThai",
-                "itemOrder": 0
-            },
-            {
-                "_id": "5b4ec94a0837131e576af931",
-                "coin": 500,
-                "createAt": "2018-07-18T04:59:54.324Z",
-                "diamond": 1,
-                "isActive": false,
-                "itemAssetImageSlot": "1",
-                "itemAssetModel": "1",
-                "itemAssetVersion": "2",
-                "itemCategory": {
-                    "_id": "5b433691aaea3c2550326abb",
-                    "createAt": "2018-07-09T10:18:57.043Z",
-                    "itemCategoryName": "kaewTest",
-                    "itemCategoryOrder": 1,
-                    "lastModified": "2018-07-09T10:18:57.043Z"
-                },
-                "itemCategoryId": "5b433691aaea3c2550326abb",
-                "itemDetailChi1": "",
-                "itemDetailChi2": "itemDetailChi2",
-                "itemDetailEng": "itemDetailEng",
-                "itemDetailThai": "itemDetailThai",
-                "itemEffectChi1": "",
-                "itemEffectChi2": "itemEffectChi2",
-                "itemEffectEng": "itemEffectThai",
-                "itemEffectThai": "itemEffectThai",
-                "itemNameChi1": "",
-                "itemNameChi2": "itemNameChi2",
-                "itemNameEng": "itemNameEng",
-                "itemNameThai": "itemNameThai",
-                "itemOrder": 0,
-                "lastModified": "2018-07-18T04:59:25.19Z"
+                "updated_at": "2018-10-08T09:00:01Z"
             }
         ],
-        "pageIndex": 1,
+        "pageIndex": 0,
         "pageLimit": 10,
-        "pages": 2,
+        "pages": 1,
         "paging": {
             "next": "",
-            "previous": "/api/v1/item?page=0&limit=10"
+            "previous": ""
         }
     },
     "isSuccess": true
-}
+}    
 ```
 
 ## [x] 7.5 Add default item  (backend)
