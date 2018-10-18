@@ -21,6 +21,7 @@
             {
                 "_id": "5b8dd237aaea3c3fa4560211",
                 "created_at": "2018-09-04T00:30:47.736Z",
+                "updated_at": "2018-09-04T00:30:47.736Z",
                 "newsTypeDetail": {
                     "chi1": "newsTypeDetailChi1",
                     "chi2": "newsTypeDetailChi2",
@@ -39,6 +40,7 @@
             {
                 "_id": "5bc04bdd5ae5873eb0007649",
                 "created_at": "2018-10-12T07:23:09Z",
+                "updated_at": "2018-09-04T00:30:47.736Z",
                 "newsTypeDetail": {
                     "chi1": "chi1",
                     "chi2": "chi2",
