@@ -206,22 +206,56 @@
 {
     "data": {
         "pageIndex": 0,
-        "pageLimit": 1,
-        "pages": 3,
+        "pageLimit": 10,
+        "pages": 1,
         "paging": {
-            "next": "/api/v1/stickerStore/list?page=1&limit=1",
+            "next": "",
             "previous": ""
         },
         "stickers": [
             {
-                "_id": "5b3f55bdbdfdd84f1ff86c6a",
-                "coin": 150,
-                "diamond": 10,
-                "isActive": false,
-                "stickerStoreDetail": "",
-                "stickerStoreImage": "https://vignette.wikia.nocookie.net/pokemon/images/0/0d/025Pikachu.png/revision/latest/scale-to-width-down/200?cb=20140328192412",
+                "_id": "5bb75661cf7ae9e79e22de46",
+                "coin": 1,
+                "created_at": "2018-08-31T04:35:31.797Z",
+                "diamond": 0,
+                "isActive": true,
+                "stickerStoreDetail": {
+                    "chi1": "stickerStoreDetail",
+                    "chi2": "stickerStoreDetail",
+                    "eng": "stickerStoreDetail",
+                    "thai": "stickerStoreDetail"
+                },
+                "stickerStoreImage": "fileName.png",
                 "stickerStoreLevel": 1,
-                "stickerStoreName": "Pikachu"
+                "stickerStoreName": {
+                    "chi1": "stickerStoreName",
+                    "chi2": "stickerStoreName",
+                    "eng": "stickerStoreName",
+                    "thai": "stickerStoreName"
+                },
+                "updated_at": "2018-08-31T04:32:53.031Z"
+            },
+            {
+                "_id": "5bc7b443fe13591498001f92",
+                "coin": 2,
+                "created_at": "2018-10-17T22:14:27Z",
+                "diamond": 8,
+                "isActive": true,
+                "stickerStoreDetail": {
+                    "chi1": "testt",
+                    "chi2": "testt",
+                    "eng": "testt",
+                    "thai": "testt"
+                },
+                "stickerStoreImage": "xuDjIhgGYq.jpeg",
+                "stickerStoreLavel": 8,
+                "stickerStoreName": {
+                    "chi1": "testt",
+                    "chi2": "testt",
+                    "eng": "testt",
+                    "thai": "testt"
+                },
+                "updated_at": "2018-10-18T12:23:18Z"
             }
         ]
     },
