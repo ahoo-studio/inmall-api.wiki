@@ -420,47 +420,48 @@ GET /api/v1/mall/nearBy
     "data": {
         "malls": [
             {
-                "id": "5b3dd9c012455826051945ce",
-                "mallName": "Siam Discovery",
-                "mallDetail": "Siam Discovery",
-                "mallAddress": "",
-                "mapOutdoorId": "",
-                "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
+                "_id": "5bb772fc68efd87103266963",
+                "created_at": "2018-08-29T11:22:16.859Z",
+                "filenameLogo1": "filenameLogo1.png",
+                "filenameLogo2": "filenameLogo2.png",
                 "isActive": true,
+                "isSponser": true,
                 "location": {
-                    "type": "point",
                     "coordinates": [
-                        13.74664,
-                        100.531586
-                    ]
+                        100.531631,
+                        13.745122
+                    ],
+                    "type": "Point"
                 },
-                "createAt": "0001-01-01T00:00:00Z",
-                "lastModified": "0001-01-01T00:00:00Z"
-            },
-            {
-                "id": "5b45dc38aaea3c08e0580ee0",
-                "mallName": "new mall",
-                "mallDetail": "new Detail",
-                "mallAddress": "news Address",
-                "mapOutdoorId": "",
-                "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
-                "isActive": true,
-                "location": {
-                    "type": "point",
-                    "coordinates": [
-                        13.7646,
-                        100.531586
-                    ]
+                "mallAddress": {
+                    "chi1": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                    "chi2": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                    "eng": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                    "thai": "999 ถนน เพลินจิต แขวง ลุมพินี เขต ปทุมวัน กรุงเทพมหานคร 10330"
                 },
-                "createAt": "2018-07-11T10:30:16.163Z",
-                "lastModified": "2018-07-11T10:30:16.163Z"
+                "mallDetail": {
+                    "chi1": "Gaysorn village",
+                    "chi2": "Gaysorn village",
+                    "eng": "Gaysorn village",
+                    "thai": "เกษร วิลเลจ"
+                },
+                "mallName": {
+                    "chi1": "Gaysorn village",
+                    "chi2": "Gaysorn village",
+                    "eng": "Gaysorn village",
+                    "thai": "เกษร วิลเลจ"
+                },
+                "mapIndoorId": "EIM-0a656478-3d18-40a3-bfda-8eaacc0d9e55",
+                "mapOutdoorId": "GaysornVillage",
+                "order": 1,
+                "updated_at": "2018-10-07T22:35:30Z"
             }
         ],
-        "pageIndex": 0,
-        "pageLimit": 2,
-        "pages": 6,
+        "pageIndex": -1,
+        "pageLimit": -1,
+        "pages": 1,
         "paging": {
-            "next": "/api/v1/mall/nearBy?page=1&limit=2",
+            "next": "",
             "previous": ""
         }
     },
