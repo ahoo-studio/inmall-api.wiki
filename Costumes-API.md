@@ -10,26 +10,51 @@
 ###### Returns:
 ```json
 {
-    "data": [
+    "data": {
+        "costumes": [
             {
-                "id": "5b31d6f0bdfdd84f1fb77e2d",
-                "costumeNameEng": "costumeNameEng",
-                "costumeDetailEng": "costumeDetailEng",
-                "costumeNameThai": "costumeNameThai",
-                "costumeDetailThai": "costumeDetailThai",
-                "costumeNameChi1": "costumeNameChi1",
-                "costumeDetailChi1": "costumeDetailChi1",
-                "costumeNameChi2": "costumeNameChi2",
-                "costumeDetailChi2": "costumeDetailChi2",
+                "_id": "5bb779f468efd8710326696a",
                 "coin": 1000,
-                "diamond": 1,
+                "costumeDetail": {
+                    "chi1": "coutumeDetail",
+                    "chi2": "coutumeDetail",
+                    "eng": "coutumeDetail",
+                    "thai": "coutumeDetail"
+                },
+                "costumeName": {
+                    "chi1": "coutumeName",
+                    "chi2": "coutumeName",
+                    "eng": "coutumeName",
+                    "thai": "coutumeName"
+                },
+                "created_at": "2018-10-08T08:50:09Z",
+                "diamond": 1000,
                 "isActive": true,
-                "createAt": "2018-06-26T06:07:06.023Z",
-                "lastModified": "2018-06-26T07:37:52.906Z"
+                "updated_at": "2018-10-08T09:00:01Z"
+            },
+            {
+                "_id": "5bc6b4c25ae5871fa80029c3",
+                "coin": 11,
+                "costumeDetail": {
+                    "chi1": "chi1",
+                    "chi2": "chi2",
+                    "eng": "eng",
+                    "thai": "tha"
+                },
+                "costumeName": {
+                    "chi1": "chi1",
+                    "chi2": "chi2",
+                    "eng": "eng",
+                    "thai": "tha"
+                },
+                "created_at": "2018-10-17T04:04:18Z",
+                "diamond": 11,
+                "isActive": true,
+                "updated_at": "2018-10-17T12:26:21Z"
             }
         ],
         "pageIndex": 0,
-        "pageLimit": 1,
+        "pageLimit": 10,
         "pages": 1,
         "paging": {
             "next": "",
@@ -37,7 +62,7 @@
         }
     },
     "isSuccess": true
-} 
+}
 ```
 
 ### 2.2 Add costumes store (backend)
@@ -45,14 +70,8 @@
 ###### Query parameters:
 | Field | Description | Optional | Auth
 | --- | -------------|---|---|
-| costumeNameEng |NameEnglist of the costume|No | admin
-| costumeDetailEng |DetailEnglist about this costume|Yes | admin
-| costumeNameThai |NameThai of the costume|No | admin
-| costumeDetailThai |DetailThai about this costume|Yes | admin
-| costumeNameChi1 |Name Chinese of the costume|No | admin
-| costumeDetailChi1 |Detail Chinese about this costume|Yes | admin
-| costumeNameChi2  |Name Chinese 2 of the costume|No | admin
-| costumeDetailChi2 |Detail Chinese 2 about this costume|Yes | admin
+| costumeName |Name of the costume|No | admin
+| costumeDetail |Detail  this costume|Yes | admin
 | coin |Costume price in coins|No | admin
 | diamond |Costume price in diamonds|No | admin
 | isActive |Can interact with|No | admin
@@ -62,8 +81,18 @@
     "data": [
         {
             "id": "5b31c2efbdfdd84f1fb62fc2",
-            "costumeName": "test boobo",
-            "costumeDetail": "",
+            "costumeName":{
+                 "chi1": "chi1",
+                 "chi2": "chi2",
+                 "eng": "eng",
+                 "thai": "thai"
+             },
+            "costumeDetail": {
+                 "chi1": "chi1",
+                 "chi2": "chi2",
+                 "eng": "eng",
+                 "thai": "thai"
+             },
             "coin": 1,
             "diamond": 500,
             "isActive": true,
@@ -93,14 +122,8 @@
 ###### Query parameters:
 | Field | Description | Optional | Auth
 | --- | -------------|---|---| 
-| costumeNameEng |NameEnglist of the costume|No | admin
-| costumeDetailEng |DetailEnglist about this costume|Yes | admin
-| costumeNameThai |NameThai of the costume|No | admin
-| costumeDetailThai |DetailThai about this costume|Yes | admin
-| costumeNameChi1 |Name Chinese of the costume|No | admin
-| costumeDetailChi1 |Detail Chinese about this costume|Yes | admin
-| costumeNameChi2  |Name Chinese 2 of the costume|No | admin
-| costumeDetailChi2 |Detail Chinese 2 about this costume|Yes | admin
+| costumeName |Name of the costume|No | admin
+| costumeDetail |Detail  about this costume|Yes | admin
 | coin |Price of a costume by coins|Yes | admin
 | diamond |Price of a costume by diamonds|Yes | admin
 | isActive |Can buy or not|Yes | admin
@@ -109,8 +132,18 @@
 {
     "data": {
         "id": "5b31d6f0bdfdd84f1fb77e2d",
-        "costumeName": "test update",
-        "costumeDetail": "A+",
+          "costumeName":{
+                 "chi1": "chi1",
+                 "chi2": "chi2",
+                 "eng": "eng",
+                 "thai": "thai"
+             },
+            "costumeDetail": {
+                 "chi1": "chi1",
+                 "chi2": "chi2",
+                 "eng": "eng",
+                 "thai": "thai"
+             },
         "coin": 1000,
         "diamond": 1,
         "isActive": true,
