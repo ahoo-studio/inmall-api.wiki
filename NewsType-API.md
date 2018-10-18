@@ -66,25 +66,29 @@
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
-|newsTypeNameEng|Name of NewsType EngLish |No||yes
-|newsTypeNameThai|Name of NewsType Thai|No||yes
-|newsTypeNameChi1|Name of NewsType Chinese |No||yes
-|newsTypeNameChi2|Name of NewsType ChiChinese 2|No||yes
-|newsTypeDetailEng|Detail of NewsType Eng|No||yes
+|newsTypeName|Name of NewsType |No||yes
+|newsTypeDetails|Details of NewsType |No||yes
+|order|order |No||yes
 ###### Returns:
 ```
 {
     "data": {
         "_id": "5b8e88ed784d600001faf924",
-        "createAt": "2018-09-04T13:30:21.041Z",
-        "newsTypeDetailChi1": "newsTypeDetailChi1",
-        "newsTypeDetailChi2": "newsTypeDetailChi2",
-        "newsTypeDetailEng": "newsTypeDetailEng",
-        "newsTypeDetailThai": "newsTypeDetailThai",
-        "newsTypeNameChi1": "newsTypeNameChi1",
-        "newsTypeNameChi2": "newsTypeNameChi2",
-        "newsTypeNameEng": "Eng",
-        "newsTypeNameThai": "Thai"
+        "created_at": "2018-09-04T13:30:21.041Z",
+        "updated_at": "2018-09-04T13:30:21.041Z",
+        "newsTypeDetail": {
+                    "chi1": "newsTypeDetailChi1",
+                    "chi2": "newsTypeDetailChi2",
+                    "eng": "newsTypeDetailEng",
+                    "thai": "newsTypeDetailThai"
+                },
+       "newsTypeName": {
+                    "chi1": "newsTypeName",
+                    "chi12": "newsTypeName",
+                    "eng": "newsTypeName",
+                    "thai": "newsTypeName"
+                },
+       "order":1
     },
     "isSuccess": true
 }
@@ -95,25 +99,29 @@
 ### Query parameters:
 | Field | Description | Optional |Default
 | --- | -------------|---|---|
-|newsTypeNameEng|Name of NewsType EngLish |No||yes
-|newsTypeNameThai|Name of NewsType Thai|No||yes
-|newsTypeNameChi1|Name of NewsType Chinese |No||yes
-|newsTypeNameChi2|Name of NewsType ChiChinese 2|No||yes
-|newsTypeDetailEng|Detail of NewsType Eng|No||yes
+|newsTypeName|Name of NewsType |No||yes
+|newsTypeDetails|Details of NewsType |No||yes
+|order|order |No||yes
 ###### Returns:
 ```
 {
     "data": {
         "_id": "5b8e88ed784d600001faf924",
-        "createAt": "2018-09-04T13:30:21.041Z",
-        "newsTypeDetailChi1": "newsTypeDetailChi1",
-        "newsTypeDetailChi2": "newsTypeDetailChi2",
-        "newsTypeDetailEng": "newsTypeDetailEng",
-        "newsTypeDetailThai": "newsTypeDetailThai",
-        "newsTypeNameChi1": "newsTypeNameChi1",
-        "newsTypeNameChi2": "newsTypeNameChi2",
-        "newsTypeNameEng": "Eng",
-        "newsTypeNameThai": "Thai"
+        "created_at": "2018-09-04T13:30:21.041Z",
+        "updated_at": "2018-09-04T13:30:21.041Z",
+        "newsTypeDetail": {
+                    "chi1": "newsTypeDetailChi1",
+                    "chi2": "newsTypeDetailChi2",
+                    "eng": "newsTypeDetailEng",
+                    "thai": "newsTypeDetailThai"
+                },
+       "newsTypeName": {
+                    "chi1": "newsTypeName",
+                    "chi12": "newsTypeName",
+                    "eng": "newsTypeName",
+                    "thai": "newsTypeName"
+                },
+       "order":1
     },
     "isSuccess": true
 }
