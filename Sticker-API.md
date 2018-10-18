@@ -268,14 +268,8 @@
 ### JSON body:
 | Field | Description | Optional | Auth
 | --- | -------------|---| --- |
-| stickerStoreNameEng |Name Eng of the sticker in the store|No | admin
-| stickerStoreNameThai |Name Thai of the sticker in the store|No | admin
-| stickerStoreNameChi1 |Name Chinese of the sticker in the store|No | admin
-| stickerStoreNameChi2 |Name Chinese 2 of the sticker in the store|No | admin
-| stickerStoreDetailEng |Sticker’s detail English|Yes | admin
-| stickerStoreDetailThai |Sticker’s detail Thai|Yes | admin
-| stickerStoreDetailChi1 |Sticker’s detail Chainese|Yes | admin
-| stickerStoreDetailChi2 |Sticker’s detail Chainese 2|Yes | admin
+| stickerStoreName |Name Eng of the sticker in the store|No | admin
+| stickerStoreDetail |Sticker’s detail English|Yes | admin
 | stickerStoreLevel |Sticker’s level|No | admin
 | stickerStoreImage |Path of the Sticker’s image|No | admin
 | coin |Price of the sticker by coins|No | admin
