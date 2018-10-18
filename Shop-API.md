@@ -13,58 +13,68 @@
     "data": {
         "mallFloors": [
             {
-                "_id": "5b34bc381a58da6a606c9c8e",
-                "mall": {
-                    "_id": "5b3dd9c012455826051945ce",
-                    "isActive": true,
-                    "location": {
-                        "coordinates": [
-                            100.531583,
-                            13.74664
-                        ],
-                        "type": "Point"
-                    },
-                    "mallDetail": "Siam Discovery",
-                    "mallName": "Siam Discovery",
-                    "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
-                    "mapOutdoorId": ""
+                "_id": "5bb7784568efd87103266969",
+                "created_at": "2018-10-08T11:01:46Z",
+                "mallFloorDetail": {
+                    "chi1": "Gaysorn Village, Floor L",
+                    "chi2": "Gaysorn Village, Floor L",
+                    "eng": "Gaysorn Village, Floor L",
+                    "thai": "ศูนย์การค้าเกษร ชั้น L"
                 },
-                "mallFloorName": "Siam discovery-G",
-                "mallId": "5b3dd9c012455826051945ce",
-                "mapIndoorFloorData": "G",
-                "mapIndoorFloorKey": "Siam_discovery_G",
+                "mallFloorName": {
+                    "chi1": "Gaysorn Village, Floor L",
+                    "chi2": "Gaysorn Village, Floor L",
+                    "eng": "Gaysorn Village, Floor L",
+                    "thai": "ศูนย์การค้าเกษร ชั้น L"
+                },
+                "mallId": "5bb772fc68efd87103266963",
+                "mapIndoorFloorData": "1",
+                "mapIndoorFloorKey": "Gaysorn Village, Floor L",
                 "shop": {
-                    "_id": "5b34bbe41a58da6a606c9c89",
-                    "filenameLogo1": "filenameLogo1",
-                    "filenameLogo2": "filenameLogo2",
+                    "_id": "5bc573e76a10e0dca4555752",
+                    "created_at": "2018-08-31T04:35:31.797Z",
+                    "filenameLogo1": "GS_LG_012.png",
+                    "filenameLogo2": "",
+                    "isActive": true,
+                    "isSponser": true,
                     "location": {
                         "coordinates": [
-                            100.558631896973,
-                            13.8164014816284
+                            100.5406,
+                            13.74475
                         ],
                         "type": "Point"
                     },
-                    "mallFloorId": "5b34bc381a58da6a606c9c8e",
-                    "shopAdsId": "5b34bbe41a58da6a606c9c89",
-                    "shopCategoryId": "",
-                    "shopCode": "shopCode",
-                    "shopDetailChi1": "shopDetailChi1",
-                    "shopDetailChi2": "shopDetailChi2",
-                    "shopDetailThai": "shopDetailThai",
-                    "shopNameChi1": "shopNameChi1",
-                    "shopNameChi2": "shopNameChi2",
-                    "shopNameEng": "shopNameEng",
-                    "shopNameThai": "shopNameThai",
-                    "shopTel": "shopTel",
-                    "shopUrl": "shopUrl"
-                }
+                    "mallFloorId": "5bb7784568efd87103266969",
+                    "mapReach": 30,
+                    "order": 1,
+                    "shopAdsId": "5b90aa987f58a3000105a0db",
+                    "shopAssertId": "5b8f9a8c7f58a3000105a0d9",
+                    "shopCategoryId": "5b443ce1aaea3c3bd0bb710a",
+                    "shopCode": "",
+                    "shopDetail": {
+                        "chi1": "路易威登",
+                        "chi2": "路易威登",
+                        "eng": "หลุยส์วิตตอง",
+                        "thai": "Louis Vuitton"
+                    },
+                    "shopName": {
+                        "chi1": "路易威登",
+                        "chi2": "路易威登",
+                        "eng": "หลุยส์วิตตอง",
+                        "thai": "Louis Vuitton"
+                    },
+                    "shopTel": "02 664 7272",
+                    "shopUrl": "http://www.gaysornvillage.com/th/stores/detail.php?st_rand=13",
+                    "updated_at": "2018-10-07T21:00:37Z"
+                },
+                "updated_at": "2018-10-08T11:03:12Z"
             }
         ],
         "pageIndex": 0,
-        "pageLimit": 10,
-        "pages": 1,
+        "pageLimit": 1,
+        "pages": 5,
         "paging": {
-            "next": "",
+            "next": "/api/v1/shop/byFloorId/5bb7784568efd87103266969?page=1&limit=1",
             "previous": ""
         }
     },
