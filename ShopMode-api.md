@@ -15,37 +15,29 @@
         "pageLimit": 10,
         "pages": 1,
         "paging": {
-            "next": "/api/v1/shopMode/?page=1&limit=10",
+            "next": "",
             "previous": ""
         },
         "shopMode": [
             {
-                "_id": "5b8f2108aaea3c2b00ef6ab9",
-                "createAt": "2018-09-05T00:19:20.061Z",
-                "shopModeAssertMode": "",
-                "shopModeDetailChi1": "shopModelDetailChi1",
-                "shopModeDetailChi2": "shopModelDetailChi2",
-                "shopModeDetailEng": "shopModelDetailEng",
-                "shopModeDetailThai": "shopModelDetailThai",
-                "shopModeNameChi1": "shopModelNameChi1",
-                "shopModeNameChi2": "shopModelNameChi2",
-                "shopModeNameEng": "shopModelNameEng",
-                "shopModeNameThai": "shopModelNameThai",
-                "shopModelAssertVersion": "shopModelAssertVersion"
-            },
-            {
-                "_id": "5b8f2159aaea3c2b00ef6aba",
-                "createAt": "2018-09-05T00:20:41.105Z",
-                "shopModeAssertMode": "shopModelAssertModel",
-                "shopModeDetailChi1": "shopModelDetailChi1",
-                "shopModeDetailChi2": "shopModelDetailChi2",
-                "shopModeDetailEng": "shopModelDetailEng",
-                "shopModeDetailThai": "shopModelDetailThai",
-                "shopModeNameChi1": "shopModelNameChi1",
-                "shopModeNameChi2": "shopModelNameChi2",
-                "shopModeNameEng": "shopModelNameEng",
-                "shopModeNameThai": "shopModelNameThai",
-                "shopModelAssertVersion": "shopModelAssertVersion"
+                "_id": "5b8f1c10aaea3c332c922965",
+                "created_at": "2018-09-04T23:58:08.722Z",
+                "updated_at": "2018-09-04T23:58:08.722Z",
+                "shopModeDetail": {
+                    "chi1": "shopModeDetail",
+                    "chi2": "shopModeDetail",
+                    "eng": "shopModeDetail",
+                    "thai": "shopModeDetail"
+                },
+                "shopModeName": {
+                    "chi1": "shopModeName",
+                    "chi2": "shopModeName",
+                    "eng": "shopModeName",
+                    "thai": "shopModeName"
+                },
+                "shopModelAssertModel": "",
+                "shopModelAssertVersion": "",
+                "updated_at": "2018-09-04T23:58:08.722Z"
             }
         ]
     },
