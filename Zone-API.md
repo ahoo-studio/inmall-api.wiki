@@ -17,53 +17,63 @@
 ```json
 {
     "data": {
-        "newsTypes": [
-            {
-                "_id": "5b8dd237aaea3c3fa4560211",
-                "created_at": "2018-09-04T00:30:47.736Z",
-                "updated_at": "2018-09-04T00:30:47.736Z",
-                "newsTypeDetail": {
-                    "chi1": "newsTypeDetailChi1",
-                    "chi2": "newsTypeDetailChi2",
-                    "eng": "newsTypeDetailEng",
-                    "thai": "newsTypeDetailThai"
-                },
-                "newsTypeName": {
-                    "chi1": "newsTypeName",
-                    "chi12": "newsTypeName",
-                    "eng": "newsTypeName",
-                    "thai": "newsTypeName"
-                },
-                "order": 1,
-                "updated_at": "2018-09-05T03:27:59.528Z"
-            },
-            {
-                "_id": "5bc04bdd5ae5873eb0007649",
-                "created_at": "2018-10-12T07:23:09Z",
-                "updated_at": "2018-09-04T00:30:47.736Z",
-                "newsTypeDetail": {
-                    "chi1": "chi1",
-                    "chi2": "chi2",
-                    "eng": "eng",
-                    "thai": "tha"
-                },
-                "newsTypeName": {
-                    "chi1": "chi1",
-                    "chi2": "chi2",
-                    "eng": "eng",
-                    "thai": "thai"
-                },
-                "order": 1000,
-                "updated_at": "2018-10-12T07:23:09Z"
-            }
-        ],
         "pageIndex": 0,
         "pageLimit": 10,
         "pages": 1,
         "paging": {
             "next": "",
             "previous": ""
-        }
+        },
+        "zoneTypes": [
+            {
+                "_id": "5bb7582acf7ae9e79e22de48",
+                "created_at": "2018-08-29T11:22:16.859Z",
+                "isActive": true,
+                "updated_at": "2018-08-29T11:47:17.098Z",
+                "zoneTypeName": {
+                    "chi1": "World",
+                    "chi2": "World",
+                    "eng": "World",
+                    "thai": "World"
+                }
+            },
+            {
+                "_id": "5bbe6497fe13590c8c003742",
+                "created_at": "2018-10-10T20:44:06Z",
+                "isActive": true,
+                "updated_at": "2018-10-10T20:44:06Z",
+                "zoneTypeName": {
+                    "chi1": "InMall",
+                    "chi2": "InMall",
+                    "eng": "InMall",
+                    "thai": "InMall"
+                }
+            },
+            {
+                "_id": "5bc8415d6a10e0dca47124aa",
+                "created_at": "2018-10-18T20:44:06Z",
+                "isActive": true,
+                "updated_at": "2018-10-18T20:44:06Z",
+                "zoneTypeName": {
+                    "chi1": "InMall Floor",
+                    "chi2": "InMall Floor ",
+                    "eng": "InMall Floor",
+                    "thai": "InMall Floor"
+                }
+            },
+            {
+                "_id": "5bc842536a10e0dca471301f",
+                "created_at": "2018-10-18T20:44:06Z",
+                "isActive": true,
+                "updated_at": "2018-10-18T20:44:06Z",
+                "zoneTypeName": {
+                    "chi1": "InMall Shop",
+                    "chi2": "InMall Shop",
+                    "eng": "InMall Shop",
+                    "thai": "InMall Shop"
+                }
+            }
+        ]
     },
     "isSuccess": true
 }
