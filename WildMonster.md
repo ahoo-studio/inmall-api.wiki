@@ -15,36 +15,50 @@
         "limit": 5,
         "monsters": [
             {
-                "_id": "5b34c069bdfdd84f1fc77c7f",
-                "count": 0,
-                "createAt": "2018-06-28T11:07:49.92Z",
-                "expiredDateTime": "0001-01-01T00:00:00Z",
+                "_id": "5bb75493cf7ae9e79e22de45",
+                "count": 2,
+                "createAt": "2018-08-31T04:35:31.797Z",
+                "expiredDateTime": "2018-07-25T11:59:59Z",
                 "isActive": false,
                 "isGoldenMinutes": false,
-                "isReachDateTime": true,
-                "lastModified": "2018-06-28T11:07:49.92Z",
-                "mDefaultId": "5b332284bdfdd84f1fbd6793",
+                "isReachDateTime": false,
+                "lastModified": "2018-08-31T04:32:53.031Z",
+                "mDefaultId": "5bb74e91cf7ae9e79e22de3e",
                 "monsterDefault": {
-                    "_id": "5b332284bdfdd84f1fbd6793",
-                    "createAt": "2018-06-27T05:41:51.71Z",
-                    "lastModified": "2018-06-27T08:23:49.71Z",
-                    "mDefaultAssetImageSlot": "1",
-                    "mDefaultAssetModel": "1",
+                    "_id": "5bb74e91cf7ae9e79e22de3e",
+                    "createAt": "2018-07-26T12:30:30.001Z",
+                    "mDefaultAssetImageSlot": "5b59bee608371302a8901991.png",
+                    "mDefaultAssetModel": "5b59bee608371302a8901991.asset",
                     "mDefaultAssetVersion": 1,
                     "mDefaultGroupId": 1,
                     "mDefaultGroupLevel": 1,
-                    "mDefaultJobCategories": [
-                        0
+                    "mDefaultJobCategory": [
+                        "5b59bee608371302a8901991",
+                        "5b59bee608371302a8901991",
+                        "5b59bee608371302a8901991",
+                        "5b59bee608371302a8901991"
                     ],
                     "mDefaultJobLevel": 1,
-                    "mDefaultName": "mon-1",
-                    "mDefaultTextDetail": "bobo",
-                    "mDefaultTypeId": 1
+                    "mDefaultName": {
+                        "chi1": "saku1",
+                        "chi2": "sagu1",
+                        "eng": "Saku1",
+                        "thai": "aaaa1"
+                    },
+                    "mDefaultOrder": 0,
+                    "mDefaultTextDetail": {
+                        "chi1": "อธิบายรายละเอียดมอนสเตอร์ ตามch1",
+                        "chi2": "อธิบายรายละเอียดมอนสเตอร์ ตามch2",
+                        "eng": "อธิบายรายละเอียดมอนสเตอร์ ตามeng",
+                        "thai": "อธิบายรายละเอียดมอนสเตอร์ ตามth"
+                    },
+                    "mDefaultTypeId": "5b59ccd60812345a89654991",
+                    "updated_at": "2018-10-08T13:41:55Z"
                 },
-                "startDateTime": "0001-01-01T00:00:00Z",
-                "toMallFloor": "5b34bc381a58da6a606c9c8e",
-                "toShop": "5b34bbe41a58da6a606c9c89",
-                "zoneTypeId": 1
+                "startDateTime": "2018-07-26T00:00:00Z",
+                "toMallFloor": "5b3ddae212455826051945d0",
+                "toShop": "5b3ddd9312455826051945d2",
+                "zoneTypeId": "5b59bf58e1b0631253879402"
             }
         ]
     },
