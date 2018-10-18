@@ -85,59 +85,199 @@
     "data": {
         "mallFloors": [
             {
-                "_id": "5b34bc381a58da6a606c9c8e",
+                "_id": "5bb7784568efd87103266969",
+                "created_at": "2018-10-08T11:01:46Z",
                 "mall": {
-                    "_id": "5b3dd9c012455826051945ce",
+                    "_id": "5bb772fc68efd87103266963",
+                    "created_at": "2018-08-29T11:22:16.859Z",
+                    "filenameLogo1": "filenameLogo1.png",
+                    "filenameLogo2": "filenameLogo2.png",
                     "isActive": true,
+                    "isSponser": true,
                     "location": {
                         "coordinates": [
-                            100.531583,
-                            13.74664
+                            100.531631,
+                            13.745122
                         ],
                         "type": "Point"
                     },
-                    "mallDetail": "Siam Discovery",
-                    "mallName": "Siam Discovery",
-                    "mapIndoorId": "EIM-1dcaab70-7cc6-4673-8f9a-4f78dc9409cb",
-                    "mapOutdoorId": ""
+                    "mallAddress": {
+                        "chi1": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                        "chi2": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                        "eng": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                        "thai": "999 ถนน เพลินจิต แขวง ลุมพินี เขต ปทุมวัน กรุงเทพมหานคร 10330"
+                    },
+                    "mallDetail": {
+                        "chi1": "Gaysorn village",
+                        "chi2": "Gaysorn village",
+                        "eng": "Gaysorn village",
+                        "thai": "เกษร วิลเลจ"
+                    },
+                    "mallName": {
+                        "chi1": "Gaysorn village",
+                        "chi2": "Gaysorn village",
+                        "eng": "Gaysorn village",
+                        "thai": "เกษร วิลเลจ"
+                    },
+                    "mapIndoorId": "EIM-0a656478-3d18-40a3-bfda-8eaacc0d9e55",
+                    "mapOutdoorId": "GaysornVillage",
+                    "order": 1,
+                    "updated_at": "2018-10-07T22:35:30Z"
                 },
-                "mallFloorName": "Siam discovery-G",
-                "mallId": "5b3dd9c012455826051945ce",
-                "mapIndoorFloorData": "G",
-                "mapIndoorFloorKey": "Siam_discovery_G",
+                "mallFloorDetail": {
+                    "chi1": "Gaysorn Village, Floor L",
+                    "chi2": "Gaysorn Village, Floor L",
+                    "eng": "Gaysorn Village, Floor L",
+                    "thai": "ศูนย์การค้าเกษร ชั้น L"
+                },
+                "mallFloorName": {
+                    "chi1": "Gaysorn Village, Floor L",
+                    "chi2": "Gaysorn Village, Floor L",
+                    "eng": "Gaysorn Village, Floor L",
+                    "thai": "ศูนย์การค้าเกษร ชั้น L"
+                },
+                "mallId": "5bb772fc68efd87103266963",
+                "mapIndoorFloorData": "1",
+                "mapIndoorFloorKey": "Gaysorn Village, Floor L",
                 "shop": {
-                    "_id": "5b34bbe41a58da6a606c9c89",
-                    "filenameLogo1": "filenameLogo1",
-                    "filenameLogo2": "filenameLogo2",
+                    "_id": "5bc573e76a10e0dca4555752",
+                    "created_at": "2018-08-31T04:35:31.797Z",
+                    "filenameLogo1": "GS_LG_012.png",
+                    "filenameLogo2": "",
+                    "isActive": true,
+                    "isSponser": true,
                     "location": {
                         "coordinates": [
-                            100.558631896973,
-                            13.8164014816284
+                            100.5406,
+                            13.74475
                         ],
                         "type": "Point"
                     },
-                    "mallFloorId": "5b34bc381a58da6a606c9c8e",
-                    "shopAdsId": "5b34bbe41a58da6a606c9c89",
-                    "shopCategoryId": "",
+                    "mallFloorId": "5bb7784568efd87103266969",
+                    "mapReach": 30,
+                    "order": 1,
+                    "shopAdsId": "5b90aa987f58a3000105a0db",
+                    "shopAssertId": "5b8f9a8c7f58a3000105a0d9",
+                    "shopCategoryId": "5b443ce1aaea3c3bd0bb710a",
+                    "shopCode": "",
+                    "shopDetail": {
+                        "chi1": "路易威登",
+                        "chi2": "路易威登",
+                        "eng": "หลุยส์วิตตอง",
+                        "thai": "Louis Vuitton"
+                    },
+                    "shopName": {
+                        "chi1": "路易威登",
+                        "chi2": "路易威登",
+                        "eng": "หลุยส์วิตตอง",
+                        "thai": "Louis Vuitton"
+                    },
+                    "shopTel": "02 664 7272",
+                    "shopUrl": "http://www.gaysornvillage.com/th/stores/detail.php?st_rand=13",
+                    "updated_at": "2018-10-07T21:00:37Z"
+                },
+                "updated_at": "2018-10-08T11:03:12Z"
+            },
+            {
+                "_id": "5bb7784568efd87103266969",
+                "created_at": "2018-10-08T11:01:46Z",
+                "mall": {
+                    "_id": "5bb772fc68efd87103266963",
+                    "created_at": "2018-08-29T11:22:16.859Z",
+                    "filenameLogo1": "filenameLogo1.png",
+                    "filenameLogo2": "filenameLogo2.png",
+                    "isActive": true,
+                    "isSponser": true,
+                    "location": {
+                        "coordinates": [
+                            100.531631,
+                            13.745122
+                        ],
+                        "type": "Point"
+                    },
+                    "mallAddress": {
+                        "chi1": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                        "chi2": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                        "eng": "999 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330",
+                        "thai": "999 ถนน เพลินจิต แขวง ลุมพินี เขต ปทุมวัน กรุงเทพมหานคร 10330"
+                    },
+                    "mallDetail": {
+                        "chi1": "Gaysorn village",
+                        "chi2": "Gaysorn village",
+                        "eng": "Gaysorn village",
+                        "thai": "เกษร วิลเลจ"
+                    },
+                    "mallName": {
+                        "chi1": "Gaysorn village",
+                        "chi2": "Gaysorn village",
+                        "eng": "Gaysorn village",
+                        "thai": "เกษร วิลเลจ"
+                    },
+                    "mapIndoorId": "EIM-0a656478-3d18-40a3-bfda-8eaacc0d9e55",
+                    "mapOutdoorId": "GaysornVillage",
+                    "order": 1,
+                    "updated_at": "2018-10-07T22:35:30Z"
+                },
+                "mallFloorDetail": {
+                    "chi1": "Gaysorn Village, Floor L",
+                    "chi2": "Gaysorn Village, Floor L",
+                    "eng": "Gaysorn Village, Floor L",
+                    "thai": "ศูนย์การค้าเกษร ชั้น L"
+                },
+                "mallFloorName": {
+                    "chi1": "Gaysorn Village, Floor L",
+                    "chi2": "Gaysorn Village, Floor L",
+                    "eng": "Gaysorn Village, Floor L",
+                    "thai": "ศูนย์การค้าเกษร ชั้น L"
+                },
+                "mallId": "5bb772fc68efd87103266963",
+                "mapIndoorFloorData": "1",
+                "mapIndoorFloorKey": "Gaysorn Village, Floor L",
+                "shop": {
+                    "_id": "5bc5743f6a10e0dca45564c8",
+                    "created_at": "2018-08-31T04:35:31.797Z",
+                    "filenameLogo1": "filenameLogo1.png",
+                    "filenameLogo2": "filenameLogo2.png",
+                    "isActive": true,
+                    "isSponser": true,
+                    "location": {
+                        "coordinates": [
+                            100.5405,
+                            13.74488
+                        ],
+                        "type": "Point"
+                    },
+                    "mallFloorId": "5bb7784568efd87103266969",
+                    "mapReach": 30,
+                    "order": 1,
+                    "shopAdsId": "5b90aa987f58a3000105a0db",
+                    "shopAssertId": "5b8f9a8c7f58a3000105a0d9",
+                    "shopCategoryId": "5b443ce1aaea3c3bd0bb710a",
                     "shopCode": "shopCode",
-                    "shopDetailChi1": "shopDetailChi1",
-                    "shopDetailChi2": "shopDetailChi2",
-                    "shopDetailThai": "shopDetailThai",
-                    "shopName": "seven-eleven",
-                    "shopNameChi1": "shopNameChi1",
-                    "shopNameChi2": "shopNameChi2",
-                    "shopNameEng": "shopNameEng",
-                    "shopNameThai": "shopNameThai",
-                    "shopTel": "shopTel",
-                    "shopUrl": "shopUrl"
-                }
+                    "shopDetail": {
+                        "chi1": "莱珀妮沙龙",
+                        "chi2": "蓓麗沙龍",
+                        "eng": "Salon La Prairie",
+                        "thai": "ซาลอน ลา แพรรี"
+                    },
+                    "shopName": {
+                        "chi1": "莱珀妮沙龙",
+                        "chi2": "蓓麗沙龍",
+                        "eng": "Salon La Prairie",
+                        "thai": "ซาลอน ลา แพรรี"
+                    },
+                    "shopTel": "02 656 1190",
+                    "shopUrl": "http://www.gaysornvillage.com/th/stores/detail.php?st_rand=60",
+                    "updated_at": "2018-10-07T21:00:37Z"
+                },
+                "updated_at": "2018-10-08T11:03:12Z"
             }
         ],
         "pageIndex": 0,
-        "pageLimit": 10,
-        "pages": 1,
+        "pageLimit": 2,
+        "pages": 3,
         "paging": {
-            "next": "",
+            "next": "/api/v1/shop/byFloorKey/Gaysorn Village, Floor L?page=1&limit=2",
             "previous": ""
         }
     },
