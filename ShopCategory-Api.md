@@ -1,7 +1,7 @@
 # 17.ShopCategory 
 
 ## [x] 17.1 Get ShopCategory
-    GET /api/v1/shopCategory
+    GET /api/v1/shopCategories
 ###  Query parameters:
 | Field | Description | Optional |Default
 |----- | ----------- | --- |----
@@ -21,37 +21,26 @@
         },
         "shopCategories": [
             {
-                "_id": "5b8ebab4aaea3c3ff0a10469",
-                "createAt": "2018-09-04T17:02:44.736Z",
-                "shopCategoryNameChi1": "shopCategoryNameChi1",
-                "shopCategoryNameChi2": "shopCategoryNameChi2",
-                "shopCategoryNameEng": "shopCategoryNameEng",
-                "shopCategoryNameThai": "shopCategoryNameThai"
+                "_id": "5bb756f5cf7ae9e79e22de47",
+                "created_at": "2018-08-29T11:22:16.859Z",
+                "shopCategorieName": {
+                    "chi1": "shopCategorieName",
+                    "chi2": "shopCategorieName",
+                    "eng": "shopCategorieName",
+                    "thai": "shopCategorieName"
+                },
+                "updated_at": "2018-08-29T11:47:17.098Z"
             },
             {
-                "_id": "5b8ebb87aaea3c3b5c12dd34",
-                "createAt": "2018-09-04T17:06:15.678Z",
-                "lastModified": "2018-09-04T23:45:47.696Z",
-                "shopCategoryNameChi1": "shopCategoryNameChi1",
-                "shopCategoryNameChi2": "shopCategoryNameChi2",
-                "shopCategoryNameEng": "shopCategoryNameEng",
-                "shopCategoryNameThai": "shopCategoryNameThai"
-            },
-            {
-                "_id": "5b8f64c0aaea3c2f484f2713",
-                "createAt": "2018-09-05T05:08:16.139Z",
-                "shopCategoryNameChi1": "shopCategoryNameChi1",
-                "shopCategoryNameChi2": "shopCategoryNameChi2",
-                "shopCategoryNameEng": "shopCategoryNameEng",
-                "shopCategoryNameThai": "shopCategoryNameThai"
-            },
-            {
-                "_id": "5b8f66b8aaea3c2a10f09f7b",
-                "createAt": "2018-09-05T05:16:40.407Z",
-                "shopCategoryNameChi1": "shopCategoryNameChi1",
-                "shopCategoryNameChi2": "shopCategoryNameChi2",
-                "shopCategoryNameEng": "shopCategoryNameEng",
-                "shopCategoryNameThai": "shopCategoryNameThai"
+                "_id": "5bc80050fe13591498001fa2",
+                "created_at": "2018-10-18T03:38:56Z",
+                "shopCategorieName": {
+                    "chi1": "testttt",
+                    "chi2": "testttt",
+                    "eng": "testtt",
+                    "thai": "testtt"
+                },
+                "updated_at": "2018-10-18T03:40:37Z"
             }
         ]
     },
@@ -64,10 +53,7 @@
 ### Json Body:
 | Field | Description | Optional |Default
 |----- | ----------- | --- |----
-|shopCategoryNameEng| Name of ShopCategory English|yes  |
-|shopCategoryNameThai| Name of ShopCategory Thai|yes  |
-|shopCategoryNameChi1| Name of ShopCategory Chinese|yes  |
-|shopCategoryNameChi2| Name of ShopCategory Chinese 2|yes  |
+|shopCategoryName| Name of ShopCategory|yes  |
 
 ###### Returns:
 ```json
@@ -75,10 +61,12 @@
     "data": {
         "_id": "5b90c00d7f58a3000105a0dc",
         "createAt": "2018-09-06T05:50:05.111Z",
-        "shopCategoryNameChi1": "shopCategoryNameChi1",
-        "shopCategoryNameChi2": "shopCategoryNameChi2",
-        "shopCategoryNameEng": "shopCategoryNameEng",
-        "shopCategoryNameThai": "shopCategoryNameThai"
+        "shopCategoryName":{
+                 "eng":"shopCategoryName",
+                 "thai":"shopCategoryName",
+                 "chi1":"shopCategoryName",
+                 "chi2":"shopCategoryName"
+         }
     },
     "isSuccess": true
 }
@@ -99,12 +87,14 @@
 {
     "data": {
         "_id": "5b90c00d7f58a3000105a0dc",
-        "createAt": "2018-09-06T05:50:05.111Z",
-        "lastModified": "2018-09-06T05:51:33.781Z",
-        "shopCategoryNameChi1": "shopCategoryNameChi1",
-        "shopCategoryNameChi2": "shopCategoryNameChi2",
-        "shopCategoryNameEng": "shopCategoryNameEng",
-        "shopCategoryNameThai": "shopCategoryNameThai"
+        "created_at": "2018-09-06T05:50:05.111Z",
+        "updated_at": "2018-09-06T05:51:33.781Z",
+        "shopCategoryName":{
+                 "eng":"shopCategoryName",
+                 "thai":"shopCategoryName",
+                 "chi1":"shopCategoryName",
+                 "chi2":"shopCategoryName"
+        }
     },
     "isSuccess": true
 }
