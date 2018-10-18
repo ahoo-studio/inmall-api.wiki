@@ -20,52 +20,25 @@
         },
         "shopAsserts": [
             {
-                "ShopAssertNameChi1": "shopAssertNameChi1",
-                "ShopAssertNameChi2": "shopAssertNameChi2",
-                "ShopAssertNameEng": "shopAssertNameEng",
-                "ShopAssertNameThai": "shopAssertNameThai",
-                "_id": "5b8f98519c7669000105fdbd",
-                "createAt": "2018-09-05T08:48:17.06Z",
-                "fileNameLogo1": "test",
-                "fileNameLogo2": "test",
-                "shopAssertDetailChi1": "shopAssertDetailCh1",
-                "shopAssertDetailChi2": "shopAssertDetailCh2",
-                "shopAssertDetailEng": "shopAssertDetailEng",
-                "shopAssertDetailThai": "shopAssertDetailThai",
+                "_id": "5bb7779b68efd87103266967",
+                "created_at": "2018-08-29T11:22:16.859Z",
+                "fileNameLogo1": "test.png",
+                "fileNameLogo2": "test.png",
+                "shopAssertDetail": {
+                    "chi1": "shopAssertDetail",
+                    "chi2": "shopAssertDetail",
+                    "eng": "shopAssertDetail",
+                    "thai": "shopAssertDetail"
+                },
+                "shopAssertModel": "shopAssertModel",
+                "shopAssertName": {
+                    "chi1": "shopAssertName",
+                    "chi2": "shopAssertName",
+                    "eng": "shopAssertName",
+                    "thai": "shopAssertName"
+                },
                 "shopAssertVersion": 1,
-                "shopCategoryId": "5b8ebb87aaea3c3b5c12dd34"
-            },
-            {
-                "ShopAssertNameChi1": "shopAssertNameChi1",
-                "ShopAssertNameChi2": "shopAssertNameChi2",
-                "ShopAssertNameEng": "shopAssertNameEng",
-                "ShopAssertNameThai": "shopAssertNameThai",
-                "_id": "5b8f98afd869110001ec443f",
-                "createAt": "2018-09-05T08:49:51.62Z",
-                "fileNameLogo1": "test",
-                "fileNameLogo2": "test",
-                "shopAssertDetailChi1": "shopAssertDetailCh1",
-                "shopAssertDetailChi2": "shopAssertDetailCh2",
-                "shopAssertDetailEng": "shopAssertDetailEng",
-                "shopAssertDetailThai": "shopAssertDetailThai",
-                "shopAssertVersion": 1,
-                "shopCategoryId": "5b8ebb87aaea3c3b5c12dd34"
-            },
-            {
-                "ShopAssertNameChi1": "shopAssertNameChi1",
-                "ShopAssertNameChi2": "shopAssertNameChi2",
-                "ShopAssertNameEng": "shopAssertNameEng",
-                "ShopAssertNameThai": "shopAssertNameThai",
-                "_id": "5b8f9a8c7f58a3000105a0d9",
-                "createAt": "2018-09-05T08:57:48.719Z",
-                "fileNameLogo1": "test",
-                "fileNameLogo2": "test",
-                "shopAssertDetailChi1": "shopAssertDetailCh1",
-                "shopAssertDetailChi2": "shopAssertDetailCh2",
-                "shopAssertDetailEng": "shopAssertDetailEng",
-                "shopAssertDetailThai": "shopAssertDetailThai",
-                "shopAssertVersion": 1,
-                "shopCategoryId": "5b8ebb87aaea3c3b5c12dd34"
+                "updated_at": "2018-08-29T11:47:17.098Z"
             }
         ]
     },
