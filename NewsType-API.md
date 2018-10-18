@@ -11,7 +11,7 @@
 ```
 {
     "data": {
-        "news": [
+        "newsTypes": [
             {
                 "_id": "5b8dd237aaea3c3fa4560211",
                 "created_at": "2018-09-04T00:30:47.736Z",
