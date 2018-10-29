@@ -24,6 +24,7 @@
 * [x] [15. shopAsserts](https://github.com/ahoo-studio/inmall-api/wiki/shopAsserts-api)
 * [x] [16. shopAds](https://github.com/ahoo-studio/inmall-api/wiki/shopAds-api)
 * [x] [17. ShopCategory](https://github.com/ahoo-studio/inmall-api/wiki/ShopCategory-api)
+* [] [18. PrivilegeGroup](https://github.com/ahoo-studio/inmall-api/wiki/PrivilegeGroup-API)
 * [x] [PrivacyPolicy](###%2010.%20PrivacyPolicy)  
 ### Helpers
 * [ER Diagram](https://github.com/ahoo-studio/inmall-api/wiki/InMall-API-Specification#er-diagram)
