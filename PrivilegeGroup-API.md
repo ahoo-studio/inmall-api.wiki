@@ -1,5 +1,5 @@
 # 18.PrivilegeGroup  
-## [x] 17.1 Get PrivilegeGroup  
+## [x] 18.1 Get PrivilegeGroup  
     GET /api/v1/PrivilegeGroup
 ###  Query parameters:
 | Field | Description | Optional |Default
