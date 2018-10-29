@@ -1,5 +1,5 @@
 # 19.PrivilegeDefaultPlayers  
-## [x] 19.1 Get PrivilegeDefaultPlayers  
+## [x] 19.1 Add PrivilegeDefaultPlayers  
     POST /api/v1/PrivilegeDefaultPlayers/add
 ### Json Body:
 | Field | Description | Optional |Default
