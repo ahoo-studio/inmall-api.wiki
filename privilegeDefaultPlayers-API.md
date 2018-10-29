@@ -5,7 +5,7 @@
 | Field | Description | Optional |Default
 |----- | ----------- | --- |----
 |playerId|PlayerId of Player |yes |
-|privilegeDefaultId|PrivilegeDefaultId of privilegeDefault |yes |
+|privilegeDefaultId[]|PrivilegeDefaultId of privilegeDefault |yes |
 
 ###### Returns:
 ```json
