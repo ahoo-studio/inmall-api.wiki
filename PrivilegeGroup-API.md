@@ -18,7 +18,7 @@
             "next": "",
             "previous": ""
         },
-        "privilegeGroup": [
+        "privilegeGroups": [
             {
                 "_id": "5bd09e296a10e0dca48f3689",
                 "created_at": "2018-10-23T08:56:39Z",
