@@ -1,7 +1,7 @@
 # 12. News API
 
-### 12.1 Get data News list
-*    GET /api/v1/News/
+## [x] 12.1 Get data News list
+   GET /api/v1/News/
 ###### Query parameters:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---|---|
@@ -63,8 +63,8 @@
 } 
 ```
 
-### 12.2 Add News
-*    POST /api/v1/News/add
+## [x] 12.2 Add News
+   POST /api/v1/News/add
 ###### JSON Body:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---|---|
@@ -114,8 +114,8 @@
     "isSuccess": true
 }
 ```
-### 12.3 Update News
-*    POST /api/v1/News/{newsId: string}
+## [x] 12.3 Update News
+   POST /api/v1/News/{newsId: string}
 ###### JSON Body:
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---|---|
