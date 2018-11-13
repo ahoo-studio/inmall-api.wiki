@@ -6,7 +6,8 @@
 | Field | Description | Optional | Default | Auth
 | --- | -------------|---|---| --- |
 | zoneTypeId |ID of the zone's type | No |  | Yes
-| id | Mall Id or Shop Id | No |  | Yes
+| toMallFloor | Mall Floor Id | No |  | Yes
+| toShop | Shop Id | No |  | Yes
 | limit |Maimum of number of monster| Yes | 5 | Yes
 ### Returns:
 ```json
