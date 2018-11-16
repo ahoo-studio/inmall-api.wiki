@@ -21,7 +21,7 @@
 }
 ```
 ## [x] 19.2 GET PrivilegeDefaultPlayers  
-    GET /api/v1/PrivilegeDefaultPlayers/{PlayerId:string}
+    GET /api/v1/privilegeDefaultPlayers/{PlayerId:string}
 ###### Returns:
 ```json
 {
