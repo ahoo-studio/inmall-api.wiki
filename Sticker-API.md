@@ -170,7 +170,7 @@
 
 ## [x] 4.4 Add sticker to friend
     POST /api/v1/sticker/toFriend
-### Json parameters:
+### Json Body parameters:
 | Field | Description | Optional | Auth
 | --- | -------------|---| --- |
 | stickerStoreId |ID of this sticker in store|No | Yes
