@@ -95,7 +95,7 @@
 
 
 ## [x] 10.3 Update User Form data
-     Post /api/v1/user
+     Post /api/v1/user/{userId:string}
 ### Headers:
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
@@ -104,7 +104,7 @@
 | Field | Description | Optional |
 | ------ | ----------------------------------|---------|
 | `userId` | userId (optional when no accessToken) | Yes |
-### Json Form
+### Form data
 | Field | Description | Optional | Auth
 | --- | ------ |---|---|
 | bathday | - | Yes |
