@@ -457,3 +457,86 @@
     "isSuccess": true
 }
 ```
+## [x] 5.8 Update quest3 Player Monsters.
+    POST /api/v1/monster/quest3/{mPlayerId: string}
+### Form :
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---|---| --- |
+| mPlayerStatusQuest3 |mPlayerStatusQuest3 |No | - | Yes
+### Returns:
+```json
+{
+    "data": {
+        "_id": "5c1cb034e13823e840e00bab",
+        "createAt": "2018-12-21T09:19:48.21Z",
+        "lastModified": "2018-12-23T15:33:32.457Z",
+        "mDefaultId": "5bda98529dc6d63a7a67a692",
+        "mPlayerExpDatetime": "2018-12-21T09:19:48.21Z",
+        "mPlayerFoodDatetime": "2018-12-23T09:00:20.928Z",
+        "mPlayerFoodId": "5bf51b1c9dc6d624f7398182",
+        "mPlayerHabit": 0,
+        "mPlayerHappinessDatetime": "2018-12-23T09:00:21.486Z",
+        "mPlayerHappyId": "5bf51b1c9dc6d624f7398182",
+        "mPlayerHealthDatetime": "2018-12-23T09:00:21.966Z",
+        "mPlayerHealthId": "5bf51b1c9dc6d624f7398182",
+        "mPlayerLastDateTime": "2018-12-21T09:19:48.21Z",
+        "mPlayerMessage": "",
+        "mPlayerName": "",
+        "mPlayerNewDateTime": "2018-12-21T09:19:48.21Z",
+        "mPlayerQuest1Datetime": "2018-12-23T15:33:32.456Z",
+        "mPlayerQuest2Datetime": "2018-12-21T09:19:48.21Z",
+        "mPlayerQuest3Datetime": "2018-12-21T09:19:48.21Z",
+        "mPlayerStatusExp": 0,
+        "mPlayerStatusFood": 1,
+        "mPlayerStatusHappiness": 1,
+        "mPlayerStatusHealth": 1,
+        "mPlayerStatusQuest1": 1,
+        "mPlayerStatusQuest2": 1,
+        "mPlayerStatusQuest3": 1,
+        "playerId": "5c1cafe214b201b38be401f4"
+    },
+    "isSuccess": true
+}
+```
+## [x] 5.9 Update Exp Player Monsters.
+    POST /api/v1/monster/exp/{mPlayerId: string}
+### Form :
+| Field | Description | Optional | Default | Auth
+| --- | -------------|---|---| --- |
+| exp |exp |No | - | Yes
+### Returns:
+```json
+{
+    "data": {
+        "_id": "5c1cb034e13823e840e00bab",
+        "createAt": "2018-12-21T09:19:48.21Z",
+        "lastModified": "2018-12-23T15:33:32.457Z",
+        "mDefaultId": "5bda98529dc6d63a7a67a692",
+        "mPlayerExpDatetime": "2018-12-21T09:19:48.21Z",
+        "mPlayerFoodDatetime": "2018-12-23T09:00:20.928Z",
+        "mPlayerFoodId": "5bf51b1c9dc6d624f7398182",
+        "mPlayerHabit": 0,
+        "mPlayerHappinessDatetime": "2018-12-23T09:00:21.486Z",
+        "mPlayerHappyId": "5bf51b1c9dc6d624f7398182",
+        "mPlayerHealthDatetime": "2018-12-23T09:00:21.966Z",
+        "mPlayerHealthId": "5bf51b1c9dc6d624f7398182",
+        "mPlayerLastDateTime": "2018-12-21T09:19:48.21Z",
+        "mPlayerMessage": "",
+        "mPlayerName": "",
+        "mPlayerNewDateTime": "2018-12-21T09:19:48.21Z",
+        "mPlayerQuest1Datetime": "2018-12-23T15:33:32.456Z",
+        "mPlayerQuest2Datetime": "2018-12-21T09:19:48.21Z",
+        "mPlayerQuest3Datetime": "2018-12-21T09:19:48.21Z",
+        "mPlayerStatusExp": 0,
+        "mPlayerStatusFood": 1,
+        "mPlayerStatusHappiness": 1,
+        "mPlayerStatusHealth": 1,
+        "mPlayerStatusQuest1": 1,
+        "mPlayerStatusQuest2": 1,
+        "mPlayerStatusQuest3": 1,
+        "playerId": "5c1cafe214b201b38be401f4"
+    },
+    "isSuccess": true
+}
+```
+
