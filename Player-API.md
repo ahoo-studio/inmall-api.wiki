@@ -224,3 +224,29 @@
     "isSuccess": true
 }
 ```
+
+### 1.7 Update player
+    POST /api/v1/player/{id : string}
+###### FormData :
+| Field | Description | Optional | Auth
+| --- | ------ |---|---|
+| gender | gender | No | admin
+| costumeList | costumeList | No | admin
+###### Returns:
+```json
+{
+    "data": {
+        "id": "5b2ca882bdfdd84f1fa5fe44",
+        "userId": "5b2ca881bdfdd84f1fa5fe40",
+        "playerName": "test boobo",
+        "teamPlayerId": 1,
+        "coin": 1,
+        "diamond": 500,
+        "costumeSelectId": 1,
+        "costumeList": [],
+        "createAt": "0001-01-01T00:00:00Z",
+        "lastModified": "2018-06-25T11:40:46.218Z"
+    },
+    "isSuccess": true
+}
+```
