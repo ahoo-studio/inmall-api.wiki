@@ -2,11 +2,11 @@
 
 ## 1.1 Get player info
     GET /api/v1/player/info?fields=player,user
-**Query parameters:**
+### Query parameters:
 | Field | Description | Optional | Auth
 | ------ | ----------------------|---|---|
-|fields| Set of fields selections (user, player)| NO| Yes
-**Returns:**
+|fields| Set of fields selections (user, player)| NO| Yes|
+### Returns:
 ```json
 {
     "data": {
