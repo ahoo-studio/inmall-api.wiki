@@ -52,12 +52,12 @@
     GET /api/v1/player/coinAndDiamond 
         **(No longer maintenance please use /player/info instead.)**
     POST /api/v1/player/coinAndDiamond
-**Query parameters:**
+### Query parameters:
 | Field | Description | Optional | Auth
 | ------ | ----------------------|---|---|
 | coin |Coin is the currency, that use in game can get in play|Yes | Yes
 | diamond |Diamond is rare currnecy, that is used for in-app purchase|Yes | Yes
-**Returns:**
+### Returns:
 ```json
 {
     "data": {
